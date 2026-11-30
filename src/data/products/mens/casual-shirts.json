@@ -1,0 +1,73 @@
+
+{
+  "category": "mens",
+  "subcategory": "casual-shirts",
+  "title": "Men's Casual Shirts",
+  "products": [
+    {
+      "id": "mens-casual-001",
+      "name": "Classic Checked Casual Shirt",
+      "brand": "HS Collection",
+      "price": 2499,
+      "originalPrice": 3100,
+      "currency": "PKR",
+      "image": "",
+      "sizes": ["S", "M", "L", "XL"],
+      "colors": ["Blue", "Red"],
+      "inStock": true,
+      "description": "A classic checked casual shirt designed for everyday comfort and style."
+    },
+    {
+      "id": "mens-casual-002",
+      "name": "Slim Fit Denim Shirt",
+      "brand": "HS Collection",
+      "price": 2999,
+      "originalPrice": 3750,
+      "currency": "PKR",
+      "image": "",
+      "sizes": ["S", "M", "L", "XL"],
+      "colors": ["Blue"],
+      "inStock": true,
+      "description": "A modern slim-fit denim shirt suitable for casual outings."
+    },
+    {
+      "id": "mens-casual-003",
+      "name": "Cotton Oxford Shirt",
+      "brand": "HS Collection",
+      "price": 2799,
+      "originalPrice": 3500,
+      "currency": "PKR",
+      "image": "",
+      "sizes": ["M", "L", "XL"],
+      "colors": ["White", "Sky Blue"],
+      "inStock": true,
+      "description": "A comfortable cotton Oxford shirt with a timeless casual design."
+    },
+    {
+      "id": "mens-casual-004",
+      "name": "Printed Half Sleeve Shirt",
+      "brand": "HS Collection",
+      "price": 2199,
+      "originalPrice": 2750,
+      "currency": "PKR",
+      "image": "",
+      "sizes": ["S", "M", "L", "XL"],
+      "colors": ["Black", "Beige"],
+      "inStock": true,
+      "description": "A stylish printed half-sleeve shirt for relaxed everyday wear."
+    },
+    {
+      "id": "mens-casual-005",
+      "name": "Linen Blend Casual Shirt",
+      "brand": "HS Collection",
+      "price": 3299,
+      "originalPrice": 4100,
+      "currency": "PKR",
+      "image": "",
+      "sizes": ["M", "L", "XL"],
+      "colors": ["Cream", "Olive"],
+      "inStock": true,
+      "description": "A lightweight linen-blend shirt ideal for comfortable casual styling."
+    }
+  ]
+}

@@ -1,0 +1,73 @@
+
+{
+  "category": "mens",
+  "subcategory": "formal-shirts",
+  "title": "Men's Formal Shirts",
+  "products": [
+    {
+      "id": "mens-formal-001",
+      "name": "Classic White Formal Shirt",
+      "brand": "HS Collection",
+      "price": 2999,
+      "originalPrice": 3500,
+      "currency": "PKR",
+      "image": "",
+      "sizes": ["S", "M", "L", "XL"],
+      "colors": ["White"],
+      "inStock": true,
+      "description": "A classic white formal shirt suitable for office wear and formal occasions."
+    },
+    {
+      "id": "mens-formal-002",
+      "name": "Slim Fit Black Shirt",
+      "brand": "HS Collection",
+      "price": 3199,
+      "originalPrice": 3800,
+      "currency": "PKR",
+      "image": "",
+      "sizes": ["S", "M", "L", "XL"],
+      "colors": ["Black"],
+      "inStock": true,
+      "description": "A modern slim-fit black shirt for a clean and professional look."
+    },
+    {
+      "id": "mens-formal-003",
+      "name": "Light Blue Office Shirt",
+      "brand": "HS Collection",
+      "price": 2799,
+      "originalPrice": 3300,
+      "currency": "PKR",
+      "image": "",
+      "sizes": ["M", "L", "XL"],
+      "colors": ["Light Blue"],
+      "inStock": true,
+      "description": "A comfortable light blue formal shirt designed for everyday office wear."
+    },
+    {
+      "id": "mens-formal-004",
+      "name": "Striped Formal Shirt",
+      "brand": "HS Collection",
+      "price": 3299,
+      "originalPrice": 3900,
+      "currency": "PKR",
+      "image": "",
+      "sizes": ["S", "M", "L", "XL"],
+      "colors": ["Blue", "White"],
+      "inStock": true,
+      "description": "A smart striped formal shirt for business meetings and professional occasions."
+    },
+    {
+      "id": "mens-formal-005",
+      "name": "Premium Grey Formal Shirt",
+      "brand": "HS Collection",
+      "price": 3499,
+      "originalPrice": 4200,
+      "currency": "PKR",
+      "image": "",
+      "sizes": ["M", "L", "XL"],
+      "colors": ["Grey"],
+      "inStock": true,
+      "description": "A premium grey formal shirt combining comfort with a refined appearance."
+    }
+  ]
+}
