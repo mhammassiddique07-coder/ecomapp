@@ -12,7 +12,7 @@ import mensPerfumes from "./fragrances/mens-perfumes.json";
 import womensBodyMists from "./fragrances/womens-body-mists.json";
 import womensPerfumes from "./fragrances/womens-perfumes.json";
 
-import casualShirts from "./mens/casual-shirts.json";
+import casualShirtProducts from "./mens/casual-shirts.json";
 import formalShirts from "./mens/formal-shirts.json";
 import poloShirts from "./mens/polo-shirts.json";
 import summerShirts from "./mens/summer-shirts.json";
@@ -30,6 +30,13 @@ import kurtisTunics from "./womens/kurtis-tunics.json";
 import summerWear from "./womens/summer-wear.json";
 import womensTshirts from "./womens/t-shirts-polos.json";
 import winterWear from "./womens/winter-wear.json";
+
+const casualShirts = {
+  category: "mens",
+  subcategory: "casual-shirts",
+  title: "Men's Casual Shirts",
+  products: casualShirtProducts,
+};
 
 export const productCollections = [
   casualShoes,

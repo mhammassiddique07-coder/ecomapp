@@ -1,73 +1,632 @@
-
-{
-  "category": "mens",
-  "subcategory": "casual-shirts",
-  "title": "Men's Casual Shirts",
-  "products": [
-    {
-      "id": "mens-casual-001",
-      "name": "Classic Checked Casual Shirt",
-      "brand": "HS Collection",
-      "price": 2499,
-      "originalPrice": 3100,
-      "currency": "PKR",
-      "image": "",
-      "sizes": ["S", "M", "L", "XL"],
-      "colors": ["Blue", "Red"],
-      "inStock": true,
-      "description": "A classic checked casual shirt designed for everyday comfort and style."
-    },
-    {
-      "id": "mens-casual-002",
-      "name": "Slim Fit Denim Shirt",
-      "brand": "HS Collection",
-      "price": 2999,
-      "originalPrice": 3750,
-      "currency": "PKR",
-      "image": "",
-      "sizes": ["S", "M", "L", "XL"],
-      "colors": ["Blue"],
-      "inStock": true,
-      "description": "A modern slim-fit denim shirt suitable for casual outings."
-    },
-    {
-      "id": "mens-casual-003",
-      "name": "Cotton Oxford Shirt",
-      "brand": "HS Collection",
-      "price": 2799,
-      "originalPrice": 3500,
-      "currency": "PKR",
-      "image": "",
-      "sizes": ["M", "L", "XL"],
-      "colors": ["White", "Sky Blue"],
-      "inStock": true,
-      "description": "A comfortable cotton Oxford shirt with a timeless casual design."
-    },
-    {
-      "id": "mens-casual-004",
-      "name": "Printed Half Sleeve Shirt",
-      "brand": "HS Collection",
-      "price": 2199,
-      "originalPrice": 2750,
-      "currency": "PKR",
-      "image": "",
-      "sizes": ["S", "M", "L", "XL"],
-      "colors": ["Black", "Beige"],
-      "inStock": true,
-      "description": "A stylish printed half-sleeve shirt for relaxed everyday wear."
-    },
-    {
-      "id": "mens-casual-005",
-      "name": "Linen Blend Casual Shirt",
-      "brand": "HS Collection",
-      "price": 3299,
-      "originalPrice": 4100,
-      "currency": "PKR",
-      "image": "",
-      "sizes": ["M", "L", "XL"],
-      "colors": ["Cream", "Olive"],
-      "inStock": true,
-      "description": "A lightweight linen-blend shirt ideal for comfortable casual styling."
-    }
-  ]
-}
+[
+  {
+    "id": "mens-casual-shirts-001",
+    "name": "Mark Taylor Men White Striped Blue Shirt",
+    "category": "mens",
+    "subcategory": "casual-shirts",
+    "price": 2599,
+    "originalPrice": 2599,
+    "currency": "PKR",
+    "image": "/images/products/mens/casual-shirts/001.jpg",
+    "sizes": [
+      "S",
+      "M",
+      "L",
+      "XL"
+    ],
+    "colors": [
+      "Blue"
+    ],
+    "inStock": true,
+    "description": "Mark Taylor Men White Striped Blue Shirt. A blue casual shirts piece made for casual wear, best suited to fall."
+  },
+  {
+    "id": "mens-casual-shirts-002",
+    "name": "Highlander Men Check Navy Blue Shirt",
+    "category": "mens",
+    "subcategory": "casual-shirts",
+    "price": 3999,
+    "originalPrice": 3999,
+    "currency": "PKR",
+    "image": "/images/products/mens/casual-shirts/002.jpg",
+    "sizes": [
+      "S",
+      "M",
+      "L",
+      "XL"
+    ],
+    "colors": [
+      "Navy Blue"
+    ],
+    "inStock": true,
+    "description": "Highlander Men Check Navy Blue Shirt. A navy blue casual shirts piece made for casual wear, best suited to fall."
+  },
+  {
+    "id": "mens-casual-shirts-003",
+    "name": "Mark Taylor Men Red Striped White Shirt",
+    "category": "mens",
+    "subcategory": "casual-shirts",
+    "price": 1999,
+    "originalPrice": 2299,
+    "currency": "PKR",
+    "image": "/images/products/mens/casual-shirts/003.jpg",
+    "sizes": [
+      "S",
+      "M",
+      "L",
+      "XL"
+    ],
+    "colors": [
+      "White"
+    ],
+    "inStock": true,
+    "description": "Mark Taylor Men Red Striped White Shirt. A white casual shirts piece made for casual wear, best suited to fall."
+  },
+  {
+    "id": "mens-casual-shirts-004",
+    "name": "Lee Men Checks Dark Blue Shirt",
+    "category": "mens",
+    "subcategory": "casual-shirts",
+    "price": 1799,
+    "originalPrice": 1799,
+    "currency": "PKR",
+    "image": "/images/products/mens/casual-shirts/004.jpg",
+    "sizes": [
+      "S",
+      "M",
+      "L",
+      "XL"
+    ],
+    "colors": [
+      "White"
+    ],
+    "inStock": true,
+    "description": "Lee Men Checks Dark Blue Shirt. A white casual shirts piece made for casual wear, best suited to winter."
+  },
+  {
+    "id": "mens-casual-shirts-005",
+    "name": "Wrangler Men Taylor Block Check Blue Shirt",
+    "category": "mens",
+    "subcategory": "casual-shirts",
+    "price": 2199,
+    "originalPrice": 2499,
+    "currency": "PKR",
+    "image": "/images/products/mens/casual-shirts/005.jpg",
+    "sizes": [
+      "S",
+      "M",
+      "L",
+      "XL"
+    ],
+    "colors": [
+      "Blue"
+    ],
+    "inStock": true,
+    "description": "Wrangler Men Taylor Block Check Blue Shirt. A blue casual shirts piece made for casual wear, best suited to fall."
+  },
+  {
+    "id": "mens-casual-shirts-006",
+    "name": "Levis Men Check Black Shirts",
+    "category": "mens",
+    "subcategory": "casual-shirts",
+    "price": 3299,
+    "originalPrice": 4299,
+    "currency": "PKR",
+    "image": "/images/products/mens/casual-shirts/006.jpg",
+    "sizes": [
+      "S",
+      "M",
+      "L",
+      "XL"
+    ],
+    "colors": [
+      "Black"
+    ],
+    "inStock": true,
+    "description": "Levis Men Check Black Shirts. A black casual shirts piece made for casual wear, best suited to fall."
+  },
+  {
+    "id": "mens-casual-shirts-007",
+    "name": "Lee Men Solid White Shirts",
+    "category": "mens",
+    "subcategory": "casual-shirts",
+    "price": 2899,
+    "originalPrice": 2899,
+    "currency": "PKR",
+    "image": "/images/products/mens/casual-shirts/007.jpg",
+    "sizes": [
+      "S",
+      "M",
+      "L",
+      "XL"
+    ],
+    "colors": [
+      "White"
+    ],
+    "inStock": true,
+    "description": "Lee Men Solid White Shirts. A white casual shirts piece made for casual wear, best suited to fall."
+  },
+  {
+    "id": "mens-casual-shirts-008",
+    "name": "Flying Machine Men Check Blue Shirts",
+    "category": "mens",
+    "subcategory": "casual-shirts",
+    "price": 3599,
+    "originalPrice": 3599,
+    "currency": "PKR",
+    "image": "/images/products/mens/casual-shirts/008.jpg",
+    "sizes": [
+      "S",
+      "M",
+      "L",
+      "XL"
+    ],
+    "colors": [
+      "Blue"
+    ],
+    "inStock": true,
+    "description": "Flying Machine Men Check Blue Shirts. A blue casual shirts piece made for casual wear, best suited to winter."
+  },
+  {
+    "id": "mens-casual-shirts-009",
+    "name": "John Miller Men Green Check Shirt",
+    "category": "mens",
+    "subcategory": "casual-shirts",
+    "price": 2599,
+    "originalPrice": 3199,
+    "currency": "PKR",
+    "image": "/images/products/mens/casual-shirts/009.jpg",
+    "sizes": [
+      "S",
+      "M",
+      "L",
+      "XL"
+    ],
+    "colors": [
+      "Green"
+    ],
+    "inStock": true,
+    "description": "John Miller Men Green Check Shirt. A green casual shirts piece made for casual wear, best suited to fall."
+  },
+  {
+    "id": "mens-casual-shirts-010",
+    "name": "Spykar Men Stripes Red Shirts",
+    "category": "mens",
+    "subcategory": "casual-shirts",
+    "price": 2699,
+    "originalPrice": 2699,
+    "currency": "PKR",
+    "image": "/images/products/mens/casual-shirts/010.jpg",
+    "sizes": [
+      "S",
+      "M",
+      "L",
+      "XL"
+    ],
+    "colors": [
+      "Red"
+    ],
+    "inStock": true,
+    "description": "Spykar Men Stripes Red Shirts. A red casual shirts piece made for casual wear, best suited to fall."
+  },
+  {
+    "id": "mens-casual-shirts-011",
+    "name": "Scullers Men Check Black Shirts",
+    "category": "mens",
+    "subcategory": "casual-shirts",
+    "price": 3999,
+    "originalPrice": 4599,
+    "currency": "PKR",
+    "image": "/images/products/mens/casual-shirts/011.jpg",
+    "sizes": [
+      "S",
+      "M",
+      "L",
+      "XL"
+    ],
+    "colors": [
+      "Black"
+    ],
+    "inStock": true,
+    "description": "Scullers Men Check Black Shirts. A black casual shirts piece made for casual wear, best suited to fall."
+  },
+  {
+    "id": "mens-casual-shirts-012",
+    "name": "United Colors of Benetton Men Check Red Shirt",
+    "category": "mens",
+    "subcategory": "casual-shirts",
+    "price": 2499,
+    "originalPrice": 3199,
+    "currency": "PKR",
+    "image": "/images/products/mens/casual-shirts/012.jpg",
+    "sizes": [
+      "S",
+      "M",
+      "L",
+      "XL"
+    ],
+    "colors": [
+      "Red"
+    ],
+    "inStock": true,
+    "description": "United Colors of Benetton Men Check Red Shirt. A red casual shirts piece made for casual wear, best suited to fall."
+  },
+  {
+    "id": "mens-casual-shirts-013",
+    "name": "Reid & Taylor Men Check White Shirt",
+    "category": "mens",
+    "subcategory": "casual-shirts",
+    "price": 1999,
+    "originalPrice": 2299,
+    "currency": "PKR",
+    "image": "/images/products/mens/casual-shirts/013.jpg",
+    "sizes": [
+      "S",
+      "M",
+      "L",
+      "XL"
+    ],
+    "colors": [
+      "White"
+    ],
+    "inStock": true,
+    "description": "Reid & Taylor Men Check White Shirt. A white casual shirts piece made for casual wear, best suited to fall."
+  },
+  {
+    "id": "mens-casual-shirts-014",
+    "name": "Basics Men Red Slim Fit Checked Shirt",
+    "category": "mens",
+    "subcategory": "casual-shirts",
+    "price": 2399,
+    "originalPrice": 2399,
+    "currency": "PKR",
+    "image": "/images/products/mens/casual-shirts/014.jpg",
+    "sizes": [
+      "S",
+      "M",
+      "L",
+      "XL"
+    ],
+    "colors": [
+      "Red"
+    ],
+    "inStock": false,
+    "description": "Basics Men Red Slim Fit Checked Shirt. A red casual shirts piece made for casual wear, best suited to fall."
+  },
+  {
+    "id": "mens-casual-shirts-015",
+    "name": "Indigo Nation Men Bling Purple  Striped Shirt",
+    "category": "mens",
+    "subcategory": "casual-shirts",
+    "price": 3799,
+    "originalPrice": 3799,
+    "currency": "PKR",
+    "image": "/images/products/mens/casual-shirts/015.jpg",
+    "sizes": [
+      "S",
+      "M",
+      "L",
+      "XL"
+    ],
+    "colors": [
+      "Purple"
+    ],
+    "inStock": true,
+    "description": "Indigo Nation Men Bling Purple  Striped Shirt. A purple casual shirts piece made for casual wear, best suited to fall."
+  },
+  {
+    "id": "mens-casual-shirts-016",
+    "name": "Scullers Men Solid Maroon Shirts",
+    "category": "mens",
+    "subcategory": "casual-shirts",
+    "price": 2599,
+    "originalPrice": 2599,
+    "currency": "PKR",
+    "image": "/images/products/mens/casual-shirts/016.jpg",
+    "sizes": [
+      "S",
+      "M",
+      "L",
+      "XL"
+    ],
+    "colors": [
+      "Maroon"
+    ],
+    "inStock": true,
+    "description": "Scullers Men Solid Maroon Shirts. A maroon casual shirts piece made for casual wear, best suited to fall."
+  },
+  {
+    "id": "mens-casual-shirts-017",
+    "name": "Scullers Men White Check Shirt",
+    "category": "mens",
+    "subcategory": "casual-shirts",
+    "price": 3499,
+    "originalPrice": 3999,
+    "currency": "PKR",
+    "image": "/images/products/mens/casual-shirts/017.jpg",
+    "sizes": [
+      "S",
+      "M",
+      "L",
+      "XL"
+    ],
+    "colors": [
+      "Blue"
+    ],
+    "inStock": true,
+    "description": "Scullers Men White Check Shirt. A blue casual shirts piece made for casual wear, best suited to fall."
+  },
+  {
+    "id": "mens-casual-shirts-018",
+    "name": "Highlander Men White Striped Shirt",
+    "category": "mens",
+    "subcategory": "casual-shirts",
+    "price": 3799,
+    "originalPrice": 3799,
+    "currency": "PKR",
+    "image": "/images/products/mens/casual-shirts/018.jpg",
+    "sizes": [
+      "S",
+      "M",
+      "L",
+      "XL"
+    ],
+    "colors": [
+      "White"
+    ],
+    "inStock": true,
+    "description": "Highlander Men White Striped Shirt. A white casual shirts piece made for casual wear, best suited to fall."
+  },
+  {
+    "id": "mens-casual-shirts-019",
+    "name": "Scullers Men Check Blue Shirts",
+    "category": "mens",
+    "subcategory": "casual-shirts",
+    "price": 3099,
+    "originalPrice": 3099,
+    "currency": "PKR",
+    "image": "/images/products/mens/casual-shirts/019.jpg",
+    "sizes": [
+      "S",
+      "M",
+      "L",
+      "XL"
+    ],
+    "colors": [
+      "Blue"
+    ],
+    "inStock": true,
+    "description": "Scullers Men Check Blue Shirts. A blue casual shirts piece made for casual wear, best suited to fall."
+  },
+  {
+    "id": "mens-casual-shirts-020",
+    "name": "Probase Men Double Pattern Check White Shirts",
+    "category": "mens",
+    "subcategory": "casual-shirts",
+    "price": 2799,
+    "originalPrice": 2799,
+    "currency": "PKR",
+    "image": "/images/products/mens/casual-shirts/020.jpg",
+    "sizes": [
+      "S",
+      "M",
+      "L",
+      "XL"
+    ],
+    "colors": [
+      "White"
+    ],
+    "inStock": true,
+    "description": "Probase Men Double Pattern Check White Shirts. A white casual shirts piece made for casual wear, best suited to fall."
+  },
+  {
+    "id": "mens-casual-shirts-021",
+    "name": "Lee Men Checks Red Shirt",
+    "category": "mens",
+    "subcategory": "casual-shirts",
+    "price": 3599,
+    "originalPrice": 4499,
+    "currency": "PKR",
+    "image": "/images/products/mens/casual-shirts/021.jpg",
+    "sizes": [
+      "S",
+      "M",
+      "L",
+      "XL"
+    ],
+    "colors": [
+      "Blue"
+    ],
+    "inStock": true,
+    "description": "Lee Men Checks Red Shirt. A blue casual shirts piece made for casual wear, best suited to winter."
+  },
+  {
+    "id": "mens-casual-shirts-022",
+    "name": "Indigo Nation Men Stripes White Shirts",
+    "category": "mens",
+    "subcategory": "casual-shirts",
+    "price": 1899,
+    "originalPrice": 1899,
+    "currency": "PKR",
+    "image": "/images/products/mens/casual-shirts/022.jpg",
+    "sizes": [
+      "S",
+      "M",
+      "L",
+      "XL"
+    ],
+    "colors": [
+      "White"
+    ],
+    "inStock": true,
+    "description": "Indigo Nation Men Stripes White Shirts. A white casual shirts piece made for casual wear, best suited to fall."
+  },
+  {
+    "id": "mens-casual-shirts-023",
+    "name": "Scullers Men Check White Shirts",
+    "category": "mens",
+    "subcategory": "casual-shirts",
+    "price": 2499,
+    "originalPrice": 3099,
+    "currency": "PKR",
+    "image": "/images/products/mens/casual-shirts/023.jpg",
+    "sizes": [
+      "S",
+      "M",
+      "L",
+      "XL"
+    ],
+    "colors": [
+      "White"
+    ],
+    "inStock": true,
+    "description": "Scullers Men Check White Shirts. A white casual shirts piece made for casual wear, best suited to fall."
+  },
+  {
+    "id": "mens-casual-shirts-024",
+    "name": "Indigo Nation Men Blue Check Shirt",
+    "category": "mens",
+    "subcategory": "casual-shirts",
+    "price": 3899,
+    "originalPrice": 4499,
+    "currency": "PKR",
+    "image": "/images/products/mens/casual-shirts/024.jpg",
+    "sizes": [
+      "S",
+      "M",
+      "L",
+      "XL"
+    ],
+    "colors": [
+      "Blue"
+    ],
+    "inStock": true,
+    "description": "Indigo Nation Men Blue Check Shirt. A blue casual shirts piece made for casual wear, best suited to fall."
+  },
+  {
+    "id": "mens-casual-shirts-025",
+    "name": "Spykar Men Ranger Purple-Black Stripe White Shirts",
+    "category": "mens",
+    "subcategory": "casual-shirts",
+    "price": 3899,
+    "originalPrice": 3899,
+    "currency": "PKR",
+    "image": "/images/products/mens/casual-shirts/025.jpg",
+    "sizes": [
+      "S",
+      "M",
+      "L",
+      "XL"
+    ],
+    "colors": [
+      "White"
+    ],
+    "inStock": true,
+    "description": "Spykar Men Ranger Purple-Black Stripe White Shirts. A white casual shirts piece made for casual wear, best suited to fall."
+  },
+  {
+    "id": "mens-casual-shirts-026",
+    "name": "Levis Men Red & White Striped Shirt",
+    "category": "mens",
+    "subcategory": "casual-shirts",
+    "price": 3899,
+    "originalPrice": 4499,
+    "currency": "PKR",
+    "image": "/images/products/mens/casual-shirts/026.jpg",
+    "sizes": [
+      "S",
+      "M",
+      "L",
+      "XL"
+    ],
+    "colors": [
+      "Red"
+    ],
+    "inStock": true,
+    "description": "Levis Men Red & White Striped Shirt. A red casual shirts piece made for casual wear, best suited to fall."
+  },
+  {
+    "id": "mens-casual-shirts-027",
+    "name": "United Colors of Benetton Men Solid Blue Shirts",
+    "category": "mens",
+    "subcategory": "casual-shirts",
+    "price": 2299,
+    "originalPrice": 2899,
+    "currency": "PKR",
+    "image": "/images/products/mens/casual-shirts/027.jpg",
+    "sizes": [
+      "S",
+      "M",
+      "L",
+      "XL"
+    ],
+    "colors": [
+      "Blue"
+    ],
+    "inStock": true,
+    "description": "United Colors of Benetton Men Solid Blue Shirts. A blue casual shirts piece made for casual wear, best suited to fall."
+  },
+  {
+    "id": "mens-casual-shirts-028",
+    "name": "Mark Taylor Men Blue Striped Shirt",
+    "category": "mens",
+    "subcategory": "casual-shirts",
+    "price": 2199,
+    "originalPrice": 2499,
+    "currency": "PKR",
+    "image": "/images/products/mens/casual-shirts/028.jpg",
+    "sizes": [
+      "S",
+      "M",
+      "L",
+      "XL"
+    ],
+    "colors": [
+      "Blue"
+    ],
+    "inStock": true,
+    "description": "Mark Taylor Men Blue Striped Shirt. A blue casual shirts piece made for casual wear, best suited to fall."
+  },
+  {
+    "id": "mens-casual-shirts-029",
+    "name": "Mark Taylor Men Brown Striped Shirt",
+    "category": "mens",
+    "subcategory": "casual-shirts",
+    "price": 2699,
+    "originalPrice": 3499,
+    "currency": "PKR",
+    "image": "/images/products/mens/casual-shirts/029.jpg",
+    "sizes": [
+      "S",
+      "M",
+      "L",
+      "XL"
+    ],
+    "colors": [
+      "Brown"
+    ],
+    "inStock": true,
+    "description": "Mark Taylor Men Brown Striped Shirt. A brown casual shirts piece made for casual wear, best suited to fall."
+  },
+  {
+    "id": "mens-casual-shirts-030",
+    "name": "U.S. Polo Assn. Men Check Navy Blue Shirt",
+    "category": "mens",
+    "subcategory": "casual-shirts",
+    "price": 3499,
+    "originalPrice": 4499,
+    "currency": "PKR",
+    "image": "/images/products/mens/casual-shirts/030.jpg",
+    "sizes": [
+      "S",
+      "M",
+      "L",
+      "XL"
+    ],
+    "colors": [
+      "Navy Blue"
+    ],
+    "inStock": true,
+    "description": "U.S. Polo Assn. Men Check Navy Blue Shirt. A navy blue casual shirts piece made for casual wear, best suited to fall."
+  }
+]

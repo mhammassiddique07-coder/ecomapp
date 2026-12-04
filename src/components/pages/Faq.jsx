@@ -8,11 +8,7 @@ import Footer from '../common/Footer.jsx';
 export default function Faq() {
      let[openAns,setOpenAns]=useState(0)
   return (
-    <>
-    <Header/>
-
-   
-   
+    <> 
     <div>
 
        <section className="py-10 bg-lime-100">
@@ -21,7 +17,7 @@ export default function Faq() {
                 </h2>
 
                 <div className='max-w-[1000px] mx-auto mt-5'>
-                    {faqData.map((obj, index) => {
+                    {faqData.map((obj) => {
                         return (
                             <div key={obj.id} className='border mt-3'>
                                 <h3
@@ -47,7 +43,7 @@ export default function Faq() {
                 </div>
             </section>
     </div>
-    <Footer/>
+
      </>
   )
 }

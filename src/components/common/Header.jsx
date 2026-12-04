@@ -149,6 +149,13 @@ export default function Header() {
               </li>
               <li>
                 <Link
+                to={"/product-api"} 
+                 className="block py-2 px-3">
+                  Product Api
+                </Link>
+              </li>
+              <li>
+                <Link
                 to={"/Contact"} 
                 className="block py-2 px-3">
                   Contact

@@ -10,7 +10,7 @@ export default function Home() {
 
   return (
     <>
-      <Header />
+    
 
       <main className="mx-auto max-w-7xl px-4">
         {availableCollections.map((collection) => (
@@ -28,7 +28,7 @@ export default function Home() {
         )}
       </main>
 
-      <Footer />
+
     </>
   );
 }

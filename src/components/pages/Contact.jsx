@@ -19,7 +19,7 @@ const supportTopics = [
 export default function Contact() {
   return (
     <div className="flex min-h-screen flex-col">
-      <Header />
+    
       <main className="flex-1 bg-stone-50 px-4 py-14 sm:px-6 lg:px-8">
         <div className="mx-auto max-w-6xl">
           <div className="mx-auto max-w-2xl text-center">
@@ -136,7 +136,7 @@ export default function Contact() {
           </div>
         </div>
       </main>
-      <Footer />
+  
     </div>
   )
 }

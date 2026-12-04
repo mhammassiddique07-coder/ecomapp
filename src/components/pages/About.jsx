@@ -4,7 +4,7 @@ import Footer from '../common/Footer'
 export default function About() {
   return (
     <div className="flex min-h-screen flex-col">
-      <Header />
+      
       <main className="flex-1 bg-stone-50 px-4 py-16 sm:px-6 lg:px-8">
         <section className="mx-auto max-w-4xl">
           <p className="text-sm font-semibold uppercase tracking-[0.2em] text-amber-700">
@@ -39,7 +39,7 @@ export default function About() {
           </div>
         </section>
       </main>
-      <Footer />
+    
     </div>
   )
 }
