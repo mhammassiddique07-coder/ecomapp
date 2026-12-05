@@ -1,1 +1,21 @@
-[]
+[
+  {
+    "id": "personal-care-mens-body-wash-001",
+    "name": "BOSS Men Selection Shower Gel",
+    "category": "personal-care",
+    "subcategory": "mens-body-wash",
+    "price": 2399,
+    "originalPrice": 2799,
+    "currency": "PKR",
+    "image": "/images/products/personal-care/mens-body-wash/001.jpg",
+    "sizes": [
+      "100ml",
+      "150ml"
+    ],
+    "colors": [
+      "Silver"
+    ],
+    "inStock": true,
+    "description": "BOSS Men Selection Shower Gel. A silver mens body wash piece made for casual wear, best suited to spring."
+  }
+]

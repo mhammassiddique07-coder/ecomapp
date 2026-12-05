@@ -1,73 +1,632 @@
-
-{
-  "category": "mens",
-  "subcategory": "formal-shirts",
-  "title": "Men's Formal Shirts",
-  "products": [
-    {
-      "id": "mens-formal-001",
-      "name": "Classic White Formal Shirt",
-      "brand": "HS Collection",
-      "price": 2999,
-      "originalPrice": 3500,
-      "currency": "PKR",
-      "image": "",
-      "sizes": ["S", "M", "L", "XL"],
-      "colors": ["White"],
-      "inStock": true,
-      "description": "A classic white formal shirt suitable for office wear and formal occasions."
-    },
-    {
-      "id": "mens-formal-002",
-      "name": "Slim Fit Black Shirt",
-      "brand": "HS Collection",
-      "price": 3199,
-      "originalPrice": 3800,
-      "currency": "PKR",
-      "image": "",
-      "sizes": ["S", "M", "L", "XL"],
-      "colors": ["Black"],
-      "inStock": true,
-      "description": "A modern slim-fit black shirt for a clean and professional look."
-    },
-    {
-      "id": "mens-formal-003",
-      "name": "Light Blue Office Shirt",
-      "brand": "HS Collection",
-      "price": 2799,
-      "originalPrice": 3300,
-      "currency": "PKR",
-      "image": "",
-      "sizes": ["M", "L", "XL"],
-      "colors": ["Light Blue"],
-      "inStock": true,
-      "description": "A comfortable light blue formal shirt designed for everyday office wear."
-    },
-    {
-      "id": "mens-formal-004",
-      "name": "Striped Formal Shirt",
-      "brand": "HS Collection",
-      "price": 3299,
-      "originalPrice": 3900,
-      "currency": "PKR",
-      "image": "",
-      "sizes": ["S", "M", "L", "XL"],
-      "colors": ["Blue", "White"],
-      "inStock": true,
-      "description": "A smart striped formal shirt for business meetings and professional occasions."
-    },
-    {
-      "id": "mens-formal-005",
-      "name": "Premium Grey Formal Shirt",
-      "brand": "HS Collection",
-      "price": 3499,
-      "originalPrice": 4200,
-      "currency": "PKR",
-      "image": "",
-      "sizes": ["M", "L", "XL"],
-      "colors": ["Grey"],
-      "inStock": true,
-      "description": "A premium grey formal shirt combining comfort with a refined appearance."
-    }
-  ]
-}
+[
+  {
+    "id": "mens-formal-shirts-001",
+    "name": "Mark Taylor Men Green Striped Shirt",
+    "category": "mens",
+    "subcategory": "formal-shirts",
+    "price": 5399,
+    "originalPrice": 6699,
+    "currency": "PKR",
+    "image": "/images/products/mens/formal-shirts/001.jpg",
+    "sizes": [
+      "S",
+      "M",
+      "L",
+      "XL"
+    ],
+    "colors": [
+      "Green"
+    ],
+    "inStock": true,
+    "description": "Mark Taylor Men Green Striped Shirt. A green formal shirts piece made for formal wear, best suited to fall."
+  },
+  {
+    "id": "mens-formal-shirts-002",
+    "name": "Arrow Men Grey Check Shirt",
+    "category": "mens",
+    "subcategory": "formal-shirts",
+    "price": 4899,
+    "originalPrice": 5599,
+    "currency": "PKR",
+    "image": "/images/products/mens/formal-shirts/002.jpg",
+    "sizes": [
+      "S",
+      "M",
+      "L",
+      "XL"
+    ],
+    "colors": [
+      "Grey"
+    ],
+    "inStock": true,
+    "description": "Arrow Men Grey Check Shirt. A grey formal shirts piece made for formal wear, best suited to summer."
+  },
+  {
+    "id": "mens-formal-shirts-003",
+    "name": "Arrow Men Maroon Striped Slim Fit Shirt",
+    "category": "mens",
+    "subcategory": "formal-shirts",
+    "price": 5199,
+    "originalPrice": 6799,
+    "currency": "PKR",
+    "image": "/images/products/mens/formal-shirts/003.jpg",
+    "sizes": [
+      "S",
+      "M",
+      "L",
+      "XL"
+    ],
+    "colors": [
+      "Maroon"
+    ],
+    "inStock": true,
+    "description": "Arrow Men Maroon Striped Slim Fit Shirt. A maroon formal shirts piece made for formal wear, best suited to summer."
+  },
+  {
+    "id": "mens-formal-shirts-004",
+    "name": "John Miller Men Striped Blue Shirt",
+    "category": "mens",
+    "subcategory": "formal-shirts",
+    "price": 2599,
+    "originalPrice": 2599,
+    "currency": "PKR",
+    "image": "/images/products/mens/formal-shirts/004.jpg",
+    "sizes": [
+      "S",
+      "M",
+      "L",
+      "XL"
+    ],
+    "colors": [
+      "Blue"
+    ],
+    "inStock": false,
+    "description": "John Miller Men Striped Blue Shirt. A blue formal shirts piece made for formal wear, best suited to summer."
+  },
+  {
+    "id": "mens-formal-shirts-005",
+    "name": "Peter England Men Stripes Blue Shirt",
+    "category": "mens",
+    "subcategory": "formal-shirts",
+    "price": 2699,
+    "originalPrice": 3399,
+    "currency": "PKR",
+    "image": "/images/products/mens/formal-shirts/005.jpg",
+    "sizes": [
+      "S",
+      "M",
+      "L",
+      "XL"
+    ],
+    "colors": [
+      "Blue"
+    ],
+    "inStock": true,
+    "description": "Peter England Men Stripes Blue Shirt. A blue formal shirts piece made for formal wear, best suited to fall."
+  },
+  {
+    "id": "mens-formal-shirts-006",
+    "name": "Black Coffee Men Check White Shirt",
+    "category": "mens",
+    "subcategory": "formal-shirts",
+    "price": 2599,
+    "originalPrice": 2599,
+    "currency": "PKR",
+    "image": "/images/products/mens/formal-shirts/006.jpg",
+    "sizes": [
+      "S",
+      "M",
+      "L",
+      "XL"
+    ],
+    "colors": [
+      "White"
+    ],
+    "inStock": true,
+    "description": "Black Coffee Men Check White Shirt. A white formal shirts piece made for formal wear, best suited to fall."
+  },
+  {
+    "id": "mens-formal-shirts-007",
+    "name": "Mark Taylor Men Grey Striped Shirt",
+    "category": "mens",
+    "subcategory": "formal-shirts",
+    "price": 5199,
+    "originalPrice": 5199,
+    "currency": "PKR",
+    "image": "/images/products/mens/formal-shirts/007.jpg",
+    "sizes": [
+      "S",
+      "M",
+      "L",
+      "XL"
+    ],
+    "colors": [
+      "Grey"
+    ],
+    "inStock": true,
+    "description": "Mark Taylor Men Grey Striped Shirt. A grey formal shirts piece made for formal wear, best suited to fall."
+  },
+  {
+    "id": "mens-formal-shirts-008",
+    "name": "Arrow Men Solid White Shirts",
+    "category": "mens",
+    "subcategory": "formal-shirts",
+    "price": 3799,
+    "originalPrice": 4899,
+    "currency": "PKR",
+    "image": "/images/products/mens/formal-shirts/008.jpg",
+    "sizes": [
+      "S",
+      "M",
+      "L",
+      "XL"
+    ],
+    "colors": [
+      "White"
+    ],
+    "inStock": true,
+    "description": "Arrow Men Solid White Shirts. A white formal shirts piece made for formal wear, best suited to fall."
+  },
+  {
+    "id": "mens-formal-shirts-009",
+    "name": "John Miller Men Striped Black Shirt",
+    "category": "mens",
+    "subcategory": "formal-shirts",
+    "price": 4799,
+    "originalPrice": 4799,
+    "currency": "PKR",
+    "image": "/images/products/mens/formal-shirts/009.jpg",
+    "sizes": [
+      "S",
+      "M",
+      "L",
+      "XL"
+    ],
+    "colors": [
+      "Black"
+    ],
+    "inStock": true,
+    "description": "John Miller Men Striped Black Shirt. A black formal shirts piece made for formal wear, best suited to summer."
+  },
+  {
+    "id": "mens-formal-shirts-010",
+    "name": "Indigo Nation Men Striped Black Shirt",
+    "category": "mens",
+    "subcategory": "formal-shirts",
+    "price": 3499,
+    "originalPrice": 3999,
+    "currency": "PKR",
+    "image": "/images/products/mens/formal-shirts/010.jpg",
+    "sizes": [
+      "S",
+      "M",
+      "L",
+      "XL"
+    ],
+    "colors": [
+      "Black"
+    ],
+    "inStock": true,
+    "description": "Indigo Nation Men Striped Black Shirt. A black formal shirts piece made for formal wear, best suited to summer."
+  },
+  {
+    "id": "mens-formal-shirts-011",
+    "name": "John Players Men Solid Blue Shirt",
+    "category": "mens",
+    "subcategory": "formal-shirts",
+    "price": 3899,
+    "originalPrice": 4899,
+    "currency": "PKR",
+    "image": "/images/products/mens/formal-shirts/011.jpg",
+    "sizes": [
+      "S",
+      "M",
+      "L",
+      "XL"
+    ],
+    "colors": [
+      "Blue"
+    ],
+    "inStock": true,
+    "description": "John Players Men Solid Blue Shirt. A blue formal shirts piece made for formal wear, best suited to summer."
+  },
+  {
+    "id": "mens-formal-shirts-012",
+    "name": "Arrow Men Blue Striped Shirt",
+    "category": "mens",
+    "subcategory": "formal-shirts",
+    "price": 4399,
+    "originalPrice": 4399,
+    "currency": "PKR",
+    "image": "/images/products/mens/formal-shirts/012.jpg",
+    "sizes": [
+      "S",
+      "M",
+      "L",
+      "XL"
+    ],
+    "colors": [
+      "Blue"
+    ],
+    "inStock": true,
+    "description": "Arrow Men Blue Striped Shirt. A blue formal shirts piece made for formal wear, best suited to fall."
+  },
+  {
+    "id": "mens-formal-shirts-013",
+    "name": "Belmonte Men Check Purple Shirts",
+    "category": "mens",
+    "subcategory": "formal-shirts",
+    "price": 4299,
+    "originalPrice": 4899,
+    "currency": "PKR",
+    "image": "/images/products/mens/formal-shirts/013.jpg",
+    "sizes": [
+      "S",
+      "M",
+      "L",
+      "XL"
+    ],
+    "colors": [
+      "Purple"
+    ],
+    "inStock": true,
+    "description": "Belmonte Men Check Purple Shirts. A purple formal shirts piece made for formal wear, best suited to fall."
+  },
+  {
+    "id": "mens-formal-shirts-014",
+    "name": "Peter England Men Stripes Blue Shirt",
+    "category": "mens",
+    "subcategory": "formal-shirts",
+    "price": 3199,
+    "originalPrice": 3999,
+    "currency": "PKR",
+    "image": "/images/products/mens/formal-shirts/014.jpg",
+    "sizes": [
+      "S",
+      "M",
+      "L",
+      "XL"
+    ],
+    "colors": [
+      "Blue"
+    ],
+    "inStock": true,
+    "description": "Peter England Men Stripes Blue Shirt. A blue formal shirts piece made for formal wear, best suited to fall."
+  },
+  {
+    "id": "mens-formal-shirts-015",
+    "name": "Arrow Men Stripes White Shirts",
+    "category": "mens",
+    "subcategory": "formal-shirts",
+    "price": 5299,
+    "originalPrice": 5299,
+    "currency": "PKR",
+    "image": "/images/products/mens/formal-shirts/015.jpg",
+    "sizes": [
+      "S",
+      "M",
+      "L",
+      "XL"
+    ],
+    "colors": [
+      "White"
+    ],
+    "inStock": true,
+    "description": "Arrow Men Stripes White Shirts. A white formal shirts piece made for formal wear, best suited to fall."
+  },
+  {
+    "id": "mens-formal-shirts-016",
+    "name": "Indigo Nation Men Stripes Black Shirts",
+    "category": "mens",
+    "subcategory": "formal-shirts",
+    "price": 2599,
+    "originalPrice": 3399,
+    "currency": "PKR",
+    "image": "/images/products/mens/formal-shirts/016.jpg",
+    "sizes": [
+      "S",
+      "M",
+      "L",
+      "XL"
+    ],
+    "colors": [
+      "Black"
+    ],
+    "inStock": true,
+    "description": "Indigo Nation Men Stripes Black Shirts. A black formal shirts piece made for formal wear, best suited to fall."
+  },
+  {
+    "id": "mens-formal-shirts-017",
+    "name": "Arrow Men Grey Striped Shirt",
+    "category": "mens",
+    "subcategory": "formal-shirts",
+    "price": 2499,
+    "originalPrice": 3199,
+    "currency": "PKR",
+    "image": "/images/products/mens/formal-shirts/017.jpg",
+    "sizes": [
+      "S",
+      "M",
+      "L",
+      "XL"
+    ],
+    "colors": [
+      "Grey"
+    ],
+    "inStock": true,
+    "description": "Arrow Men Grey Striped Shirt. A grey formal shirts piece made for formal wear, best suited to summer."
+  },
+  {
+    "id": "mens-formal-shirts-018",
+    "name": "Belmonte Men Check Blue Shirts",
+    "category": "mens",
+    "subcategory": "formal-shirts",
+    "price": 2599,
+    "originalPrice": 2999,
+    "currency": "PKR",
+    "image": "/images/products/mens/formal-shirts/018.jpg",
+    "sizes": [
+      "S",
+      "M",
+      "L",
+      "XL"
+    ],
+    "colors": [
+      "Blue"
+    ],
+    "inStock": true,
+    "description": "Belmonte Men Check Blue Shirts. A blue formal shirts piece made for formal wear, best suited to fall."
+  },
+  {
+    "id": "mens-formal-shirts-019",
+    "name": "Mark Taylor Men White Red & Blue Stripe Shirt",
+    "category": "mens",
+    "subcategory": "formal-shirts",
+    "price": 4499,
+    "originalPrice": 4499,
+    "currency": "PKR",
+    "image": "/images/products/mens/formal-shirts/019.jpg",
+    "sizes": [
+      "S",
+      "M",
+      "L",
+      "XL"
+    ],
+    "colors": [
+      "Red"
+    ],
+    "inStock": true,
+    "description": "Mark Taylor Men White Red & Blue Stripe Shirt. A red formal shirts piece made for formal wear, best suited to fall."
+  },
+  {
+    "id": "mens-formal-shirts-020",
+    "name": "Genesis Men Red Striped Shirt",
+    "category": "mens",
+    "subcategory": "formal-shirts",
+    "price": 4699,
+    "originalPrice": 4699,
+    "currency": "PKR",
+    "image": "/images/products/mens/formal-shirts/020.jpg",
+    "sizes": [
+      "S",
+      "M",
+      "L",
+      "XL"
+    ],
+    "colors": [
+      "Red"
+    ],
+    "inStock": true,
+    "description": "Genesis Men Red Striped Shirt. A red formal shirts piece made for formal wear, best suited to fall."
+  },
+  {
+    "id": "mens-formal-shirts-021",
+    "name": "Black Coffee Men Stripes White Shirt",
+    "category": "mens",
+    "subcategory": "formal-shirts",
+    "price": 2999,
+    "originalPrice": 2999,
+    "currency": "PKR",
+    "image": "/images/products/mens/formal-shirts/021.jpg",
+    "sizes": [
+      "S",
+      "M",
+      "L",
+      "XL"
+    ],
+    "colors": [
+      "White"
+    ],
+    "inStock": true,
+    "description": "Black Coffee Men Stripes White Shirt. A white formal shirts piece made for formal wear, best suited to fall."
+  },
+  {
+    "id": "mens-formal-shirts-022",
+    "name": "Arrow Men Solid White Shirts",
+    "category": "mens",
+    "subcategory": "formal-shirts",
+    "price": 3099,
+    "originalPrice": 3599,
+    "currency": "PKR",
+    "image": "/images/products/mens/formal-shirts/022.jpg",
+    "sizes": [
+      "S",
+      "M",
+      "L",
+      "XL"
+    ],
+    "colors": [
+      "White"
+    ],
+    "inStock": true,
+    "description": "Arrow Men Solid White Shirts. A white formal shirts piece made for formal wear, best suited to fall."
+  },
+  {
+    "id": "mens-formal-shirts-023",
+    "name": "Peter England Men Check Purple Shirt",
+    "category": "mens",
+    "subcategory": "formal-shirts",
+    "price": 4299,
+    "originalPrice": 4299,
+    "currency": "PKR",
+    "image": "/images/products/mens/formal-shirts/023.jpg",
+    "sizes": [
+      "S",
+      "M",
+      "L",
+      "XL"
+    ],
+    "colors": [
+      "Purple"
+    ],
+    "inStock": true,
+    "description": "Peter England Men Check Purple Shirt. A purple formal shirts piece made for formal wear, best suited to fall."
+  },
+  {
+    "id": "mens-formal-shirts-024",
+    "name": "Mark Taylor Men Purple Striped Shirt",
+    "category": "mens",
+    "subcategory": "formal-shirts",
+    "price": 3099,
+    "originalPrice": 3099,
+    "currency": "PKR",
+    "image": "/images/products/mens/formal-shirts/024.jpg",
+    "sizes": [
+      "S",
+      "M",
+      "L",
+      "XL"
+    ],
+    "colors": [
+      "Purple"
+    ],
+    "inStock": true,
+    "description": "Mark Taylor Men Purple Striped Shirt. A purple formal shirts piece made for formal wear, best suited to summer."
+  },
+  {
+    "id": "mens-formal-shirts-025",
+    "name": "Arrow New York Men Check Navy Blue Slim Fit Shirt",
+    "category": "mens",
+    "subcategory": "formal-shirts",
+    "price": 2899,
+    "originalPrice": 3299,
+    "currency": "PKR",
+    "image": "/images/products/mens/formal-shirts/025.jpg",
+    "sizes": [
+      "S",
+      "M",
+      "L",
+      "XL"
+    ],
+    "colors": [
+      "Navy Blue"
+    ],
+    "inStock": true,
+    "description": "Arrow New York Men Check Navy Blue Slim Fit Shirt. A navy blue formal shirts piece made for formal wear, best suited to summer."
+  },
+  {
+    "id": "mens-formal-shirts-026",
+    "name": "John Miller Men white stripe Blue Shirts",
+    "category": "mens",
+    "subcategory": "formal-shirts",
+    "price": 3799,
+    "originalPrice": 4699,
+    "currency": "PKR",
+    "image": "/images/products/mens/formal-shirts/026.jpg",
+    "sizes": [
+      "S",
+      "M",
+      "L",
+      "XL"
+    ],
+    "colors": [
+      "Purple"
+    ],
+    "inStock": true,
+    "description": "John Miller Men white stripe Blue Shirts. A purple formal shirts piece made for formal wear, best suited to fall."
+  },
+  {
+    "id": "mens-formal-shirts-027",
+    "name": "Mark Taylor Men Striped Blue Shirt",
+    "category": "mens",
+    "subcategory": "formal-shirts",
+    "price": 4799,
+    "originalPrice": 6199,
+    "currency": "PKR",
+    "image": "/images/products/mens/formal-shirts/027.jpg",
+    "sizes": [
+      "S",
+      "M",
+      "L",
+      "XL"
+    ],
+    "colors": [
+      "Blue"
+    ],
+    "inStock": true,
+    "description": "Mark Taylor Men Striped Blue Shirt. A blue formal shirts piece made for formal wear, best suited to summer."
+  },
+  {
+    "id": "mens-formal-shirts-028",
+    "name": "Mark Taylor Men Striped Blue Shirt",
+    "category": "mens",
+    "subcategory": "formal-shirts",
+    "price": 2899,
+    "originalPrice": 3799,
+    "currency": "PKR",
+    "image": "/images/products/mens/formal-shirts/028.jpg",
+    "sizes": [
+      "S",
+      "M",
+      "L",
+      "XL"
+    ],
+    "colors": [
+      "Blue"
+    ],
+    "inStock": false,
+    "description": "Mark Taylor Men Striped Blue Shirt. A blue formal shirts piece made for formal wear, best suited to summer."
+  },
+  {
+    "id": "mens-formal-shirts-029",
+    "name": "John Miller Men Striped Purple Shirt",
+    "category": "mens",
+    "subcategory": "formal-shirts",
+    "price": 4599,
+    "originalPrice": 4599,
+    "currency": "PKR",
+    "image": "/images/products/mens/formal-shirts/029.jpg",
+    "sizes": [
+      "S",
+      "M",
+      "L",
+      "XL"
+    ],
+    "colors": [
+      "Purple"
+    ],
+    "inStock": true,
+    "description": "John Miller Men Striped Purple Shirt. A purple formal shirts piece made for formal wear, best suited to summer."
+  },
+  {
+    "id": "mens-formal-shirts-030",
+    "name": "Mark Taylor Men Blue Striped Shirt",
+    "category": "mens",
+    "subcategory": "formal-shirts",
+    "price": 3199,
+    "originalPrice": 3199,
+    "currency": "PKR",
+    "image": "/images/products/mens/formal-shirts/030.jpg",
+    "sizes": [
+      "S",
+      "M",
+      "L",
+      "XL"
+    ],
+    "colors": [
+      "Blue"
+    ],
+    "inStock": true,
+    "description": "Mark Taylor Men Blue Striped Shirt. A blue formal shirts piece made for formal wear, best suited to fall."
+  }
+]

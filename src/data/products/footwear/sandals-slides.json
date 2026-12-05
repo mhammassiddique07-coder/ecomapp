@@ -1,1 +1,692 @@
-[]
+[
+  {
+    "id": "footwear-sandals-slides-001",
+    "name": "Carlton London Men Brown Strapped Sandal",
+    "category": "footwear",
+    "subcategory": "sandals-slides",
+    "price": 3399,
+    "originalPrice": 3399,
+    "currency": "PKR",
+    "image": "/images/products/footwear/sandals-slides/001.jpg",
+    "sizes": [
+      "38",
+      "39",
+      "40",
+      "41",
+      "42",
+      "43"
+    ],
+    "colors": [
+      "Brown"
+    ],
+    "inStock": false,
+    "description": "Carlton London Men Brown Strapped Sandal. A brown sandals slides piece made for casual wear, best suited to fall."
+  },
+  {
+    "id": "footwear-sandals-slides-002",
+    "name": "Franco Leone Men Casual Black Sandals",
+    "category": "footwear",
+    "subcategory": "sandals-slides",
+    "price": 2399,
+    "originalPrice": 2399,
+    "currency": "PKR",
+    "image": "/images/products/footwear/sandals-slides/002.jpg",
+    "sizes": [
+      "38",
+      "39",
+      "40",
+      "41",
+      "42",
+      "43"
+    ],
+    "colors": [
+      "Black"
+    ],
+    "inStock": true,
+    "description": "Franco Leone Men Casual Black Sandals. A black sandals slides piece made for casual wear, best suited to summer."
+  },
+  {
+    "id": "footwear-sandals-slides-003",
+    "name": "Red Tape Men Casual Light Brown Floater",
+    "category": "footwear",
+    "subcategory": "sandals-slides",
+    "price": 2899,
+    "originalPrice": 3299,
+    "currency": "PKR",
+    "image": "/images/products/footwear/sandals-slides/003.jpg",
+    "sizes": [
+      "38",
+      "39",
+      "40",
+      "41",
+      "42",
+      "43"
+    ],
+    "colors": [
+      "Brown"
+    ],
+    "inStock": true,
+    "description": "Red Tape Men Casual Light Brown Floater. A brown sandals slides piece made for casual wear, best suited to winter."
+  },
+  {
+    "id": "footwear-sandals-slides-004",
+    "name": "Ganuchi Men Brown Sandals",
+    "category": "footwear",
+    "subcategory": "sandals-slides",
+    "price": 3299,
+    "originalPrice": 4099,
+    "currency": "PKR",
+    "image": "/images/products/footwear/sandals-slides/004.jpg",
+    "sizes": [
+      "38",
+      "39",
+      "40",
+      "41",
+      "42",
+      "43"
+    ],
+    "colors": [
+      "Brown"
+    ],
+    "inStock": true,
+    "description": "Ganuchi Men Brown Sandals. A brown sandals slides piece made for casual wear, best suited to fall."
+  },
+  {
+    "id": "footwear-sandals-slides-005",
+    "name": "Franco Leone Men Brown Sandals",
+    "category": "footwear",
+    "subcategory": "sandals-slides",
+    "price": 2199,
+    "originalPrice": 2199,
+    "currency": "PKR",
+    "image": "/images/products/footwear/sandals-slides/005.jpg",
+    "sizes": [
+      "38",
+      "39",
+      "40",
+      "41",
+      "42",
+      "43"
+    ],
+    "colors": [
+      "Brown"
+    ],
+    "inStock": true,
+    "description": "Franco Leone Men Brown Sandals. A brown sandals slides piece made for casual wear, best suited to summer."
+  },
+  {
+    "id": "footwear-sandals-slides-006",
+    "name": "Coolers Men Black Sandals",
+    "category": "footwear",
+    "subcategory": "sandals-slides",
+    "price": 1799,
+    "originalPrice": 2199,
+    "currency": "PKR",
+    "image": "/images/products/footwear/sandals-slides/006.jpg",
+    "sizes": [
+      "38",
+      "39",
+      "40",
+      "41",
+      "42",
+      "43"
+    ],
+    "colors": [
+      "Black"
+    ],
+    "inStock": true,
+    "description": "Coolers Men Black Sandals. A black sandals slides piece made for casual wear, best suited to summer."
+  },
+  {
+    "id": "footwear-sandals-slides-007",
+    "name": "Puma Men Black Floater",
+    "category": "footwear",
+    "subcategory": "sandals-slides",
+    "price": 3099,
+    "originalPrice": 3599,
+    "currency": "PKR",
+    "image": "/images/products/footwear/sandals-slides/007.jpg",
+    "sizes": [
+      "38",
+      "39",
+      "40",
+      "41",
+      "42",
+      "43"
+    ],
+    "colors": [
+      "Black"
+    ],
+    "inStock": true,
+    "description": "Puma Men Black Floater. A black sandals slides piece made for casual wear, best suited to summer."
+  },
+  {
+    "id": "footwear-sandals-slides-008",
+    "name": "Coolers Men Brown Sandals",
+    "category": "footwear",
+    "subcategory": "sandals-slides",
+    "price": 2399,
+    "originalPrice": 3099,
+    "currency": "PKR",
+    "image": "/images/products/footwear/sandals-slides/008.jpg",
+    "sizes": [
+      "38",
+      "39",
+      "40",
+      "41",
+      "42",
+      "43"
+    ],
+    "colors": [
+      "Brown"
+    ],
+    "inStock": true,
+    "description": "Coolers Men Brown Sandals. A brown sandals slides piece made for casual wear, best suited to summer."
+  },
+  {
+    "id": "footwear-sandals-slides-009",
+    "name": "iPanema Women Neo White Flip Flops",
+    "category": "footwear",
+    "subcategory": "sandals-slides",
+    "price": 1699,
+    "originalPrice": 1699,
+    "currency": "PKR",
+    "image": "/images/products/footwear/sandals-slides/009.jpg",
+    "sizes": [
+      "38",
+      "39",
+      "40",
+      "41",
+      "42",
+      "43"
+    ],
+    "colors": [
+      "White"
+    ],
+    "inStock": true,
+    "description": "iPanema Women Neo White Flip Flops. A white sandals slides piece made for casual wear, best suited to winter."
+  },
+  {
+    "id": "footwear-sandals-slides-010",
+    "name": "Gliders Men Navy Blue Sandals",
+    "category": "footwear",
+    "subcategory": "sandals-slides",
+    "price": 4299,
+    "originalPrice": 4899,
+    "currency": "PKR",
+    "image": "/images/products/footwear/sandals-slides/010.jpg",
+    "sizes": [
+      "38",
+      "39",
+      "40",
+      "41",
+      "42",
+      "43"
+    ],
+    "colors": [
+      "Navy Blue"
+    ],
+    "inStock": true,
+    "description": "Gliders Men Navy Blue Sandals. A navy blue sandals slides piece made for casual wear, best suited to summer."
+  },
+  {
+    "id": "footwear-sandals-slides-011",
+    "name": "Lee Cooper Men Casual Black Sandals",
+    "category": "footwear",
+    "subcategory": "sandals-slides",
+    "price": 3899,
+    "originalPrice": 3899,
+    "currency": "PKR",
+    "image": "/images/products/footwear/sandals-slides/011.jpg",
+    "sizes": [
+      "38",
+      "39",
+      "40",
+      "41",
+      "42",
+      "43"
+    ],
+    "colors": [
+      "Black"
+    ],
+    "inStock": true,
+    "description": "Lee Cooper Men Casual Black Sandals. A black sandals slides piece made for casual wear, best suited to fall."
+  },
+  {
+    "id": "footwear-sandals-slides-012",
+    "name": "iPanema Women Black Flip Flops",
+    "category": "footwear",
+    "subcategory": "sandals-slides",
+    "price": 1499,
+    "originalPrice": 1899,
+    "currency": "PKR",
+    "image": "/images/products/footwear/sandals-slides/012.jpg",
+    "sizes": [
+      "38",
+      "39",
+      "40",
+      "41",
+      "42",
+      "43"
+    ],
+    "colors": [
+      "Black"
+    ],
+    "inStock": true,
+    "description": "iPanema Women Black Flip Flops. A black sandals slides piece made for casual wear, best suited to winter."
+  },
+  {
+    "id": "footwear-sandals-slides-013",
+    "name": "Quiksilver Men Black & Blue Flip Flops",
+    "category": "footwear",
+    "subcategory": "sandals-slides",
+    "price": 3699,
+    "originalPrice": 4299,
+    "currency": "PKR",
+    "image": "/images/products/footwear/sandals-slides/013.jpg",
+    "sizes": [
+      "38",
+      "39",
+      "40",
+      "41",
+      "42",
+      "43"
+    ],
+    "colors": [
+      "Black"
+    ],
+    "inStock": true,
+    "description": "Quiksilver Men Black & Blue Flip Flops. A black sandals slides piece made for casual wear, best suited to summer."
+  },
+  {
+    "id": "footwear-sandals-slides-014",
+    "name": "ADIDAS Men Adi Cells Black Flip Flops",
+    "category": "footwear",
+    "subcategory": "sandals-slides",
+    "price": 2099,
+    "originalPrice": 2399,
+    "currency": "PKR",
+    "image": "/images/products/footwear/sandals-slides/014.jpg",
+    "sizes": [
+      "38",
+      "39",
+      "40",
+      "41",
+      "42",
+      "43"
+    ],
+    "colors": [
+      "Black"
+    ],
+    "inStock": true,
+    "description": "ADIDAS Men Adi Cells Black Flip Flops. A black sandals slides piece made for casual wear, best suited to summer."
+  },
+  {
+    "id": "footwear-sandals-slides-015",
+    "name": "Ganuchi Men Black Sandal",
+    "category": "footwear",
+    "subcategory": "sandals-slides",
+    "price": 1199,
+    "originalPrice": 1499,
+    "currency": "PKR",
+    "image": "/images/products/footwear/sandals-slides/015.jpg",
+    "sizes": [
+      "38",
+      "39",
+      "40",
+      "41",
+      "42",
+      "43"
+    ],
+    "colors": [
+      "Black"
+    ],
+    "inStock": true,
+    "description": "Ganuchi Men Black Sandal. A black sandals slides piece made for casual wear, best suited to fall."
+  },
+  {
+    "id": "footwear-sandals-slides-016",
+    "name": "Lotto Men Laos Grey Floater",
+    "category": "footwear",
+    "subcategory": "sandals-slides",
+    "price": 3399,
+    "originalPrice": 4199,
+    "currency": "PKR",
+    "image": "/images/products/footwear/sandals-slides/016.jpg",
+    "sizes": [
+      "38",
+      "39",
+      "40",
+      "41",
+      "42",
+      "43"
+    ],
+    "colors": [
+      "Grey"
+    ],
+    "inStock": true,
+    "description": "Lotto Men Laos Grey Floater. A grey sandals slides piece made for casual wear, best suited to summer."
+  },
+  {
+    "id": "footwear-sandals-slides-017",
+    "name": "Playboy Men Green Flip Flops",
+    "category": "footwear",
+    "subcategory": "sandals-slides",
+    "price": 2999,
+    "originalPrice": 3699,
+    "currency": "PKR",
+    "image": "/images/products/footwear/sandals-slides/017.jpg",
+    "sizes": [
+      "38",
+      "39",
+      "40",
+      "41",
+      "42",
+      "43"
+    ],
+    "colors": [
+      "Green"
+    ],
+    "inStock": true,
+    "description": "Playboy Men Green Flip Flops. A green sandals slides piece made for casual wear, best suited to winter."
+  },
+  {
+    "id": "footwear-sandals-slides-018",
+    "name": "Lotto Men Sting  Black Sandals",
+    "category": "footwear",
+    "subcategory": "sandals-slides",
+    "price": 1399,
+    "originalPrice": 1399,
+    "currency": "PKR",
+    "image": "/images/products/footwear/sandals-slides/018.jpg",
+    "sizes": [
+      "38",
+      "39",
+      "40",
+      "41",
+      "42",
+      "43"
+    ],
+    "colors": [
+      "Black"
+    ],
+    "inStock": true,
+    "description": "Lotto Men Sting  Black Sandals. A black sandals slides piece made for casual wear, best suited to fall."
+  },
+  {
+    "id": "footwear-sandals-slides-019",
+    "name": "Red Tape Men Casual Black Sandals",
+    "category": "footwear",
+    "subcategory": "sandals-slides",
+    "price": 3799,
+    "originalPrice": 4899,
+    "currency": "PKR",
+    "image": "/images/products/footwear/sandals-slides/019.jpg",
+    "sizes": [
+      "38",
+      "39",
+      "40",
+      "41",
+      "42",
+      "43"
+    ],
+    "colors": [
+      "Black"
+    ],
+    "inStock": true,
+    "description": "Red Tape Men Casual Black Sandals. A black sandals slides piece made for casual wear, best suited to winter."
+  },
+  {
+    "id": "footwear-sandals-slides-020",
+    "name": "Lee Cooper Men Brown Sandals",
+    "category": "footwear",
+    "subcategory": "sandals-slides",
+    "price": 4399,
+    "originalPrice": 4399,
+    "currency": "PKR",
+    "image": "/images/products/footwear/sandals-slides/020.jpg",
+    "sizes": [
+      "38",
+      "39",
+      "40",
+      "41",
+      "42",
+      "43"
+    ],
+    "colors": [
+      "Brown"
+    ],
+    "inStock": true,
+    "description": "Lee Cooper Men Brown Sandals. A brown sandals slides piece made for casual wear, best suited to summer."
+  },
+  {
+    "id": "footwear-sandals-slides-021",
+    "name": "Estd. 1977 Men Black Sandals",
+    "category": "footwear",
+    "subcategory": "sandals-slides",
+    "price": 1199,
+    "originalPrice": 1199,
+    "currency": "PKR",
+    "image": "/images/products/footwear/sandals-slides/021.jpg",
+    "sizes": [
+      "38",
+      "39",
+      "40",
+      "41",
+      "42",
+      "43"
+    ],
+    "colors": [
+      "Black"
+    ],
+    "inStock": true,
+    "description": "Estd. 1977 Men Black Sandals. A black sandals slides piece made for casual wear, best suited to summer."
+  },
+  {
+    "id": "footwear-sandals-slides-022",
+    "name": "Red Chief Men Brown Sandals",
+    "category": "footwear",
+    "subcategory": "sandals-slides",
+    "price": 1999,
+    "originalPrice": 2299,
+    "currency": "PKR",
+    "image": "/images/products/footwear/sandals-slides/022.jpg",
+    "sizes": [
+      "38",
+      "39",
+      "40",
+      "41",
+      "42",
+      "43"
+    ],
+    "colors": [
+      "Brown"
+    ],
+    "inStock": true,
+    "description": "Red Chief Men Brown Sandals. A brown sandals slides piece made for casual wear, best suited to winter."
+  },
+  {
+    "id": "footwear-sandals-slides-023",
+    "name": "Puma Men's Neon Cat Black Yellow Flip Flop",
+    "category": "footwear",
+    "subcategory": "sandals-slides",
+    "price": 2599,
+    "originalPrice": 2599,
+    "currency": "PKR",
+    "image": "/images/products/footwear/sandals-slides/023.jpg",
+    "sizes": [
+      "38",
+      "39",
+      "40",
+      "41",
+      "42",
+      "43"
+    ],
+    "colors": [
+      "Black"
+    ],
+    "inStock": true,
+    "description": "Puma Men's Neon Cat Black Yellow Flip Flop. A black sandals slides piece made for casual wear, best suited to summer."
+  },
+  {
+    "id": "footwear-sandals-slides-024",
+    "name": "ADIDAS Men Spry Wine Black Sandal",
+    "category": "footwear",
+    "subcategory": "sandals-slides",
+    "price": 1599,
+    "originalPrice": 1799,
+    "currency": "PKR",
+    "image": "/images/products/footwear/sandals-slides/024.jpg",
+    "sizes": [
+      "38",
+      "39",
+      "40",
+      "41",
+      "42",
+      "43"
+    ],
+    "colors": [
+      "Brown"
+    ],
+    "inStock": true,
+    "description": "ADIDAS Men Spry Wine Black Sandal. A brown sandals slides piece made for casual wear, best suited to fall."
+  },
+  {
+    "id": "footwear-sandals-slides-025",
+    "name": "Lotto Women Lavender Blossom Flip Flops",
+    "category": "footwear",
+    "subcategory": "sandals-slides",
+    "price": 2399,
+    "originalPrice": 2999,
+    "currency": "PKR",
+    "image": "/images/products/footwear/sandals-slides/025.jpg",
+    "sizes": [
+      "38",
+      "39",
+      "40",
+      "41",
+      "42",
+      "43"
+    ],
+    "colors": [
+      "Lavender"
+    ],
+    "inStock": true,
+    "description": "Lotto Women Lavender Blossom Flip Flops. A lavender sandals slides piece made for casual wear, best suited to summer."
+  },
+  {
+    "id": "footwear-sandals-slides-026",
+    "name": "Red Chief Men Black Sandals",
+    "category": "footwear",
+    "subcategory": "sandals-slides",
+    "price": 2399,
+    "originalPrice": 3099,
+    "currency": "PKR",
+    "image": "/images/products/footwear/sandals-slides/026.jpg",
+    "sizes": [
+      "38",
+      "39",
+      "40",
+      "41",
+      "42",
+      "43"
+    ],
+    "colors": [
+      "Black"
+    ],
+    "inStock": true,
+    "description": "Red Chief Men Black Sandals. A black sandals slides piece made for casual wear, best suited to winter."
+  },
+  {
+    "id": "footwear-sandals-slides-027",
+    "name": "Spalding Men's Red White With Ego Graphic Flip Flop",
+    "category": "footwear",
+    "subcategory": "sandals-slides",
+    "price": 3999,
+    "originalPrice": 5199,
+    "currency": "PKR",
+    "image": "/images/products/footwear/sandals-slides/027.jpg",
+    "sizes": [
+      "38",
+      "39",
+      "40",
+      "41",
+      "42",
+      "43"
+    ],
+    "colors": [
+      "Red"
+    ],
+    "inStock": true,
+    "description": "Spalding Men's Red White With Ego Graphic Flip Flop. A red sandals slides piece made for casual wear, best suited to summer."
+  },
+  {
+    "id": "footwear-sandals-slides-028",
+    "name": "Red Tape Men Brown Sandals",
+    "category": "footwear",
+    "subcategory": "sandals-slides",
+    "price": 2799,
+    "originalPrice": 3499,
+    "currency": "PKR",
+    "image": "/images/products/footwear/sandals-slides/028.jpg",
+    "sizes": [
+      "38",
+      "39",
+      "40",
+      "41",
+      "42",
+      "43"
+    ],
+    "colors": [
+      "Brown"
+    ],
+    "inStock": true,
+    "description": "Red Tape Men Brown Sandals. A brown sandals slides piece made for casual wear, best suited to summer."
+  },
+  {
+    "id": "footwear-sandals-slides-029",
+    "name": "ADIDAS Men Black Terra Sandals",
+    "category": "footwear",
+    "subcategory": "sandals-slides",
+    "price": 2899,
+    "originalPrice": 3299,
+    "currency": "PKR",
+    "image": "/images/products/footwear/sandals-slides/029.jpg",
+    "sizes": [
+      "38",
+      "39",
+      "40",
+      "41",
+      "42",
+      "43"
+    ],
+    "colors": [
+      "Black"
+    ],
+    "inStock": true,
+    "description": "ADIDAS Men Black Terra Sandals. A black sandals slides piece made for casual wear, best suited to summer."
+  },
+  {
+    "id": "footwear-sandals-slides-030",
+    "name": "Crocs Women Abf Single Flip Slippers",
+    "category": "footwear",
+    "subcategory": "sandals-slides",
+    "price": 4299,
+    "originalPrice": 5599,
+    "currency": "PKR",
+    "image": "/images/products/footwear/sandals-slides/030.jpg",
+    "sizes": [
+      "38",
+      "39",
+      "40",
+      "41",
+      "42",
+      "43"
+    ],
+    "colors": [
+      "Black"
+    ],
+    "inStock": true,
+    "description": "Crocs Women Abf Single Flip Slippers. A black sandals slides piece made for casual wear, best suited to fall."
+  }
+]

@@ -21,7 +21,6 @@ import winterShirts from "./mens/winter-shirts.json";
 
 import faceWash from "./personal-care/face-wash.json";
 import mensBodyWash from "./personal-care/mens-body-wash.json";
-import soaps from "./personal-care/soaps.json";
 
 import casualTops from "./womens/casual-tops-shirts.json";
 import dressesGowns from "./womens/dresses-gowns.json";
@@ -31,14 +30,7 @@ import summerWear from "./womens/summer-wear.json";
 import womensTshirts from "./womens/t-shirts-polos.json";
 import winterWear from "./womens/winter-wear.json";
 
-const casualShirts = {
-  category: "mens",
-  subcategory: "casual-shirts",
-  title: "Men's Casual Shirts",
-  products: casualShirtProducts,
-};
-
-export const productCollections = [
+const collectionData = [
   casualShoes,
   flats,
   formalShoes,
@@ -52,7 +44,7 @@ export const productCollections = [
   womensBodyMists,
   womensPerfumes,
 
-  casualShirts,
+  casualShirtProducts,
   formalShirts,
   poloShirts,
   summerShirts,
@@ -61,7 +53,6 @@ export const productCollections = [
 
   faceWash,
   mensBodyWash,
-  soaps,
 
   casualTops,
   dressesGowns,
@@ -71,6 +62,46 @@ export const productCollections = [
   womensTshirts,
   winterWear,
 ];
+
+const categoryTitles = {
+  mens: "Men's",
+  womens: "Women's",
+  footwear: "Footwear",
+  fragrances: "Fragrances",
+  "personal-care": "Personal Care",
+};
+
+function normalizeCollection(collection) {
+  if (!Array.isArray(collection)) {
+    return collection?.products?.length ? collection : null;
+  }
+
+  if (collection.length === 0) {
+    return null;
+  }
+
+  const { category, subcategory } = collection[0];
+  if (!category || !subcategory) {
+    return null;
+  }
+
+  const categoryTitle = categoryTitles[category] ?? category;
+  const subcategoryTitle = subcategory
+    .split("-")
+    .map((word) => word.charAt(0).toUpperCase() + word.slice(1))
+    .join(" ");
+
+  return {
+    category,
+    subcategory,
+    title: `${categoryTitle} ${subcategoryTitle}`,
+    products: collection,
+  };
+}
+
+export const productCollections = collectionData
+  .map(normalizeCollection)
+  .filter(Boolean);
 
 export const allProducts = productCollections.flatMap(
   (collection) => collection?.products ?? []

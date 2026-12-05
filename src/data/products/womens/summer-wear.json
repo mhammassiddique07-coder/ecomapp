@@ -1,1 +1,632 @@
-[]
+[
+  {
+    "id": "womens-summer-wear-001",
+    "name": "Gini and Jony Kids Girls Solid Purple Capris",
+    "category": "womens",
+    "subcategory": "summer-wear",
+    "price": 1499,
+    "originalPrice": 1499,
+    "currency": "PKR",
+    "image": "/images/products/womens/summer-wear/001.jpg",
+    "sizes": [
+      "XS",
+      "S",
+      "M",
+      "L"
+    ],
+    "colors": [
+      "Purple"
+    ],
+    "inStock": true,
+    "description": "Gini and Jony Kids Girls Solid Purple Capris. A purple summer wear piece made for casual wear, best suited to fall."
+  },
+  {
+    "id": "womens-summer-wear-002",
+    "name": "Puma Women Move Dance Grey Capri",
+    "category": "womens",
+    "subcategory": "summer-wear",
+    "price": 1999,
+    "originalPrice": 2299,
+    "currency": "PKR",
+    "image": "/images/products/womens/summer-wear/002.jpg",
+    "sizes": [
+      "XS",
+      "S",
+      "M",
+      "L"
+    ],
+    "colors": [
+      "Grey"
+    ],
+    "inStock": true,
+    "description": "Puma Women Move Dance Grey Capri. A grey summer wear piece made for sports wear, best suited to fall."
+  },
+  {
+    "id": "womens-summer-wear-003",
+    "name": "Urban Yoga Women Yoga Grey Capri",
+    "category": "womens",
+    "subcategory": "summer-wear",
+    "price": 3299,
+    "originalPrice": 4299,
+    "currency": "PKR",
+    "image": "/images/products/womens/summer-wear/003.jpg",
+    "sizes": [
+      "XS",
+      "S",
+      "M",
+      "L"
+    ],
+    "colors": [
+      "Grey"
+    ],
+    "inStock": true,
+    "description": "Urban Yoga Women Yoga Grey Capri. A grey summer wear piece made for casual wear, best suited to summer."
+  },
+  {
+    "id": "womens-summer-wear-004",
+    "name": "Nike Women Solid Grey Capris",
+    "category": "womens",
+    "subcategory": "summer-wear",
+    "price": 2499,
+    "originalPrice": 2899,
+    "currency": "PKR",
+    "image": "/images/products/womens/summer-wear/004.jpg",
+    "sizes": [
+      "XS",
+      "S",
+      "M",
+      "L"
+    ],
+    "colors": [
+      "Grey"
+    ],
+    "inStock": true,
+    "description": "Nike Women Solid Grey Capris. A grey summer wear piece made for sports wear, best suited to fall."
+  },
+  {
+    "id": "womens-summer-wear-005",
+    "name": "Jockey Women Grey Melange Shorts",
+    "category": "womens",
+    "subcategory": "summer-wear",
+    "price": 3099,
+    "originalPrice": 3599,
+    "currency": "PKR",
+    "image": "/images/products/womens/summer-wear/005.jpg",
+    "sizes": [
+      "XS",
+      "S",
+      "M",
+      "L"
+    ],
+    "colors": [
+      "Grey Melange"
+    ],
+    "inStock": true,
+    "description": "Jockey Women Grey Melange Shorts. A grey melange summer wear piece made for casual wear, best suited to winter."
+  },
+  {
+    "id": "womens-summer-wear-006",
+    "name": "ADIDAS Women Black Capris",
+    "category": "womens",
+    "subcategory": "summer-wear",
+    "price": 2599,
+    "originalPrice": 2599,
+    "currency": "PKR",
+    "image": "/images/products/womens/summer-wear/006.jpg",
+    "sizes": [
+      "XS",
+      "S",
+      "M",
+      "L"
+    ],
+    "colors": [
+      "Black"
+    ],
+    "inStock": true,
+    "description": "ADIDAS Women Black Capris. A black summer wear piece made for casual wear, best suited to summer."
+  },
+  {
+    "id": "womens-summer-wear-007",
+    "name": "Urban Yoga Women Turquoise Blue Capri",
+    "category": "womens",
+    "subcategory": "summer-wear",
+    "price": 1899,
+    "originalPrice": 1899,
+    "currency": "PKR",
+    "image": "/images/products/womens/summer-wear/007.jpg",
+    "sizes": [
+      "XS",
+      "S",
+      "M",
+      "L"
+    ],
+    "colors": [
+      "Turquoise Blue"
+    ],
+    "inStock": true,
+    "description": "Urban Yoga Women Turquoise Blue Capri. A turquoise blue summer wear piece made for sports wear, best suited to summer."
+  },
+  {
+    "id": "womens-summer-wear-008",
+    "name": "Nike Women Casual Grey Capri",
+    "category": "womens",
+    "subcategory": "summer-wear",
+    "price": 2499,
+    "originalPrice": 3099,
+    "currency": "PKR",
+    "image": "/images/products/womens/summer-wear/008.jpg",
+    "sizes": [
+      "XS",
+      "S",
+      "M",
+      "L"
+    ],
+    "colors": [
+      "Grey"
+    ],
+    "inStock": true,
+    "description": "Nike Women Casual Grey Capri. A grey summer wear piece made for casual wear, best suited to fall."
+  },
+  {
+    "id": "womens-summer-wear-009",
+    "name": "Jealous 21 Women White Capris",
+    "category": "womens",
+    "subcategory": "summer-wear",
+    "price": 1799,
+    "originalPrice": 2299,
+    "currency": "PKR",
+    "image": "/images/products/womens/summer-wear/009.jpg",
+    "sizes": [
+      "XS",
+      "S",
+      "M",
+      "L"
+    ],
+    "colors": [
+      "White"
+    ],
+    "inStock": true,
+    "description": "Jealous 21 Women White Capris. A white summer wear piece made for casual wear, best suited to summer."
+  },
+  {
+    "id": "womens-summer-wear-010",
+    "name": "Palm Tree Girl's Benita Blue Kidswear",
+    "category": "womens",
+    "subcategory": "summer-wear",
+    "price": 2399,
+    "originalPrice": 2399,
+    "currency": "PKR",
+    "image": "/images/products/womens/summer-wear/010.jpg",
+    "sizes": [
+      "XS",
+      "S",
+      "M",
+      "L"
+    ],
+    "colors": [
+      "Blue"
+    ],
+    "inStock": true,
+    "description": "Palm Tree Girl's Benita Blue Kidswear. A blue summer wear piece made for casual wear, best suited to summer."
+  },
+  {
+    "id": "womens-summer-wear-011",
+    "name": "United Colors of Benetton Women Black Skirt",
+    "category": "womens",
+    "subcategory": "summer-wear",
+    "price": 2699,
+    "originalPrice": 3399,
+    "currency": "PKR",
+    "image": "/images/products/womens/summer-wear/011.jpg",
+    "sizes": [
+      "XS",
+      "S",
+      "M",
+      "L"
+    ],
+    "colors": [
+      "Black"
+    ],
+    "inStock": true,
+    "description": "United Colors of Benetton Women Black Skirt. A black summer wear piece made for casual wear, best suited to fall."
+  },
+  {
+    "id": "womens-summer-wear-012",
+    "name": "United Colors of Benetton Women's White Washed Shorts",
+    "category": "womens",
+    "subcategory": "summer-wear",
+    "price": 3399,
+    "originalPrice": 4399,
+    "currency": "PKR",
+    "image": "/images/products/womens/summer-wear/012.jpg",
+    "sizes": [
+      "XS",
+      "S",
+      "M",
+      "L"
+    ],
+    "colors": [
+      "White"
+    ],
+    "inStock": true,
+    "description": "United Colors of Benetton Women's White Washed Shorts. A white summer wear piece made for casual wear, best suited to fall."
+  },
+  {
+    "id": "womens-summer-wear-013",
+    "name": "Levis Kids Girl's Blake Navy Blue Kidswear",
+    "category": "womens",
+    "subcategory": "summer-wear",
+    "price": 2899,
+    "originalPrice": 3799,
+    "currency": "PKR",
+    "image": "/images/products/womens/summer-wear/013.jpg",
+    "sizes": [
+      "XS",
+      "S",
+      "M",
+      "L"
+    ],
+    "colors": [
+      "Navy Blue"
+    ],
+    "inStock": true,
+    "description": "Levis Kids Girl's Blake Navy Blue Kidswear. A navy blue summer wear piece made for casual wear, best suited to summer."
+  },
+  {
+    "id": "womens-summer-wear-014",
+    "name": "Nike Women Strong Poly Black Capri",
+    "category": "womens",
+    "subcategory": "summer-wear",
+    "price": 3099,
+    "originalPrice": 3999,
+    "currency": "PKR",
+    "image": "/images/products/womens/summer-wear/014.jpg",
+    "sizes": [
+      "XS",
+      "S",
+      "M",
+      "L"
+    ],
+    "colors": [
+      "Black"
+    ],
+    "inStock": true,
+    "description": "Nike Women Strong Poly Black Capri. A black summer wear piece made for sports wear, best suited to summer."
+  },
+  {
+    "id": "womens-summer-wear-015",
+    "name": "Roxy Women White Shorts",
+    "category": "womens",
+    "subcategory": "summer-wear",
+    "price": 1899,
+    "originalPrice": 2199,
+    "currency": "PKR",
+    "image": "/images/products/womens/summer-wear/015.jpg",
+    "sizes": [
+      "XS",
+      "S",
+      "M",
+      "L"
+    ],
+    "colors": [
+      "White"
+    ],
+    "inStock": true,
+    "description": "Roxy Women White Shorts. A white summer wear piece made for casual wear, best suited to winter."
+  },
+  {
+    "id": "womens-summer-wear-016",
+    "name": "Urban Yoga Women Black Capris",
+    "category": "womens",
+    "subcategory": "summer-wear",
+    "price": 2599,
+    "originalPrice": 2599,
+    "currency": "PKR",
+    "image": "/images/products/womens/summer-wear/016.jpg",
+    "sizes": [
+      "XS",
+      "S",
+      "M",
+      "L"
+    ],
+    "colors": [
+      "Black"
+    ],
+    "inStock": true,
+    "description": "Urban Yoga Women Black Capris. A black summer wear piece made for casual wear, best suited to summer."
+  },
+  {
+    "id": "womens-summer-wear-017",
+    "name": "Fila Women Black Savari 3/4th Pants",
+    "category": "womens",
+    "subcategory": "summer-wear",
+    "price": 3399,
+    "originalPrice": 3399,
+    "currency": "PKR",
+    "image": "/images/products/womens/summer-wear/017.jpg",
+    "sizes": [
+      "XS",
+      "S",
+      "M",
+      "L"
+    ],
+    "colors": [
+      "Black"
+    ],
+    "inStock": true,
+    "description": "Fila Women Black Savari 3/4th Pants. A black summer wear piece made for casual wear, best suited to summer."
+  },
+  {
+    "id": "womens-summer-wear-018",
+    "name": "Femella Women Yellow Shorts",
+    "category": "womens",
+    "subcategory": "summer-wear",
+    "price": 1799,
+    "originalPrice": 2099,
+    "currency": "PKR",
+    "image": "/images/products/womens/summer-wear/018.jpg",
+    "sizes": [
+      "XS",
+      "S",
+      "M",
+      "L"
+    ],
+    "colors": [
+      "Yellow"
+    ],
+    "inStock": true,
+    "description": "Femella Women Yellow Shorts. A yellow summer wear piece made for casual wear, best suited to summer."
+  },
+  {
+    "id": "womens-summer-wear-019",
+    "name": "Nike Women Solid Grey Capris",
+    "category": "womens",
+    "subcategory": "summer-wear",
+    "price": 3099,
+    "originalPrice": 3099,
+    "currency": "PKR",
+    "image": "/images/products/womens/summer-wear/019.jpg",
+    "sizes": [
+      "XS",
+      "S",
+      "M",
+      "L"
+    ],
+    "colors": [
+      "Grey"
+    ],
+    "inStock": true,
+    "description": "Nike Women Solid Grey Capris. A grey summer wear piece made for casual wear, best suited to summer."
+  },
+  {
+    "id": "womens-summer-wear-020",
+    "name": "United Colors of Benetton Women Black Capris",
+    "category": "womens",
+    "subcategory": "summer-wear",
+    "price": 1699,
+    "originalPrice": 1999,
+    "currency": "PKR",
+    "image": "/images/products/womens/summer-wear/020.jpg",
+    "sizes": [
+      "XS",
+      "S",
+      "M",
+      "L"
+    ],
+    "colors": [
+      "Black"
+    ],
+    "inStock": true,
+    "description": "United Colors of Benetton Women Black Capris. A black summer wear piece made for casual wear, best suited to summer."
+  },
+  {
+    "id": "womens-summer-wear-021",
+    "name": "Jealous 21 Women's Black Short",
+    "category": "womens",
+    "subcategory": "summer-wear",
+    "price": 3399,
+    "originalPrice": 4199,
+    "currency": "PKR",
+    "image": "/images/products/womens/summer-wear/021.jpg",
+    "sizes": [
+      "XS",
+      "S",
+      "M",
+      "L"
+    ],
+    "colors": [
+      "Black"
+    ],
+    "inStock": true,
+    "description": "Jealous 21 Women's Black Short. A black summer wear piece made for casual wear, best suited to summer."
+  },
+  {
+    "id": "womens-summer-wear-022",
+    "name": "Urban Yoga Women Purple Shorts",
+    "category": "womens",
+    "subcategory": "summer-wear",
+    "price": 1699,
+    "originalPrice": 1999,
+    "currency": "PKR",
+    "image": "/images/products/womens/summer-wear/022.jpg",
+    "sizes": [
+      "XS",
+      "S",
+      "M",
+      "L"
+    ],
+    "colors": [
+      "Purple"
+    ],
+    "inStock": true,
+    "description": "Urban Yoga Women Purple Shorts. A purple summer wear piece made for sports wear, best suited to summer."
+  },
+  {
+    "id": "womens-summer-wear-023",
+    "name": "Forever New Women Cornflower Blue Skirts",
+    "category": "womens",
+    "subcategory": "summer-wear",
+    "price": 1699,
+    "originalPrice": 1999,
+    "currency": "PKR",
+    "image": "/images/products/womens/summer-wear/023.jpg",
+    "sizes": [
+      "XS",
+      "S",
+      "M",
+      "L"
+    ],
+    "colors": [
+      "Blue"
+    ],
+    "inStock": true,
+    "description": "Forever New Women Cornflower Blue Skirts. A blue summer wear piece made for casual wear, best suited to fall."
+  },
+  {
+    "id": "womens-summer-wear-024",
+    "name": "Palm Tree Kids Sp Jema Skt Blue Skirts",
+    "category": "womens",
+    "subcategory": "summer-wear",
+    "price": 2099,
+    "originalPrice": 2599,
+    "currency": "PKR",
+    "image": "/images/products/womens/summer-wear/024.jpg",
+    "sizes": [
+      "XS",
+      "S",
+      "M",
+      "L"
+    ],
+    "colors": [
+      "Blue"
+    ],
+    "inStock": true,
+    "description": "Palm Tree Kids Sp Jema Skt Blue Skirts. A blue summer wear piece made for casual wear, best suited to summer."
+  },
+  {
+    "id": "womens-summer-wear-025",
+    "name": "Arrow Woman Grey Skirt",
+    "category": "womens",
+    "subcategory": "summer-wear",
+    "price": 3299,
+    "originalPrice": 3299,
+    "currency": "PKR",
+    "image": "/images/products/womens/summer-wear/025.jpg",
+    "sizes": [
+      "XS",
+      "S",
+      "M",
+      "L"
+    ],
+    "colors": [
+      "Grey"
+    ],
+    "inStock": true,
+    "description": "Arrow Woman Grey Skirt. A grey summer wear piece made for formal wear, best suited to summer."
+  },
+  {
+    "id": "womens-summer-wear-026",
+    "name": "Femella Women Red Skirt",
+    "category": "womens",
+    "subcategory": "summer-wear",
+    "price": 2199,
+    "originalPrice": 2899,
+    "currency": "PKR",
+    "image": "/images/products/womens/summer-wear/026.jpg",
+    "sizes": [
+      "XS",
+      "S",
+      "M",
+      "L"
+    ],
+    "colors": [
+      "Red"
+    ],
+    "inStock": false,
+    "description": "Femella Women Red Skirt. A red summer wear piece made for casual wear, best suited to summer."
+  },
+  {
+    "id": "womens-summer-wear-027",
+    "name": "Nike Women Cuffed Black Capris",
+    "category": "womens",
+    "subcategory": "summer-wear",
+    "price": 2699,
+    "originalPrice": 3399,
+    "currency": "PKR",
+    "image": "/images/products/womens/summer-wear/027.jpg",
+    "sizes": [
+      "XS",
+      "S",
+      "M",
+      "L"
+    ],
+    "colors": [
+      "Black"
+    ],
+    "inStock": true,
+    "description": "Nike Women Cuffed Black Capris. A black summer wear piece made for sports wear, best suited to fall."
+  },
+  {
+    "id": "womens-summer-wear-028",
+    "name": "Mineral Women Brown Skirt",
+    "category": "womens",
+    "subcategory": "summer-wear",
+    "price": 2599,
+    "originalPrice": 3399,
+    "currency": "PKR",
+    "image": "/images/products/womens/summer-wear/028.jpg",
+    "sizes": [
+      "XS",
+      "S",
+      "M",
+      "L"
+    ],
+    "colors": [
+      "Brown"
+    ],
+    "inStock": true,
+    "description": "Mineral Women Brown Skirt. A brown summer wear piece made for casual wear, best suited to summer."
+  },
+  {
+    "id": "womens-summer-wear-029",
+    "name": "United Colors of Benetton Women Check Skirt Grey Skirts",
+    "category": "womens",
+    "subcategory": "summer-wear",
+    "price": 2999,
+    "originalPrice": 3399,
+    "currency": "PKR",
+    "image": "/images/products/womens/summer-wear/029.jpg",
+    "sizes": [
+      "XS",
+      "S",
+      "M",
+      "L"
+    ],
+    "colors": [
+      "Grey"
+    ],
+    "inStock": true,
+    "description": "United Colors of Benetton Women Check Skirt Grey Skirts. A grey summer wear piece made for casual wear, best suited to fall."
+  },
+  {
+    "id": "womens-summer-wear-030",
+    "name": "Nike Women Blue Dri-Fit Capris",
+    "category": "womens",
+    "subcategory": "summer-wear",
+    "price": 1899,
+    "originalPrice": 2199,
+    "currency": "PKR",
+    "image": "/images/products/womens/summer-wear/030.jpg",
+    "sizes": [
+      "XS",
+      "S",
+      "M",
+      "L"
+    ],
+    "colors": [
+      "Blue"
+    ],
+    "inStock": false,
+    "description": "Nike Women Blue Dri-Fit Capris. A blue summer wear piece made for sports wear, best suited to winter."
+  }
+]

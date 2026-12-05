@@ -1,142 +1,188 @@
-import Header from '../common/Header'
-import Footer from '../common/Footer'
+import { FiArrowUpRight } from 'react-icons/fi'
+import { Link } from 'react-router-dom'
 
 const supportTopics = [
   {
-    label: 'Product questions',
-    description: 'Ask about sizing, materials, or product availability.',
+    label: 'Choosing a piece',
+    description: 'Questions about a product, its details, or availability.',
   },
   {
-    label: 'Order assistance',
-    description: 'Get help with an order or delivery details.',
+    label: 'Orders and delivery',
+    description: 'Help with an order or a delivery question.',
   },
   {
     label: 'Returns and exchanges',
-    description: 'Tell us what you need help with after your purchase.',
+    description: 'Get guidance if something is not quite right.',
   },
 ]
 
+const inputClassName =
+  'w-full rounded-lg border border-[#ded7cb] bg-white px-4 py-3 text-slate-900 outline-none transition placeholder:text-slate-400 focus:border-[#a47b3d] focus:ring-2 focus:ring-[#c6a36a]/20'
+
 export default function Contact() {
   return (
-    <div className="flex min-h-screen flex-col">
-    
-      <main className="flex-1 bg-stone-50 px-4 py-14 sm:px-6 lg:px-8">
-        <div className="mx-auto max-w-6xl">
-          <div className="mx-auto max-w-2xl text-center">
-            <p className="text-sm font-semibold uppercase tracking-[0.2em] text-amber-700">
-              We are here to help
-            </p>
-            <h1 className="mt-3 text-4xl font-bold tracking-tight text-gray-900 sm:text-5xl">
-              Contact us
-            </h1>
-            <p className="mt-5 text-lg leading-8 text-gray-600">
-              Have a question about a product or your order? Get in touch and
-              our team will be happy to help.
-            </p>
-          </div>
+    <main className="bg-[#fffdf9]">
+      <section className="relative overflow-hidden bg-[#17342d] px-4 py-14 text-center text-white sm:px-6 sm:py-18 lg:px-8 lg:py-20">
+        <div
+          aria-hidden="true"
+          className="pointer-events-none absolute -right-20 -top-28 h-72 w-72 rounded-full border border-white/10 sm:h-96 sm:w-96"
+        />
+        <div
+          aria-hidden="true"
+          className="pointer-events-none absolute -right-8 -top-16 h-52 w-52 rounded-full border border-[#c6a36a]/25 sm:h-72 sm:w-72"
+        />
+        <div className="relative mx-auto max-w-3xl">
+          <p className="text-xs font-semibold uppercase tracking-[0.24em] text-[#f4d8a8] sm:text-sm">
+            HS Collection · We are here to help
+          </p>
+          <h1 className="mt-4 font-serif text-4xl font-semibold tracking-tight sm:text-5xl lg:text-6xl">
+            Let’s talk style
+          </h1>
+          <p className="mx-auto mt-5 max-w-2xl text-sm leading-7 text-white/75 sm:text-base">
+            Whether you have a question about a product, an order, or finding
+            the right piece, we’re here to help you feel at home with your
+            collection.
+          </p>
+        </div>
+      </section>
 
-          <div className="mt-12 grid overflow-hidden rounded-2xl bg-white shadow-sm ring-1 ring-gray-200 lg:grid-cols-[0.8fr_1.2fr]">
-            <section className="bg-gray-900 px-6 py-10 text-white sm:px-10">
-              <h2 className="text-2xl font-semibold">How can we help?</h2>
-              <p className="mt-3 leading-7 text-gray-300">
-                Send us a message about any of the following topics.
-              </p>
+      <section className="px-4 py-12 sm:px-6 sm:py-16 lg:px-8">
+        <div className="mx-auto grid max-w-6xl overflow-hidden rounded-2xl border border-[#e9e3d8] bg-white shadow-lg shadow-[#17342d]/5 lg:grid-cols-[0.85fr_1.15fr]">
+          <aside className="bg-[#17342d] px-6 py-8 text-white sm:px-9 sm:py-10">
+            <p className="text-xs font-semibold uppercase tracking-[0.2em] text-[#f4d8a8]">
+              Get in touch
+            </p>
+            <h2 className="mt-3 font-serif text-3xl font-semibold">
+              How can we help?
+            </h2>
+            <p className="mt-3 text-sm leading-6 text-white/70">
+              Send us a note about any part of your HS Collection experience.
+            </p>
 
-              <dl className="mt-10 space-y-7">
-                {supportTopics.map(({ label, description }) => (
-                  <div key={label}>
-                    <dt className="font-medium text-white">{label}</dt>
-                    <dd className="mt-1 text-sm leading-6 text-gray-300">
+            <dl className="mt-9 space-y-6">
+              {supportTopics.map(({ label, description }, index) => (
+                <div key={label} className="flex gap-4">
+                  <span className="flex h-9 w-9 shrink-0 items-center justify-center rounded-full border border-[#c6a36a]/60 font-serif text-sm text-[#f4d8a8]">
+                    0{index + 1}
+                  </span>
+                  <div>
+                    <dt className="font-semibold text-white">{label}</dt>
+                    <dd className="mt-1 text-sm leading-6 text-white/65">
                       {description}
                     </dd>
                   </div>
-                ))}
-              </dl>
-            </section>
+                </div>
+              ))}
+            </dl>
 
-            <section className="px-6 py-10 sm:px-10">
-              <h2 className="text-2xl font-semibold text-gray-900">
-                Send us a message
-              </h2>
-              <p className="mt-2 text-sm leading-6 text-gray-600">
-                Fill out the form below and we’ll be in touch.
+            <div className="mt-10 border-t border-white/15 pt-5">
+              <p className="text-sm text-white/70">
+                Looking for a quick answer?
               </p>
+              <Link
+                to="/faq"
+                className="mt-2 inline-flex items-center gap-2 text-sm font-semibold text-[#f4d8a8] transition hover:text-white"
+              >
+                Visit our FAQs <FiArrowUpRight aria-hidden="true" />
+              </Link>
+            </div>
+          </aside>
 
-              <form className="mt-8 space-y-5">
-                <div className="grid gap-5 sm:grid-cols-2">
-                  <div>
-                    <label
-                      className="mb-2 block text-sm font-medium text-gray-700"
-                      htmlFor="contact-name"
-                    >
-                      Your name
-                    </label>
-                    <input
-                      className="w-full rounded-lg border border-gray-300 bg-white px-4 py-3 text-gray-900 outline-none transition focus:border-amber-600 focus:ring-2 focus:ring-amber-100"
-                      id="contact-name"
-                      name="name"
-                      placeholder="Jane Smith"
-                      type="text"
-                    />
-                  </div>
-                  <div>
-                    <label
-                      className="mb-2 block text-sm font-medium text-gray-700"
-                      htmlFor="contact-email"
-                    >
-                      Email address
-                    </label>
-                    <input
-                      className="w-full rounded-lg border border-gray-300 bg-white px-4 py-3 text-gray-900 outline-none transition focus:border-amber-600 focus:ring-2 focus:ring-amber-100"
-                      id="contact-email"
-                      name="email"
-                      placeholder="jane@example.com"
-                      type="email"
-                    />
-                  </div>
-                </div>
-                <div>
-                  <label
-                    className="mb-2 block text-sm font-medium text-gray-700"
-                    htmlFor="contact-subject"
-                  >
-                    Subject
-                  </label>
-                  <input
-                    className="w-full rounded-lg border border-gray-300 bg-white px-4 py-3 text-gray-900 outline-none transition focus:border-amber-600 focus:ring-2 focus:ring-amber-100"
-                    id="contact-subject"
-                    name="subject"
-                    placeholder="How can we help?"
-                    type="text"
-                  />
-                </div>
-                <div>
-                  <label
-                    className="mb-2 block text-sm font-medium text-gray-700"
-                    htmlFor="contact-message"
-                  >
-                    Message
-                  </label>
-                  <textarea
-                    className="w-full resize-y rounded-lg border border-gray-300 bg-white px-4 py-3 text-gray-900 outline-none transition focus:border-amber-600 focus:ring-2 focus:ring-amber-100"
-                    id="contact-message"
-                    name="message"
-                    placeholder="Write your message..."
-                    rows={5}
-                  />
-                </div>
-                <button
-                  className="rounded-lg bg-amber-500 px-6 py-3 font-semibold text-gray-950 transition hover:bg-amber-400 focus:outline-none focus:ring-2 focus:ring-amber-600 focus:ring-offset-2"
-                  type="button"
+          <section className="px-6 py-8 sm:px-9 sm:py-10">
+            <p className="text-xs font-semibold uppercase tracking-[0.2em] text-[#a47b3d]">
+              Discover. Feel. Belong.
+            </p>
+            <h2 className="mt-2 font-serif text-2xl font-semibold text-[#17342d] sm:text-3xl">
+              Send us a message
+            </h2>
+            <p className="mt-2 text-sm leading-6 text-slate-600">
+              Share a few details so we know how best to help.
+            </p>
+
+            <form
+              className="mt-7 space-y-5"
+              onSubmit={(event) => event.preventDefault()}
+            >
+              <div className="grid gap-5 sm:grid-cols-2">
+                <label
+                  className="block text-sm font-medium text-slate-700"
+                  htmlFor="contact-name"
                 >
-                  Send message
-                </button>
-              </form>
-            </section>
-          </div>
+                  Your name
+                  <input
+                    className={`${inputClassName} mt-2`}
+                    id="contact-name"
+                    name="name"
+                    autoComplete="name"
+                    placeholder="Your name"
+                    type="text"
+                    required
+                  />
+                </label>
+                <label
+                  className="block text-sm font-medium text-slate-700"
+                  htmlFor="contact-email"
+                >
+                  Email address
+                  <input
+                    className={`${inputClassName} mt-2`}
+                    id="contact-email"
+                    name="email"
+                    autoComplete="email"
+                    placeholder="you@example.com"
+                    type="email"
+                    required
+                  />
+                </label>
+              </div>
+
+              <label
+                className="block text-sm font-medium text-slate-700"
+                htmlFor="contact-subject"
+              >
+                What can we help with?
+                <select
+                  className={`${inputClassName} mt-2`}
+                  id="contact-subject"
+                  name="subject"
+                  defaultValue=""
+                  required
+                >
+                  <option value="" disabled>
+                    Choose a topic
+                  </option>
+                  <option value="product">Product question</option>
+                  <option value="order">Order or delivery</option>
+                  <option value="returns">Returns or exchange</option>
+                  <option value="other">Something else</option>
+                </select>
+              </label>
+
+              <label
+                className="block text-sm font-medium text-slate-700"
+                htmlFor="contact-message"
+              >
+                Your message
+                <textarea
+                  className={`${inputClassName} mt-2 resize-y`}
+                  id="contact-message"
+                  name="message"
+                  placeholder="Tell us how we can help..."
+                  rows={5}
+                  required
+                />
+              </label>
+
+              <button
+                className="inline-flex w-full items-center justify-center gap-2 rounded-full bg-[#17342d] px-6 py-3 font-semibold text-white transition hover:bg-[#23483e] focus:outline-none focus:ring-2 focus:ring-[#17342d] focus:ring-offset-2 sm:w-auto"
+                type="submit"
+              >
+                Send message <FiArrowUpRight aria-hidden="true" />
+              </button>
+            </form>
+          </section>
         </div>
-      </main>
-  
-    </div>
+      </section>
+    </main>
   )
 }

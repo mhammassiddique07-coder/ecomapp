@@ -1,189 +1,225 @@
+import { useEffect, useState } from 'react'
+import { FiMenu, FiX } from 'react-icons/fi'
+import { Link, NavLink } from 'react-router-dom'
 
-import { useState } from 'react'
-import { IoIosCloseCircle } from "react-icons/io";
-import { Link } from 'react-router-dom';
+const navItems = [
+  { label: 'Home', to: '/' },
+  { label: 'About', to: '/about' },
+  { label: 'Shop', to: '/product-api' },
+  { label: 'Contact', to: '/contact' },
+  { label: 'FAQ', to: '/faq' },
+]
+
+const navLinkClass = ({ isActive }) =>
+  `rounded-full px-3 py-2 text-sm font-medium transition ${
+    isActive
+      ? 'bg-[#f4efe5] text-[#17342d]'
+      : 'text-slate-600 hover:bg-[#f8f5ef] hover:text-[#17342d]'
+  }`
 
 export default function Header() {
+  const [isMenuOpen, setIsMenuOpen] = useState(false)
+  const [isInquiryOpen, setIsInquiryOpen] = useState(false)
 
-  let [modal, setModal] = useState(false)
+  useEffect(() => {
+    if (!isInquiryOpen) return undefined
+
+    const closeOnEscape = (event) => {
+      if (event.key === 'Escape') setIsInquiryOpen(false)
+    }
+
+    document.addEventListener('keydown', closeOnEscape)
+    return () => document.removeEventListener('keydown', closeOnEscape)
+  }, [isInquiryOpen])
+
+  const openInquiry = () => {
+    setIsMenuOpen(false)
+    setIsInquiryOpen(true)
+  }
 
   return (
-    <div>
+    <>
+      <header className="sticky top-0 z-40 border-b border-[#e9e3d8] bg-[#fffdf9]/95 shadow-sm backdrop-blur">
+        <div className="bg-[#17342d] px-4 py-2 text-center text-xs font-medium tracking-[0.16em] text-[#f4d8a8] sm:text-sm">
+          Discover. Feel. Belong.
+        </div>
 
-      {/* Contact Form Modal */}
-
-      <div className={`fixed p-6 h-[500px] w-[450px] bg-white left-[50%] duration-300 top-[-1000px] translate-x-[-50%] translate-y-[-50%] border rounded-xl shadow-xl overflow-y-auto z-50 ${modal ? 'top-[50%]' : 'top-[-1000px]'}`}>
-
-        <form
-          className="flex flex-col gap-4"
-          onSubmit={(e) => e.preventDefault()}
+        <nav
+          aria-label="Main navigation"
+          className="mx-auto flex max-w-7xl items-center justify-between gap-4 px-4 py-3 sm:px-6 lg:px-8"
         >
+          <Link
+            to="/"
+            className="flex min-w-0 items-center gap-3"
+            onClick={() => setIsMenuOpen(false)}
+          >
+            <span className="flex h-11 w-11 shrink-0 items-center justify-center rounded-full border border-[#c6a36a] bg-[#17342d] font-serif text-lg font-semibold text-[#f4d8a8] shadow-sm">
+              HS
+            </span>
+            <span className="min-w-0">
+              <span className="block truncate font-serif text-lg font-semibold leading-tight tracking-wide text-[#17342d] sm:text-xl">
+                HS Collection
+              </span>
+              <span className="hidden text-[10px] uppercase tracking-[0.2em] text-slate-500 sm:block">
+                Discover. Feel. Belong.
+              </span>
+            </span>
+          </Link>
 
-          <h2 className="text-2xl font-bold relative text-gray-800">
-            Enquire Now
-
-            <button
-              type="button"
-              onClick={() => setModal(false)}
-              className="absolute right-4 cursor-pointer"
-            >
-              <IoIosCloseCircle />
-            </button>
-          </h2>
-
-          <div className="grid grid-cols-2 gap-4">
-
-            <div className="flex flex-col gap-2">
-              <label className="text-sm font-medium text-gray-700">
-                Full Name
-              </label>
-              <input
-                type="text"
-                placeholder="John Doe"
-                required
-                className="w-full p-3 border border-gray-300 rounded-lg outline-none focus:border-red-500"
-              />
-            </div>
-
-            <div className="flex flex-col gap-2">
-              <label className="text-sm font-medium text-gray-700">
-                Email Address
-              </label>
-              <input
-                type="email"
-                placeholder="john@example.com"
-                required
-                className="w-full p-3 border border-gray-300 rounded-lg outline-none focus:border-red-500"
-              />
-            </div>
-
-            <div className="flex flex-col gap-2">
-              <label className="text-sm font-medium text-gray-700">
-                Phone Number
-              </label>
-              <input
-                type="tel"
-                placeholder="+92 300 1234567"
-                className="w-full p-3 border border-gray-300 rounded-lg outline-none focus:border-red-500"
-              />
-            </div>
-
-            <div className="flex flex-col gap-2">
-              <label className="text-sm font-medium text-gray-700">
-                Subject
-              </label>
-              <select
-                defaultValue=""
-                required
-                className="w-full p-3 border border-gray-300 rounded-lg bg-white outline-none focus:border-red-500"
-              >
-                <option value="" disabled>Select a Subject</option>
-                <option value="product">Product Inquiry</option>
-                <option value="order">Order Status</option>
-                <option value="return">Return / Refund</option>
-                <option value="support">Customer Support</option>
-                <option value="other">Other</option>
-              </select>
-            </div>
-
-          </div>
-
-          <div className="flex flex-col gap-2">
-            <label className="text-sm font-medium text-gray-700">
-              Your Message
-            </label>
-            <textarea
-              rows="4"
-              placeholder="How can we help you?"
-              required
-              className="w-full p-3 border border-gray-300 rounded-lg outline-none resize-none focus:border-red-500"
-            />
+          <div className="hidden items-center gap-1 md:flex">
+            {navItems.map(({ label, to }) => (
+              <NavLink key={to} to={to} className={navLinkClass}>
+                {label}
+              </NavLink>
+            ))}
           </div>
 
           <button
-            type="submit"
-            className="w-full bg-red-600 hover:bg-red-700 text-white font-semibold p-3 rounded-lg transition duration-200"
+            type="button"
+            onClick={openInquiry}
+            className="hidden rounded-full bg-[#c6a36a] px-5 py-2.5 text-sm font-semibold text-[#17342d] shadow-sm transition hover:bg-[#d6b77f] focus:outline-none focus:ring-2 focus:ring-[#c6a36a] focus:ring-offset-2 md:inline-flex"
           >
-            Send Message
+            Enquire now
           </button>
 
-        </form>
-      </div>
+          <button
+            type="button"
+            aria-label={isMenuOpen ? 'Close navigation menu' : 'Open navigation menu'}
+            aria-expanded={isMenuOpen}
+            aria-controls="mobile-navigation"
+            onClick={() => setIsMenuOpen((open) => !open)}
+            className="inline-flex h-10 w-10 items-center justify-center rounded-full border border-[#e9e3d8] text-[#17342d] transition hover:bg-[#f4efe5] focus:outline-none focus:ring-2 focus:ring-[#c6a36a] md:hidden"
+          >
+            {isMenuOpen ? <FiX size={20} /> : <FiMenu size={20} />}
+          </button>
+        </nav>
 
-
-      {/* Navigation Bar */}
-
-      <nav className="bg-neutral-primary w-full z-20 top-0 start-0 border-b border-default">
-
-        <div className="max-w-screen-xl flex flex-wrap items-center justify-between mx-auto p-4">
-
-          <a href="#" className="flex items-center space-x-3">
-            <img
-              src="https://flowbite.com/docs/images/logo.svg"
-              className="h-7"
-              alt="Logo"
-            />
-            <span className="self-center text-xl font-semibold whitespace-nowrap">
-              EcomApp
-            </span>
-          </a>
-
-          <div className="w-full md:block md:w-auto" id="navbar-default">
-
-            <ul className="font-medium items-center flex flex-col p-4 md:p-0 md:flex-row md:space-x-8">
-
-              <li>
-                <Link
-                to={"/"} 
-                 className="block py-2 px-3">
-                  Home
-                </Link>
-              </li>
-
-              <li>
-                <Link
-                to={"/About"} 
-                 className="block py-2 px-3">
-                  About
-                </Link>
-              </li>
-              <li>
-                <Link
-                to={"/product-api"} 
-                 className="block py-2 px-3">
-                  Product Api
-                </Link>
-              </li>
-              <li>
-                <Link
-                to={"/Contact"} 
-                className="block py-2 px-3">
-                  Contact
-                </Link>
-              </li>
-
-              <li>
-                <button
-                  onClick={() => setModal(true)}
-                  className="py-3 px-4 bg-amber-400 rounded-lg cursor-pointer"
-                >
-                  Enquire Now
-                </button>
-              </li>
-              <li>
-                <Link
-                to={"/faq"} 
-                 className="block py-2 px-3">
-                  FAQ's
-                </Link>
-              </li>
-
-            </ul>
-
+        <div
+          id="mobile-navigation"
+          className={`${isMenuOpen ? 'block' : 'hidden'} border-t border-[#eee8de] bg-[#fffdf9] px-4 pb-5 pt-2 md:hidden`}
+        >
+          <div className="mx-auto flex max-w-7xl flex-col gap-1">
+            {navItems.map(({ label, to }) => (
+              <NavLink
+                key={to}
+                to={to}
+                className={navLinkClass}
+                onClick={() => setIsMenuOpen(false)}
+              >
+                {label}
+              </NavLink>
+            ))}
+            <button
+              type="button"
+              onClick={openInquiry}
+              className="mt-2 rounded-full bg-[#c6a36a] px-5 py-3 text-sm font-semibold text-[#17342d] transition hover:bg-[#d6b77f]"
+            >
+              Enquire now
+            </button>
           </div>
         </div>
-      </nav>
+      </header>
 
-    </div>
+      {isInquiryOpen && (
+        <div
+          className="fixed inset-0 z-50 flex items-center justify-center bg-[#10251f]/65 p-4 backdrop-blur-sm"
+          onMouseDown={(event) => {
+            if (event.target === event.currentTarget) setIsInquiryOpen(false)
+          }}
+        >
+          <section
+            role="dialog"
+            aria-modal="true"
+            aria-labelledby="enquiry-title"
+            className="max-h-[calc(100vh-2rem)] w-full max-w-xl overflow-y-auto rounded-2xl border border-[#eee8de] bg-[#fffdf9] p-5 shadow-2xl sm:p-8"
+          >
+            <div className="mb-6 flex items-start justify-between gap-4">
+              <div>
+                <p className="text-xs font-semibold uppercase tracking-[0.2em] text-[#a47b3d]">
+                  We would love to hear from you
+                </p>
+                <h2
+                  id="enquiry-title"
+                  className="mt-2 font-serif text-3xl font-semibold text-[#17342d]"
+                >
+                  Make an enquiry
+                </h2>
+              </div>
+              <button
+                type="button"
+                aria-label="Close enquiry form"
+                onClick={() => setIsInquiryOpen(false)}
+                className="inline-flex h-10 w-10 shrink-0 items-center justify-center rounded-full text-slate-500 transition hover:bg-[#f4efe5] hover:text-[#17342d]"
+              >
+                <FiX size={21} />
+              </button>
+            </div>
+
+            <form
+              className="space-y-4"
+              onSubmit={(event) => event.preventDefault()}
+            >
+              <div className="grid gap-4 sm:grid-cols-2">
+                <label className="space-y-1.5 text-sm font-medium text-slate-700">
+                  Full name
+                  <input
+                    type="text"
+                    name="name"
+                    autoComplete="name"
+                    placeholder="Your name"
+                    required
+                    className="w-full rounded-lg border border-[#ded7cb] bg-white px-3.5 py-3 text-slate-900 outline-none transition placeholder:text-slate-400 focus:border-[#a47b3d] focus:ring-2 focus:ring-[#c6a36a]/20"
+                  />
+                </label>
+                <label className="space-y-1.5 text-sm font-medium text-slate-700">
+                  Email address
+                  <input
+                    type="email"
+                    name="email"
+                    autoComplete="email"
+                    placeholder="you@example.com"
+                    required
+                    className="w-full rounded-lg border border-[#ded7cb] bg-white px-3.5 py-3 text-slate-900 outline-none transition placeholder:text-slate-400 focus:border-[#a47b3d] focus:ring-2 focus:ring-[#c6a36a]/20"
+                  />
+                </label>
+              </div>
+              <label className="block space-y-1.5 text-sm font-medium text-slate-700">
+                Subject
+                <select
+                  name="subject"
+                  defaultValue=""
+                  required
+                  className="w-full rounded-lg border border-[#ded7cb] bg-white px-3.5 py-3 text-slate-900 outline-none transition focus:border-[#a47b3d] focus:ring-2 focus:ring-[#c6a36a]/20"
+                >
+                  <option value="" disabled>
+                    Choose a subject
+                  </option>
+                  <option value="product">Product inquiry</option>
+                  <option value="order">Order assistance</option>
+                  <option value="return">Returns and exchanges</option>
+                  <option value="other">Something else</option>
+                </select>
+              </label>
+              <label className="block space-y-1.5 text-sm font-medium text-slate-700">
+                Message
+                <textarea
+                  name="message"
+                  rows={4}
+                  placeholder="How can we help?"
+                  required
+                  className="w-full resize-y rounded-lg border border-[#ded7cb] bg-white px-3.5 py-3 text-slate-900 outline-none transition placeholder:text-slate-400 focus:border-[#a47b3d] focus:ring-2 focus:ring-[#c6a36a]/20"
+                />
+              </label>
+              <button
+                type="submit"
+                className="w-full rounded-full bg-[#17342d] px-5 py-3 font-semibold text-white transition hover:bg-[#23483e] focus:outline-none focus:ring-2 focus:ring-[#17342d] focus:ring-offset-2"
+              >
+                Send enquiry
+              </button>
+            </form>
+          </section>
+        </div>
+      )}
+    </>
   )
 }

@@ -1,1 +1,632 @@
-[]
+[
+  {
+    "id": "womens-jeans-trousers-001",
+    "name": "Flying Machine Women Lowrise Blue Jeans",
+    "category": "womens",
+    "subcategory": "jeans-trousers",
+    "price": 3599,
+    "originalPrice": 4699,
+    "currency": "PKR",
+    "image": "/images/products/womens/jeans-trousers/001.jpg",
+    "sizes": [
+      "XS",
+      "S",
+      "M",
+      "L"
+    ],
+    "colors": [
+      "Blue"
+    ],
+    "inStock": true,
+    "description": "Flying Machine Women Lowrise Blue Jeans. A blue jeans trousers piece made for casual wear, best suited to fall."
+  },
+  {
+    "id": "womens-jeans-trousers-002",
+    "name": "Lee Women Black Jeans",
+    "category": "womens",
+    "subcategory": "jeans-trousers",
+    "price": 5099,
+    "originalPrice": 6399,
+    "currency": "PKR",
+    "image": "/images/products/womens/jeans-trousers/002.jpg",
+    "sizes": [
+      "XS",
+      "S",
+      "M",
+      "L"
+    ],
+    "colors": [
+      "Black"
+    ],
+    "inStock": true,
+    "description": "Lee Women Black Jeans. A black jeans trousers piece made for casual wear, best suited to winter."
+  },
+  {
+    "id": "womens-jeans-trousers-003",
+    "name": "Fabindia Women Pink Harem Pants",
+    "category": "womens",
+    "subcategory": "jeans-trousers",
+    "price": 4199,
+    "originalPrice": 4799,
+    "currency": "PKR",
+    "image": "/images/products/womens/jeans-trousers/003.jpg",
+    "sizes": [
+      "XS",
+      "S",
+      "M",
+      "L"
+    ],
+    "colors": [
+      "Pink"
+    ],
+    "inStock": true,
+    "description": "Fabindia Women Pink Harem Pants. A pink jeans trousers piece made for ethnic wear, best suited to summer."
+  },
+  {
+    "id": "womens-jeans-trousers-004",
+    "name": "Scullers For Her Black Trousers",
+    "category": "womens",
+    "subcategory": "jeans-trousers",
+    "price": 4599,
+    "originalPrice": 5299,
+    "currency": "PKR",
+    "image": "/images/products/womens/jeans-trousers/004.jpg",
+    "sizes": [
+      "XS",
+      "S",
+      "M",
+      "L"
+    ],
+    "colors": [
+      "Black"
+    ],
+    "inStock": false,
+    "description": "Scullers For Her Black Trousers. A black jeans trousers piece made for formal wear, best suited to summer."
+  },
+  {
+    "id": "womens-jeans-trousers-005",
+    "name": "Tokyo Talkies Women Blue Straight Skinny Fit Jeans",
+    "category": "womens",
+    "subcategory": "jeans-trousers",
+    "price": 3299,
+    "originalPrice": 3299,
+    "currency": "PKR",
+    "image": "/images/products/womens/jeans-trousers/005.jpg",
+    "sizes": [
+      "XS",
+      "S",
+      "M",
+      "L"
+    ],
+    "colors": [
+      "Blue"
+    ],
+    "inStock": true,
+    "description": "Tokyo Talkies Women Blue Straight Skinny Fit Jeans. A blue jeans trousers piece made for casual wear, best suited to fall."
+  },
+  {
+    "id": "womens-jeans-trousers-006",
+    "name": "Van Heusen Woman Grey Straight Fit Trousers",
+    "category": "womens",
+    "subcategory": "jeans-trousers",
+    "price": 3099,
+    "originalPrice": 3099,
+    "currency": "PKR",
+    "image": "/images/products/womens/jeans-trousers/006.jpg",
+    "sizes": [
+      "XS",
+      "S",
+      "M",
+      "L"
+    ],
+    "colors": [
+      "Grey"
+    ],
+    "inStock": true,
+    "description": "Van Heusen Woman Grey Straight Fit Trousers. A grey jeans trousers piece made for formal wear, best suited to summer."
+  },
+  {
+    "id": "womens-jeans-trousers-007",
+    "name": "Wrangler Women Blue Custom Jeans",
+    "category": "womens",
+    "subcategory": "jeans-trousers",
+    "price": 3999,
+    "originalPrice": 5199,
+    "currency": "PKR",
+    "image": "/images/products/womens/jeans-trousers/007.jpg",
+    "sizes": [
+      "XS",
+      "S",
+      "M",
+      "L"
+    ],
+    "colors": [
+      "Blue"
+    ],
+    "inStock": true,
+    "description": "Wrangler Women Blue Custom Jeans. A blue jeans trousers piece made for casual wear, best suited to fall."
+  },
+  {
+    "id": "womens-jeans-trousers-008",
+    "name": "Elle Women Black Etra Slim Fit Trousers",
+    "category": "womens",
+    "subcategory": "jeans-trousers",
+    "price": 4199,
+    "originalPrice": 4199,
+    "currency": "PKR",
+    "image": "/images/products/womens/jeans-trousers/008.jpg",
+    "sizes": [
+      "XS",
+      "S",
+      "M",
+      "L"
+    ],
+    "colors": [
+      "Black"
+    ],
+    "inStock": true,
+    "description": "Elle Women Black Etra Slim Fit Trousers. A black jeans trousers piece made for casual wear, best suited to summer."
+  },
+  {
+    "id": "womens-jeans-trousers-009",
+    "name": "Jealous 21 Women Washed Navy Blue Jeggings",
+    "category": "womens",
+    "subcategory": "jeans-trousers",
+    "price": 2899,
+    "originalPrice": 2899,
+    "currency": "PKR",
+    "image": "/images/products/womens/jeans-trousers/009.jpg",
+    "sizes": [
+      "XS",
+      "S",
+      "M",
+      "L"
+    ],
+    "colors": [
+      "Navy Blue"
+    ],
+    "inStock": true,
+    "description": "Jealous 21 Women Washed Navy Blue Jeggings. A navy blue jeans trousers piece made for casual wear, best suited to summer."
+  },
+  {
+    "id": "womens-jeans-trousers-010",
+    "name": "French Connection Women Olive Trousers",
+    "category": "womens",
+    "subcategory": "jeans-trousers",
+    "price": 4499,
+    "originalPrice": 4499,
+    "currency": "PKR",
+    "image": "/images/products/womens/jeans-trousers/010.jpg",
+    "sizes": [
+      "XS",
+      "S",
+      "M",
+      "L"
+    ],
+    "colors": [
+      "Olive"
+    ],
+    "inStock": true,
+    "description": "French Connection Women Olive Trousers. A olive jeans trousers piece made for casual wear, best suited to winter."
+  },
+  {
+    "id": "womens-jeans-trousers-011",
+    "name": "Lee Women Black Eva Fit Jeans",
+    "category": "womens",
+    "subcategory": "jeans-trousers",
+    "price": 4499,
+    "originalPrice": 4499,
+    "currency": "PKR",
+    "image": "/images/products/womens/jeans-trousers/011.jpg",
+    "sizes": [
+      "XS",
+      "S",
+      "M",
+      "L"
+    ],
+    "colors": [
+      "Black"
+    ],
+    "inStock": true,
+    "description": "Lee Women Black Eva Fit Jeans. A black jeans trousers piece made for casual wear, best suited to summer."
+  },
+  {
+    "id": "womens-jeans-trousers-012",
+    "name": "Scullers For Her Women Striped Black Trousers",
+    "category": "womens",
+    "subcategory": "jeans-trousers",
+    "price": 2699,
+    "originalPrice": 2699,
+    "currency": "PKR",
+    "image": "/images/products/womens/jeans-trousers/012.jpg",
+    "sizes": [
+      "XS",
+      "S",
+      "M",
+      "L"
+    ],
+    "colors": [
+      "Black"
+    ],
+    "inStock": false,
+    "description": "Scullers For Her Women Striped Black Trousers. A black jeans trousers piece made for formal wear, best suited to summer."
+  },
+  {
+    "id": "womens-jeans-trousers-013",
+    "name": "Wills Lifestyle Women Brown Trousers",
+    "category": "womens",
+    "subcategory": "jeans-trousers",
+    "price": 2899,
+    "originalPrice": 3599,
+    "currency": "PKR",
+    "image": "/images/products/womens/jeans-trousers/013.jpg",
+    "sizes": [
+      "XS",
+      "S",
+      "M",
+      "L"
+    ],
+    "colors": [
+      "Brown"
+    ],
+    "inStock": true,
+    "description": "Wills Lifestyle Women Brown Trousers. A brown jeans trousers piece made for formal wear, best suited to summer."
+  },
+  {
+    "id": "womens-jeans-trousers-014",
+    "name": "Arrow Woman Black Trousers",
+    "category": "womens",
+    "subcategory": "jeans-trousers",
+    "price": 4999,
+    "originalPrice": 6499,
+    "currency": "PKR",
+    "image": "/images/products/womens/jeans-trousers/014.jpg",
+    "sizes": [
+      "XS",
+      "S",
+      "M",
+      "L"
+    ],
+    "colors": [
+      "Black"
+    ],
+    "inStock": true,
+    "description": "Arrow Woman Black Trousers. A black jeans trousers piece made for casual wear, best suited to summer."
+  },
+  {
+    "id": "womens-jeans-trousers-015",
+    "name": "Kraus Jeans Women Brown Corduroy Trousers",
+    "category": "womens",
+    "subcategory": "jeans-trousers",
+    "price": 4699,
+    "originalPrice": 4699,
+    "currency": "PKR",
+    "image": "/images/products/womens/jeans-trousers/015.jpg",
+    "sizes": [
+      "XS",
+      "S",
+      "M",
+      "L"
+    ],
+    "colors": [
+      "Brown"
+    ],
+    "inStock": true,
+    "description": "Kraus Jeans Women Brown Corduroy Trousers. A brown jeans trousers piece made for casual wear, best suited to fall."
+  },
+  {
+    "id": "womens-jeans-trousers-016",
+    "name": "Scullers For Her Beige Trousers",
+    "category": "womens",
+    "subcategory": "jeans-trousers",
+    "price": 4799,
+    "originalPrice": 4799,
+    "currency": "PKR",
+    "image": "/images/products/womens/jeans-trousers/016.jpg",
+    "sizes": [
+      "XS",
+      "S",
+      "M",
+      "L"
+    ],
+    "colors": [
+      "Beige"
+    ],
+    "inStock": true,
+    "description": "Scullers For Her Beige Trousers. A beige jeans trousers piece made for formal wear, best suited to summer."
+  },
+  {
+    "id": "womens-jeans-trousers-017",
+    "name": "Lee Women Rinse Blue Jeans",
+    "category": "womens",
+    "subcategory": "jeans-trousers",
+    "price": 5299,
+    "originalPrice": 6599,
+    "currency": "PKR",
+    "image": "/images/products/womens/jeans-trousers/017.jpg",
+    "sizes": [
+      "XS",
+      "S",
+      "M",
+      "L"
+    ],
+    "colors": [
+      "Blue"
+    ],
+    "inStock": true,
+    "description": "Lee Women Rinse Blue Jeans. A blue jeans trousers piece made for casual wear, best suited to summer."
+  },
+  {
+    "id": "womens-jeans-trousers-018",
+    "name": "Arrow Woman Beige Trousers",
+    "category": "womens",
+    "subcategory": "jeans-trousers",
+    "price": 4499,
+    "originalPrice": 5799,
+    "currency": "PKR",
+    "image": "/images/products/womens/jeans-trousers/018.jpg",
+    "sizes": [
+      "XS",
+      "S",
+      "M",
+      "L"
+    ],
+    "colors": [
+      "Beige"
+    ],
+    "inStock": true,
+    "description": "Arrow Woman Beige Trousers. A beige jeans trousers piece made for casual wear, best suited to fall."
+  },
+  {
+    "id": "womens-jeans-trousers-019",
+    "name": "Scullers For Her Women Black Trousers",
+    "category": "womens",
+    "subcategory": "jeans-trousers",
+    "price": 5299,
+    "originalPrice": 5299,
+    "currency": "PKR",
+    "image": "/images/products/womens/jeans-trousers/019.jpg",
+    "sizes": [
+      "XS",
+      "S",
+      "M",
+      "L"
+    ],
+    "colors": [
+      "Black"
+    ],
+    "inStock": false,
+    "description": "Scullers For Her Women Black Trousers. A black jeans trousers piece made for formal wear, best suited to summer."
+  },
+  {
+    "id": "womens-jeans-trousers-020",
+    "name": "Lee Women Blue Skinny Fit Stretchable Jeans",
+    "category": "womens",
+    "subcategory": "jeans-trousers",
+    "price": 3399,
+    "originalPrice": 3399,
+    "currency": "PKR",
+    "image": "/images/products/womens/jeans-trousers/020.jpg",
+    "sizes": [
+      "XS",
+      "S",
+      "M",
+      "L"
+    ],
+    "colors": [
+      "Blue"
+    ],
+    "inStock": true,
+    "description": "Lee Women Blue Skinny Fit Stretchable Jeans. A blue jeans trousers piece made for casual wear, best suited to summer."
+  },
+  {
+    "id": "womens-jeans-trousers-021",
+    "name": "Lee Womens Blue Maxi Fit Jeans",
+    "category": "womens",
+    "subcategory": "jeans-trousers",
+    "price": 4999,
+    "originalPrice": 6499,
+    "currency": "PKR",
+    "image": "/images/products/womens/jeans-trousers/021.jpg",
+    "sizes": [
+      "XS",
+      "S",
+      "M",
+      "L"
+    ],
+    "colors": [
+      "Blue"
+    ],
+    "inStock": true,
+    "description": "Lee Womens Blue Maxi Fit Jeans. A blue jeans trousers piece made for casual wear, best suited to winter."
+  },
+  {
+    "id": "womens-jeans-trousers-022",
+    "name": "Jealous 21 Women Navy Blue Jeans",
+    "category": "womens",
+    "subcategory": "jeans-trousers",
+    "price": 3599,
+    "originalPrice": 3599,
+    "currency": "PKR",
+    "image": "/images/products/womens/jeans-trousers/022.jpg",
+    "sizes": [
+      "XS",
+      "S",
+      "M",
+      "L"
+    ],
+    "colors": [
+      "Navy Blue"
+    ],
+    "inStock": true,
+    "description": "Jealous 21 Women Navy Blue Jeans. A navy blue jeans trousers piece made for casual wear, best suited to summer."
+  },
+  {
+    "id": "womens-jeans-trousers-023",
+    "name": "United Colors of Benetton Women Denim Black Jeans",
+    "category": "womens",
+    "subcategory": "jeans-trousers",
+    "price": 4699,
+    "originalPrice": 6099,
+    "currency": "PKR",
+    "image": "/images/products/womens/jeans-trousers/023.jpg",
+    "sizes": [
+      "XS",
+      "S",
+      "M",
+      "L"
+    ],
+    "colors": [
+      "Black"
+    ],
+    "inStock": true,
+    "description": "United Colors of Benetton Women Denim Black Jeans. A black jeans trousers piece made for casual wear, best suited to fall."
+  },
+  {
+    "id": "womens-jeans-trousers-024",
+    "name": "Kraus Jeans Women Brown Trousers",
+    "category": "womens",
+    "subcategory": "jeans-trousers",
+    "price": 3499,
+    "originalPrice": 4399,
+    "currency": "PKR",
+    "image": "/images/products/womens/jeans-trousers/024.jpg",
+    "sizes": [
+      "XS",
+      "S",
+      "M",
+      "L"
+    ],
+    "colors": [
+      "Coffee Brown"
+    ],
+    "inStock": true,
+    "description": "Kraus Jeans Women Brown Trousers. A coffee brown jeans trousers piece made for casual wear, best suited to fall."
+  },
+  {
+    "id": "womens-jeans-trousers-025",
+    "name": "Scullers For Her Women Beige Trousers",
+    "category": "womens",
+    "subcategory": "jeans-trousers",
+    "price": 4399,
+    "originalPrice": 5699,
+    "currency": "PKR",
+    "image": "/images/products/womens/jeans-trousers/025.jpg",
+    "sizes": [
+      "XS",
+      "S",
+      "M",
+      "L"
+    ],
+    "colors": [
+      "Beige"
+    ],
+    "inStock": true,
+    "description": "Scullers For Her Women Beige Trousers. A beige jeans trousers piece made for casual wear, best suited to summer."
+  },
+  {
+    "id": "womens-jeans-trousers-026",
+    "name": "Flying Machine Women Blue Jeans",
+    "category": "womens",
+    "subcategory": "jeans-trousers",
+    "price": 3199,
+    "originalPrice": 3199,
+    "currency": "PKR",
+    "image": "/images/products/womens/jeans-trousers/026.jpg",
+    "sizes": [
+      "XS",
+      "S",
+      "M",
+      "L"
+    ],
+    "colors": [
+      "Blue"
+    ],
+    "inStock": true,
+    "description": "Flying Machine Women Blue Jeans. A blue jeans trousers piece made for casual wear, best suited to fall."
+  },
+  {
+    "id": "womens-jeans-trousers-027",
+    "name": "Spykar Women Washed Blue Jeans",
+    "category": "womens",
+    "subcategory": "jeans-trousers",
+    "price": 3199,
+    "originalPrice": 3699,
+    "currency": "PKR",
+    "image": "/images/products/womens/jeans-trousers/027.jpg",
+    "sizes": [
+      "XS",
+      "S",
+      "M",
+      "L"
+    ],
+    "colors": [
+      "Blue"
+    ],
+    "inStock": true,
+    "description": "Spykar Women Washed Blue Jeans. A blue jeans trousers piece made for casual wear, best suited to fall."
+  },
+  {
+    "id": "womens-jeans-trousers-028",
+    "name": "Kraus Jeans Women Blue Jeans",
+    "category": "womens",
+    "subcategory": "jeans-trousers",
+    "price": 5199,
+    "originalPrice": 6799,
+    "currency": "PKR",
+    "image": "/images/products/womens/jeans-trousers/028.jpg",
+    "sizes": [
+      "XS",
+      "S",
+      "M",
+      "L"
+    ],
+    "colors": [
+      "Blue"
+    ],
+    "inStock": true,
+    "description": "Kraus Jeans Women Blue Jeans. A blue jeans trousers piece made for casual wear, best suited to fall."
+  },
+  {
+    "id": "womens-jeans-trousers-029",
+    "name": "Allen Solly Woman White Trousers",
+    "category": "womens",
+    "subcategory": "jeans-trousers",
+    "price": 3999,
+    "originalPrice": 4599,
+    "currency": "PKR",
+    "image": "/images/products/womens/jeans-trousers/029.jpg",
+    "sizes": [
+      "XS",
+      "S",
+      "M",
+      "L"
+    ],
+    "colors": [
+      "White"
+    ],
+    "inStock": true,
+    "description": "Allen Solly Woman White Trousers. A white jeans trousers piece made for casual wear, best suited to summer."
+  },
+  {
+    "id": "womens-jeans-trousers-030",
+    "name": "Scullers For Her Women Striped Black Trousers",
+    "category": "womens",
+    "subcategory": "jeans-trousers",
+    "price": 3399,
+    "originalPrice": 3399,
+    "currency": "PKR",
+    "image": "/images/products/womens/jeans-trousers/030.jpg",
+    "sizes": [
+      "XS",
+      "S",
+      "M",
+      "L"
+    ],
+    "colors": [
+      "Black"
+    ],
+    "inStock": true,
+    "description": "Scullers For Her Women Striped Black Trousers. A black jeans trousers piece made for formal wear, best suited to summer."
+  }
+]

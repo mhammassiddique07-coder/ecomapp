@@ -1,1 +1,534 @@
-[]
+[
+  {
+    "id": "personal-care-face-wash-001",
+    "name": "Lotus Herbals Tea Tree & Cinnamon Anti-Acne Oil Control Face Wash",
+    "category": "personal-care",
+    "subcategory": "face-wash",
+    "price": 1599,
+    "originalPrice": 1999,
+    "currency": "PKR",
+    "image": "/images/products/personal-care/face-wash/001.jpg",
+    "sizes": [
+      "100ml",
+      "150ml"
+    ],
+    "colors": [
+      "Cream"
+    ],
+    "inStock": true,
+    "description": "Lotus Herbals Tea Tree & Cinnamon Anti-Acne Oil Control Face Wash. A cream face wash piece made for casual wear, best suited to spring."
+  },
+  {
+    "id": "personal-care-face-wash-002",
+    "name": "Lotus Herbals Whiteglow Facial Foam",
+    "category": "personal-care",
+    "subcategory": "face-wash",
+    "price": 2099,
+    "originalPrice": 2099,
+    "currency": "PKR",
+    "image": "/images/products/personal-care/face-wash/002.jpg",
+    "sizes": [
+      "100ml",
+      "150ml"
+    ],
+    "colors": [
+      "White"
+    ],
+    "inStock": true,
+    "description": "Lotus Herbals Whiteglow Facial Foam. A white face wash piece made for na wear, best suited to spring."
+  },
+  {
+    "id": "personal-care-face-wash-003",
+    "name": "Biotique Women Bio Berberry Refreshing Cleansing Lotion",
+    "category": "personal-care",
+    "subcategory": "face-wash",
+    "price": 1299,
+    "originalPrice": 1499,
+    "currency": "PKR",
+    "image": "/images/products/personal-care/face-wash/003.jpg",
+    "sizes": [
+      "100ml",
+      "150ml"
+    ],
+    "colors": [
+      "Green"
+    ],
+    "inStock": true,
+    "description": "Biotique Women Bio Berberry Refreshing Cleansing Lotion. A green face wash piece made for casual wear, best suited to spring."
+  },
+  {
+    "id": "personal-care-face-wash-004",
+    "name": "Lotus Herbals Neemwash Face Wash",
+    "category": "personal-care",
+    "subcategory": "face-wash",
+    "price": 1899,
+    "originalPrice": 2199,
+    "currency": "PKR",
+    "image": "/images/products/personal-care/face-wash/004.jpg",
+    "sizes": [
+      "100ml",
+      "150ml"
+    ],
+    "colors": [
+      "White"
+    ],
+    "inStock": true,
+    "description": "Lotus Herbals Neemwash Face Wash. A white face wash piece made for na wear, best suited to spring."
+  },
+  {
+    "id": "personal-care-face-wash-005",
+    "name": "Lotus Herbals Apricot Scrub",
+    "category": "personal-care",
+    "subcategory": "face-wash",
+    "price": 1599,
+    "originalPrice": 1799,
+    "currency": "PKR",
+    "image": "/images/products/personal-care/face-wash/005.jpg",
+    "sizes": [
+      "100ml",
+      "150ml"
+    ],
+    "colors": [
+      "White"
+    ],
+    "inStock": false,
+    "description": "Lotus Herbals Apricot Scrub. A white face wash piece made for casual wear, best suited to spring."
+  },
+  {
+    "id": "personal-care-face-wash-006",
+    "name": "Lotus Herbals Orange Peel & Alpine Salt Skin Polisher",
+    "category": "personal-care",
+    "subcategory": "face-wash",
+    "price": 699,
+    "originalPrice": 799,
+    "currency": "PKR",
+    "image": "/images/products/personal-care/face-wash/006.jpg",
+    "sizes": [
+      "100ml",
+      "150ml"
+    ],
+    "colors": [
+      "White"
+    ],
+    "inStock": true,
+    "description": "Lotus Herbals Orange Peel & Alpine Salt Skin Polisher. A white face wash piece made for na wear, best suited to spring."
+  },
+  {
+    "id": "personal-care-face-wash-007",
+    "name": "Ponds White Beauty Daily Spot-less Lightening Facial Foam",
+    "category": "personal-care",
+    "subcategory": "face-wash",
+    "price": 1899,
+    "originalPrice": 1899,
+    "currency": "PKR",
+    "image": "/images/products/personal-care/face-wash/007.jpg",
+    "sizes": [
+      "100ml",
+      "150ml"
+    ],
+    "colors": [
+      "Pink"
+    ],
+    "inStock": true,
+    "description": "Ponds White Beauty Daily Spot-less Lightening Facial Foam. A pink face wash piece made for casual wear, best suited to spring."
+  },
+  {
+    "id": "personal-care-face-wash-008",
+    "name": "Pond's Flawless White Deep Whitening Facial Foam",
+    "category": "personal-care",
+    "subcategory": "face-wash",
+    "price": 599,
+    "originalPrice": 799,
+    "currency": "PKR",
+    "image": "/images/products/personal-care/face-wash/008.jpg",
+    "sizes": [
+      "100ml",
+      "150ml"
+    ],
+    "colors": [
+      "White"
+    ],
+    "inStock": true,
+    "description": "Pond's Flawless White Deep Whitening Facial Foam. A white face wash piece made for casual wear, best suited to spring."
+  },
+  {
+    "id": "personal-care-face-wash-009",
+    "name": "Pond's Radiance Boosting Cleansing Mousse",
+    "category": "personal-care",
+    "subcategory": "face-wash",
+    "price": 1099,
+    "originalPrice": 1099,
+    "currency": "PKR",
+    "image": "/images/products/personal-care/face-wash/009.jpg",
+    "sizes": [
+      "100ml",
+      "150ml"
+    ],
+    "colors": [
+      "Gold"
+    ],
+    "inStock": false,
+    "description": "Pond's Radiance Boosting Cleansing Mousse. A gold face wash piece made for casual wear, best suited to spring."
+  },
+  {
+    "id": "personal-care-face-wash-010",
+    "name": "Lotus Herbals Cleanser",
+    "category": "personal-care",
+    "subcategory": "face-wash",
+    "price": 1899,
+    "originalPrice": 2199,
+    "currency": "PKR",
+    "image": "/images/products/personal-care/face-wash/010.jpg",
+    "sizes": [
+      "100ml",
+      "150ml"
+    ],
+    "colors": [
+      "Cream"
+    ],
+    "inStock": true,
+    "description": "Lotus Herbals Cleanser. A cream face wash piece made for casual wear, best suited to spring."
+  },
+  {
+    "id": "personal-care-face-wash-011",
+    "name": "Lotus Herbals Apricot Scrub",
+    "category": "personal-care",
+    "subcategory": "face-wash",
+    "price": 1699,
+    "originalPrice": 1999,
+    "currency": "PKR",
+    "image": "/images/products/personal-care/face-wash/011.jpg",
+    "sizes": [
+      "100ml",
+      "150ml"
+    ],
+    "colors": [
+      "White"
+    ],
+    "inStock": true,
+    "description": "Lotus Herbals Apricot Scrub. A white face wash piece made for casual wear, best suited to spring."
+  },
+  {
+    "id": "personal-care-face-wash-012",
+    "name": "Olay Regenerist Cream Cleanser",
+    "category": "personal-care",
+    "subcategory": "face-wash",
+    "price": 699,
+    "originalPrice": 699,
+    "currency": "PKR",
+    "image": "/images/products/personal-care/face-wash/012.jpg",
+    "sizes": [
+      "100ml",
+      "150ml"
+    ],
+    "colors": [
+      "White"
+    ],
+    "inStock": true,
+    "description": "Olay Regenerist Cream Cleanser. A white face wash piece made for casual wear, best suited to spring."
+  },
+  {
+    "id": "personal-care-face-wash-013",
+    "name": "Lotus Herbals Pomegranate & Plum Skin Polisher",
+    "category": "personal-care",
+    "subcategory": "face-wash",
+    "price": 1399,
+    "originalPrice": 1399,
+    "currency": "PKR",
+    "image": "/images/products/personal-care/face-wash/013.jpg",
+    "sizes": [
+      "100ml",
+      "150ml"
+    ],
+    "colors": [
+      "Red"
+    ],
+    "inStock": true,
+    "description": "Lotus Herbals Pomegranate & Plum Skin Polisher. A red face wash piece made for casual wear, best suited to spring."
+  },
+  {
+    "id": "personal-care-face-wash-014",
+    "name": "Biotique Bio Honey Gel Lightening Foaming Cleanser",
+    "category": "personal-care",
+    "subcategory": "face-wash",
+    "price": 899,
+    "originalPrice": 899,
+    "currency": "PKR",
+    "image": "/images/products/personal-care/face-wash/014.jpg",
+    "sizes": [
+      "100ml",
+      "150ml"
+    ],
+    "colors": [
+      "Green"
+    ],
+    "inStock": true,
+    "description": "Biotique Bio Honey Gel Lightening Foaming Cleanser. A green face wash piece made for na wear, best suited to spring."
+  },
+  {
+    "id": "personal-care-face-wash-015",
+    "name": "Lotus Herbals Strawberry & Aloe Vera Face Wash",
+    "category": "personal-care",
+    "subcategory": "face-wash",
+    "price": 999,
+    "originalPrice": 1199,
+    "currency": "PKR",
+    "image": "/images/products/personal-care/face-wash/015.jpg",
+    "sizes": [
+      "100ml",
+      "150ml"
+    ],
+    "colors": [
+      "White"
+    ],
+    "inStock": true,
+    "description": "Lotus Herbals Strawberry & Aloe Vera Face Wash. A white face wash piece made for na wear, best suited to spring."
+  },
+  {
+    "id": "personal-care-face-wash-016",
+    "name": "Lotus Herbals Whiteglow Scrub",
+    "category": "personal-care",
+    "subcategory": "face-wash",
+    "price": 1599,
+    "originalPrice": 1799,
+    "currency": "PKR",
+    "image": "/images/products/personal-care/face-wash/016.jpg",
+    "sizes": [
+      "100ml",
+      "150ml"
+    ],
+    "colors": [
+      "White"
+    ],
+    "inStock": true,
+    "description": "Lotus Herbals Whiteglow Scrub. A white face wash piece made for na wear, best suited to spring."
+  },
+  {
+    "id": "personal-care-face-wash-017",
+    "name": "Revlon Age Defying Sculpt-Logic Gentle Cream Cleanser",
+    "category": "personal-care",
+    "subcategory": "face-wash",
+    "price": 699,
+    "originalPrice": 899,
+    "currency": "PKR",
+    "image": "/images/products/personal-care/face-wash/017.jpg",
+    "sizes": [
+      "100ml",
+      "150ml"
+    ],
+    "colors": [
+      "Gold"
+    ],
+    "inStock": true,
+    "description": "Revlon Age Defying Sculpt-Logic Gentle Cream Cleanser. A gold face wash piece made for na wear, best suited to spring."
+  },
+  {
+    "id": "personal-care-face-wash-018",
+    "name": "Lotus Herbals Jojobawash Face Wash",
+    "category": "personal-care",
+    "subcategory": "face-wash",
+    "price": 999,
+    "originalPrice": 999,
+    "currency": "PKR",
+    "image": "/images/products/personal-care/face-wash/018.jpg",
+    "sizes": [
+      "100ml",
+      "150ml"
+    ],
+    "colors": [
+      "White"
+    ],
+    "inStock": true,
+    "description": "Lotus Herbals Jojobawash Face Wash. A white face wash piece made for na wear, best suited to spring."
+  },
+  {
+    "id": "personal-care-face-wash-019",
+    "name": "Lotus Herbals Lemon Pure Cleansing Milk",
+    "category": "personal-care",
+    "subcategory": "face-wash",
+    "price": 1199,
+    "originalPrice": 1199,
+    "currency": "PKR",
+    "image": "/images/products/personal-care/face-wash/019.jpg",
+    "sizes": [
+      "100ml",
+      "150ml"
+    ],
+    "colors": [
+      "White"
+    ],
+    "inStock": true,
+    "description": "Lotus Herbals Lemon Pure Cleansing Milk. A white face wash piece made for na wear, best suited to spring."
+  },
+  {
+    "id": "personal-care-face-wash-020",
+    "name": "Lotus Herbals Sunscreen Face Wash",
+    "category": "personal-care",
+    "subcategory": "face-wash",
+    "price": 799,
+    "originalPrice": 899,
+    "currency": "PKR",
+    "image": "/images/products/personal-care/face-wash/020.jpg",
+    "sizes": [
+      "100ml",
+      "150ml"
+    ],
+    "colors": [
+      "White"
+    ],
+    "inStock": true,
+    "description": "Lotus Herbals Sunscreen Face Wash. A white face wash piece made for na wear, best suited to spring."
+  },
+  {
+    "id": "personal-care-face-wash-021",
+    "name": "Lotus Herbals Kiwi & Grapes Skin Polisher",
+    "category": "personal-care",
+    "subcategory": "face-wash",
+    "price": 599,
+    "originalPrice": 699,
+    "currency": "PKR",
+    "image": "/images/products/personal-care/face-wash/021.jpg",
+    "sizes": [
+      "100ml",
+      "150ml"
+    ],
+    "colors": [
+      "Green"
+    ],
+    "inStock": false,
+    "description": "Lotus Herbals Kiwi & Grapes Skin Polisher. A green face wash piece made for casual wear, best suited to spring."
+  },
+  {
+    "id": "personal-care-face-wash-022",
+    "name": "Olay Women Total Effects 7 in 1 Foaming Cleanser",
+    "category": "personal-care",
+    "subcategory": "face-wash",
+    "price": 1799,
+    "originalPrice": 2099,
+    "currency": "PKR",
+    "image": "/images/products/personal-care/face-wash/022.jpg",
+    "sizes": [
+      "100ml",
+      "150ml"
+    ],
+    "colors": [
+      "Black"
+    ],
+    "inStock": false,
+    "description": "Olay Women Total Effects 7 in 1 Foaming Cleanser. A black face wash piece made for casual wear, best suited to spring."
+  },
+  {
+    "id": "personal-care-face-wash-023",
+    "name": "Olay Women Natural White Foaming Cleanser",
+    "category": "personal-care",
+    "subcategory": "face-wash",
+    "price": 999,
+    "originalPrice": 1199,
+    "currency": "PKR",
+    "image": "/images/products/personal-care/face-wash/023.jpg",
+    "sizes": [
+      "100ml",
+      "150ml"
+    ],
+    "colors": [
+      "Blue"
+    ],
+    "inStock": false,
+    "description": "Olay Women Natural White Foaming Cleanser. A blue face wash piece made for casual wear, best suited to spring."
+  },
+  {
+    "id": "personal-care-face-wash-024",
+    "name": "Lotus Herbals Jojobawash Face Wash",
+    "category": "personal-care",
+    "subcategory": "face-wash",
+    "price": 1999,
+    "originalPrice": 2299,
+    "currency": "PKR",
+    "image": "/images/products/personal-care/face-wash/024.jpg",
+    "sizes": [
+      "100ml",
+      "150ml"
+    ],
+    "colors": [
+      "White"
+    ],
+    "inStock": true,
+    "description": "Lotus Herbals Jojobawash Face Wash. A white face wash piece made for na wear, best suited to spring."
+  },
+  {
+    "id": "personal-care-face-wash-025",
+    "name": "Revlon Touch & Glow Advanced Fairness Face Wash",
+    "category": "personal-care",
+    "subcategory": "face-wash",
+    "price": 1599,
+    "originalPrice": 1599,
+    "currency": "PKR",
+    "image": "/images/products/personal-care/face-wash/025.jpg",
+    "sizes": [
+      "100ml",
+      "150ml"
+    ],
+    "colors": [
+      "White"
+    ],
+    "inStock": true,
+    "description": "Revlon Touch & Glow Advanced Fairness Face Wash. A white face wash piece made for casual wear, best suited to spring."
+  },
+  {
+    "id": "personal-care-face-wash-026",
+    "name": "Lotus Herbals Tea Tree Face Wash",
+    "category": "personal-care",
+    "subcategory": "face-wash",
+    "price": 1499,
+    "originalPrice": 1699,
+    "currency": "PKR",
+    "image": "/images/products/personal-care/face-wash/026.jpg",
+    "sizes": [
+      "100ml",
+      "150ml"
+    ],
+    "colors": [
+      "White"
+    ],
+    "inStock": true,
+    "description": "Lotus Herbals Tea Tree Face Wash. A white face wash piece made for na wear, best suited to spring."
+  },
+  {
+    "id": "personal-care-face-wash-027",
+    "name": "Lotus Herbals Pomegranate & Plum Energizing Skin Polisher",
+    "category": "personal-care",
+    "subcategory": "face-wash",
+    "price": 2099,
+    "originalPrice": 2599,
+    "currency": "PKR",
+    "image": "/images/products/personal-care/face-wash/027.jpg",
+    "sizes": [
+      "100ml",
+      "150ml"
+    ],
+    "colors": [
+      "Maroon"
+    ],
+    "inStock": true,
+    "description": "Lotus Herbals Pomegranate & Plum Energizing Skin Polisher. A maroon face wash piece made for casual wear, best suited to spring."
+  },
+  {
+    "id": "personal-care-face-wash-028",
+    "name": "Lotus Herbals Neem & Clove Purifying Face Wash",
+    "category": "personal-care",
+    "subcategory": "face-wash",
+    "price": 1899,
+    "originalPrice": 2199,
+    "currency": "PKR",
+    "image": "/images/products/personal-care/face-wash/028.jpg",
+    "sizes": [
+      "100ml",
+      "150ml"
+    ],
+    "colors": [
+      "Green"
+    ],
+    "inStock": true,
+    "description": "Lotus Herbals Neem & Clove Purifying Face Wash. A green face wash piece made for casual wear, best suited to spring."
+  }
+]

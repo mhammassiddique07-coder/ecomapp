@@ -1,1 +1,572 @@
-[]
+[
+  {
+    "id": "fragrances-mens-body-sprays-001",
+    "name": "Gatsby Men Aqua Deo",
+    "category": "fragrances",
+    "subcategory": "mens-body-sprays",
+    "price": 1699,
+    "originalPrice": 1999,
+    "currency": "PKR",
+    "image": "/images/products/fragrances/mens-body-sprays/001.jpg",
+    "sizes": [
+      "150ml",
+      "200ml"
+    ],
+    "colors": [
+      "Blue"
+    ],
+    "inStock": true,
+    "description": "Gatsby Men Aqua Deo. A blue mens body sprays piece made for casual wear, best suited to spring."
+  },
+  {
+    "id": "fragrances-mens-body-sprays-002",
+    "name": "Old Spice Men Whitewater Deodorant",
+    "category": "fragrances",
+    "subcategory": "mens-body-sprays",
+    "price": 999,
+    "originalPrice": 999,
+    "currency": "PKR",
+    "image": "/images/products/fragrances/mens-body-sprays/002.jpg",
+    "sizes": [
+      "150ml",
+      "200ml"
+    ],
+    "colors": [
+      "Red"
+    ],
+    "inStock": true,
+    "description": "Old Spice Men Whitewater Deodorant. A red mens body sprays piece made for casual wear, best suited to spring."
+  },
+  {
+    "id": "fragrances-mens-body-sprays-003",
+    "name": "Playboy Men Miami Deo 50 ml Free",
+    "category": "fragrances",
+    "subcategory": "mens-body-sprays",
+    "price": 999,
+    "originalPrice": 1099,
+    "currency": "PKR",
+    "image": "/images/products/fragrances/mens-body-sprays/003.jpg",
+    "sizes": [
+      "150ml",
+      "200ml"
+    ],
+    "colors": [
+      "Black"
+    ],
+    "inStock": true,
+    "description": "Playboy Men Miami Deo 50 ml Free. A black mens body sprays piece made for casual wear, best suited to spring."
+  },
+  {
+    "id": "fragrances-mens-body-sprays-004",
+    "name": "Park Avenue Men I.Q. Deo",
+    "category": "fragrances",
+    "subcategory": "mens-body-sprays",
+    "price": 2099,
+    "originalPrice": 2099,
+    "currency": "PKR",
+    "image": "/images/products/fragrances/mens-body-sprays/004.jpg",
+    "sizes": [
+      "150ml",
+      "200ml"
+    ],
+    "colors": [
+      "Red"
+    ],
+    "inStock": true,
+    "description": "Park Avenue Men I.Q. Deo. A red mens body sprays piece made for casual wear, best suited to spring."
+  },
+  {
+    "id": "fragrances-mens-body-sprays-005",
+    "name": "Reebok Men Reeavenge Deo",
+    "category": "fragrances",
+    "subcategory": "mens-body-sprays",
+    "price": 999,
+    "originalPrice": 1099,
+    "currency": "PKR",
+    "image": "/images/products/fragrances/mens-body-sprays/005.jpg",
+    "sizes": [
+      "150ml",
+      "200ml"
+    ],
+    "colors": [
+      "Black"
+    ],
+    "inStock": true,
+    "description": "Reebok Men Reeavenge Deo. A black mens body sprays piece made for casual wear, best suited to spring."
+  },
+  {
+    "id": "fragrances-mens-body-sprays-006",
+    "name": "Lomani Men Deo",
+    "category": "fragrances",
+    "subcategory": "mens-body-sprays",
+    "price": 1299,
+    "originalPrice": 1499,
+    "currency": "PKR",
+    "image": "/images/products/fragrances/mens-body-sprays/006.jpg",
+    "sizes": [
+      "150ml",
+      "200ml"
+    ],
+    "colors": [
+      "Brown"
+    ],
+    "inStock": true,
+    "description": "Lomani Men Deo. A brown mens body sprays piece made for casual wear, best suited to spring."
+  },
+  {
+    "id": "fragrances-mens-body-sprays-007",
+    "name": "Slazenger Men Sprint Deo",
+    "category": "fragrances",
+    "subcategory": "mens-body-sprays",
+    "price": 799,
+    "originalPrice": 999,
+    "currency": "PKR",
+    "image": "/images/products/fragrances/mens-body-sprays/007.jpg",
+    "sizes": [
+      "150ml",
+      "200ml"
+    ],
+    "colors": [
+      "Gold"
+    ],
+    "inStock": true,
+    "description": "Slazenger Men Sprint Deo. A gold mens body sprays piece made for casual wear, best suited to spring."
+  },
+  {
+    "id": "fragrances-mens-body-sprays-008",
+    "name": "Nike Fragrances Men Pure Deo",
+    "category": "fragrances",
+    "subcategory": "mens-body-sprays",
+    "price": 899,
+    "originalPrice": 999,
+    "currency": "PKR",
+    "image": "/images/products/fragrances/mens-body-sprays/008.jpg",
+    "sizes": [
+      "150ml",
+      "200ml"
+    ],
+    "colors": [
+      "Blue"
+    ],
+    "inStock": true,
+    "description": "Nike Fragrances Men Pure Deo. A blue mens body sprays piece made for casual wear, best suited to spring."
+  },
+  {
+    "id": "fragrances-mens-body-sprays-009",
+    "name": "Jovan Men Musk Deo",
+    "category": "fragrances",
+    "subcategory": "mens-body-sprays",
+    "price": 899,
+    "originalPrice": 899,
+    "currency": "PKR",
+    "image": "/images/products/fragrances/mens-body-sprays/009.jpg",
+    "sizes": [
+      "150ml",
+      "200ml"
+    ],
+    "colors": [
+      "Black"
+    ],
+    "inStock": true,
+    "description": "Jovan Men Musk Deo. A black mens body sprays piece made for casual wear, best suited to spring."
+  },
+  {
+    "id": "fragrances-mens-body-sprays-010",
+    "name": "Reebok Men Pack of 3 Deos",
+    "category": "fragrances",
+    "subcategory": "mens-body-sprays",
+    "price": 1199,
+    "originalPrice": 1199,
+    "currency": "PKR",
+    "image": "/images/products/fragrances/mens-body-sprays/010.jpg",
+    "sizes": [
+      "150ml",
+      "200ml"
+    ],
+    "colors": [
+      "Black"
+    ],
+    "inStock": true,
+    "description": "Reebok Men Pack of 3 Deos. A black mens body sprays piece made for casual wear, best suited to spring."
+  },
+  {
+    "id": "fragrances-mens-body-sprays-011",
+    "name": "Nike Fragrances Men Ride Deo",
+    "category": "fragrances",
+    "subcategory": "mens-body-sprays",
+    "price": 2099,
+    "originalPrice": 2399,
+    "currency": "PKR",
+    "image": "/images/products/fragrances/mens-body-sprays/011.jpg",
+    "sizes": [
+      "150ml",
+      "200ml"
+    ],
+    "colors": [
+      "Gold"
+    ],
+    "inStock": true,
+    "description": "Nike Fragrances Men Ride Deo. A gold mens body sprays piece made for casual wear, best suited to spring."
+  },
+  {
+    "id": "fragrances-mens-body-sprays-012",
+    "name": "Slazenger Men Extreme Deo",
+    "category": "fragrances",
+    "subcategory": "mens-body-sprays",
+    "price": 899,
+    "originalPrice": 899,
+    "currency": "PKR",
+    "image": "/images/products/fragrances/mens-body-sprays/012.jpg",
+    "sizes": [
+      "150ml",
+      "200ml"
+    ],
+    "colors": [
+      "Black"
+    ],
+    "inStock": true,
+    "description": "Slazenger Men Extreme Deo. A black mens body sprays piece made for casual wear, best suited to spring."
+  },
+  {
+    "id": "fragrances-mens-body-sprays-013",
+    "name": "Lomani Men Declaration Deo",
+    "category": "fragrances",
+    "subcategory": "mens-body-sprays",
+    "price": 1699,
+    "originalPrice": 1999,
+    "currency": "PKR",
+    "image": "/images/products/fragrances/mens-body-sprays/013.jpg",
+    "sizes": [
+      "150ml",
+      "200ml"
+    ],
+    "colors": [
+      "Red"
+    ],
+    "inStock": true,
+    "description": "Lomani Men Declaration Deo. A red mens body sprays piece made for casual wear, best suited to spring."
+  },
+  {
+    "id": "fragrances-mens-body-sprays-014",
+    "name": "Reebok Men Reejuvenate Deo",
+    "category": "fragrances",
+    "subcategory": "mens-body-sprays",
+    "price": 699,
+    "originalPrice": 899,
+    "currency": "PKR",
+    "image": "/images/products/fragrances/mens-body-sprays/014.jpg",
+    "sizes": [
+      "150ml",
+      "200ml"
+    ],
+    "colors": [
+      "Blue"
+    ],
+    "inStock": true,
+    "description": "Reebok Men Reejuvenate Deo. A blue mens body sprays piece made for casual wear, best suited to spring."
+  },
+  {
+    "id": "fragrances-mens-body-sprays-015",
+    "name": "Lomani Men Boss Black Deo",
+    "category": "fragrances",
+    "subcategory": "mens-body-sprays",
+    "price": 1699,
+    "originalPrice": 1699,
+    "currency": "PKR",
+    "image": "/images/products/fragrances/mens-body-sprays/015.jpg",
+    "sizes": [
+      "150ml",
+      "200ml"
+    ],
+    "colors": [
+      "Black"
+    ],
+    "inStock": true,
+    "description": "Lomani Men Boss Black Deo. A black mens body sprays piece made for casual wear, best suited to spring."
+  },
+  {
+    "id": "fragrances-mens-body-sprays-016",
+    "name": "Playboy Men Hollywood Deo 50 ml Free",
+    "category": "fragrances",
+    "subcategory": "mens-body-sprays",
+    "price": 1399,
+    "originalPrice": 1799,
+    "currency": "PKR",
+    "image": "/images/products/fragrances/mens-body-sprays/016.jpg",
+    "sizes": [
+      "150ml",
+      "200ml"
+    ],
+    "colors": [
+      "Black"
+    ],
+    "inStock": true,
+    "description": "Playboy Men Hollywood Deo 50 ml Free. A black mens body sprays piece made for casual wear, best suited to spring."
+  },
+  {
+    "id": "fragrances-mens-body-sprays-017",
+    "name": "Denim Original Men DeoMax Body Spray",
+    "category": "fragrances",
+    "subcategory": "mens-body-sprays",
+    "price": 1799,
+    "originalPrice": 2299,
+    "currency": "PKR",
+    "image": "/images/products/fragrances/mens-body-sprays/017.jpg",
+    "sizes": [
+      "150ml",
+      "200ml"
+    ],
+    "colors": [
+      "Blue"
+    ],
+    "inStock": true,
+    "description": "Denim Original Men DeoMax Body Spray. A blue mens body sprays piece made for casual wear, best suited to spring."
+  },
+  {
+    "id": "fragrances-mens-body-sprays-018",
+    "name": "Cavallini Men Deo",
+    "category": "fragrances",
+    "subcategory": "mens-body-sprays",
+    "price": 1799,
+    "originalPrice": 1799,
+    "currency": "PKR",
+    "image": "/images/products/fragrances/mens-body-sprays/018.jpg",
+    "sizes": [
+      "150ml",
+      "200ml"
+    ],
+    "colors": [
+      "White"
+    ],
+    "inStock": true,
+    "description": "Cavallini Men Deo. A white mens body sprays piece made for casual wear, best suited to spring."
+  },
+  {
+    "id": "fragrances-mens-body-sprays-019",
+    "name": "Nike Fragrances Men Pack Of 3 Deos",
+    "category": "fragrances",
+    "subcategory": "mens-body-sprays",
+    "price": 1299,
+    "originalPrice": 1299,
+    "currency": "PKR",
+    "image": "/images/products/fragrances/mens-body-sprays/019.jpg",
+    "sizes": [
+      "150ml",
+      "200ml"
+    ],
+    "colors": [
+      "Brown"
+    ],
+    "inStock": true,
+    "description": "Nike Fragrances Men Pack Of 3 Deos. A brown mens body sprays piece made for casual wear, best suited to spring."
+  },
+  {
+    "id": "fragrances-mens-body-sprays-020",
+    "name": "Rasasi Men Confidence Deo",
+    "category": "fragrances",
+    "subcategory": "mens-body-sprays",
+    "price": 999,
+    "originalPrice": 1199,
+    "currency": "PKR",
+    "image": "/images/products/fragrances/mens-body-sprays/020.jpg",
+    "sizes": [
+      "150ml",
+      "200ml"
+    ],
+    "colors": [
+      "Brown"
+    ],
+    "inStock": true,
+    "description": "Rasasi Men Confidence Deo. A brown mens body sprays piece made for casual wear, best suited to spring."
+  },
+  {
+    "id": "fragrances-mens-body-sprays-021",
+    "name": "Nike Fragrances Men Original Deo",
+    "category": "fragrances",
+    "subcategory": "mens-body-sprays",
+    "price": 699,
+    "originalPrice": 899,
+    "currency": "PKR",
+    "image": "/images/products/fragrances/mens-body-sprays/021.jpg",
+    "sizes": [
+      "150ml",
+      "200ml"
+    ],
+    "colors": [
+      "Purple"
+    ],
+    "inStock": true,
+    "description": "Nike Fragrances Men Original Deo. A purple mens body sprays piece made for casual wear, best suited to spring."
+  },
+  {
+    "id": "fragrances-mens-body-sprays-022",
+    "name": "David Beckham Men Intimately Yours Deodorant 150 ml",
+    "category": "fragrances",
+    "subcategory": "mens-body-sprays",
+    "price": 1799,
+    "originalPrice": 2299,
+    "currency": "PKR",
+    "image": "/images/products/fragrances/mens-body-sprays/022.jpg",
+    "sizes": [
+      "150ml",
+      "200ml"
+    ],
+    "colors": [
+      "Silver"
+    ],
+    "inStock": true,
+    "description": "David Beckham Men Intimately Yours Deodorant 150 ml. A silver mens body sprays piece made for casual wear, best suited to spring."
+  },
+  {
+    "id": "fragrances-mens-body-sprays-023",
+    "name": "ADIDAS Men Pure Game Deo",
+    "category": "fragrances",
+    "subcategory": "mens-body-sprays",
+    "price": 1499,
+    "originalPrice": 1699,
+    "currency": "PKR",
+    "image": "/images/products/fragrances/mens-body-sprays/023.jpg",
+    "sizes": [
+      "150ml",
+      "200ml"
+    ],
+    "colors": [
+      "Green"
+    ],
+    "inStock": true,
+    "description": "ADIDAS Men Pure Game Deo. A green mens body sprays piece made for casual wear, best suited to spring."
+  },
+  {
+    "id": "fragrances-mens-body-sprays-024",
+    "name": "Wild stone Men Smoke Deo",
+    "category": "fragrances",
+    "subcategory": "mens-body-sprays",
+    "price": 999,
+    "originalPrice": 1099,
+    "currency": "PKR",
+    "image": "/images/products/fragrances/mens-body-sprays/024.jpg",
+    "sizes": [
+      "150ml",
+      "200ml"
+    ],
+    "colors": [
+      "Black"
+    ],
+    "inStock": true,
+    "description": "Wild stone Men Smoke Deo. A black mens body sprays piece made for casual wear, best suited to spring."
+  },
+  {
+    "id": "fragrances-mens-body-sprays-025",
+    "name": "Reebok Men Reemystify Deo",
+    "category": "fragrances",
+    "subcategory": "mens-body-sprays",
+    "price": 1999,
+    "originalPrice": 2499,
+    "currency": "PKR",
+    "image": "/images/products/fragrances/mens-body-sprays/025.jpg",
+    "sizes": [
+      "150ml",
+      "200ml"
+    ],
+    "colors": [
+      "Brown"
+    ],
+    "inStock": true,
+    "description": "Reebok Men Reemystify Deo. A brown mens body sprays piece made for casual wear, best suited to spring."
+  },
+  {
+    "id": "fragrances-mens-body-sprays-026",
+    "name": "Reebok Men Chennai Super Kings Deo",
+    "category": "fragrances",
+    "subcategory": "mens-body-sprays",
+    "price": 1199,
+    "originalPrice": 1499,
+    "currency": "PKR",
+    "image": "/images/products/fragrances/mens-body-sprays/026.jpg",
+    "sizes": [
+      "150ml",
+      "200ml"
+    ],
+    "colors": [
+      "Gold"
+    ],
+    "inStock": true,
+    "description": "Reebok Men Chennai Super Kings Deo. A gold mens body sprays piece made for casual wear, best suited to spring."
+  },
+  {
+    "id": "fragrances-mens-body-sprays-027",
+    "name": "Denim Men Temptation Deo",
+    "category": "fragrances",
+    "subcategory": "mens-body-sprays",
+    "price": 1799,
+    "originalPrice": 2099,
+    "currency": "PKR",
+    "image": "/images/products/fragrances/mens-body-sprays/027.jpg",
+    "sizes": [
+      "150ml",
+      "200ml"
+    ],
+    "colors": [
+      "Red"
+    ],
+    "inStock": true,
+    "description": "Denim Men Temptation Deo. A red mens body sprays piece made for casual wear, best suited to spring."
+  },
+  {
+    "id": "fragrances-mens-body-sprays-028",
+    "name": "David Beckham Men Homme Deo",
+    "category": "fragrances",
+    "subcategory": "mens-body-sprays",
+    "price": 1999,
+    "originalPrice": 1999,
+    "currency": "PKR",
+    "image": "/images/products/fragrances/mens-body-sprays/028.jpg",
+    "sizes": [
+      "150ml",
+      "200ml"
+    ],
+    "colors": [
+      "Grey"
+    ],
+    "inStock": true,
+    "description": "David Beckham Men Homme Deo. A grey mens body sprays piece made for casual wear, best suited to spring."
+  },
+  {
+    "id": "fragrances-mens-body-sprays-029",
+    "name": "Playboy Men Ibiza Deo",
+    "category": "fragrances",
+    "subcategory": "mens-body-sprays",
+    "price": 1599,
+    "originalPrice": 1599,
+    "currency": "PKR",
+    "image": "/images/products/fragrances/mens-body-sprays/029.jpg",
+    "sizes": [
+      "150ml",
+      "200ml"
+    ],
+    "colors": [
+      "Black"
+    ],
+    "inStock": true,
+    "description": "Playboy Men Ibiza Deo. A black mens body sprays piece made for casual wear, best suited to spring."
+  },
+  {
+    "id": "fragrances-mens-body-sprays-030",
+    "name": "Reebok Men Reeavenge Deo",
+    "category": "fragrances",
+    "subcategory": "mens-body-sprays",
+    "price": 999,
+    "originalPrice": 1299,
+    "currency": "PKR",
+    "image": "/images/products/fragrances/mens-body-sprays/030.jpg",
+    "sizes": [
+      "150ml",
+      "200ml"
+    ],
+    "colors": [
+      "Red"
+    ],
+    "inStock": true,
+    "description": "Reebok Men Reeavenge Deo. A red mens body sprays piece made for casual wear, best suited to spring."
+  }
+]
