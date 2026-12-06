@@ -1,7 +1,7 @@
 
 import ProductCard from "./ProductCard.jsx";
 
-export default function ProductGrid({ products = [] }) {
+export default function ProductGrid({ products = [], productLink }) {
   if (products.length === 0) {
     return (
       <p className="py-8 text-center text-gray-500">
@@ -11,11 +11,12 @@ export default function ProductGrid({ products = [] }) {
   }
 
   return (
-    <div className="grid grid-cols-1 gap-6 sm:grid-cols-2 lg:grid-cols-3 xl:grid-cols-4">
+    <div className="grid grid-cols-2 gap-3 sm:gap-5 lg:grid-cols-4 lg:gap-6">
       {products.map((product) => (
         <ProductCard
           key={product.id}
           product={product}
+          to={productLink ? productLink(product) : undefined}
         />
       ))}
     </div>

@@ -8,6 +8,10 @@ import Error404 from './components/pages/Error404.jsx';
 import RootLayout from './components/common/RootLayout.jsx';
 import ProductApi from './components/pages/ProductApi.jsx';
 import ProductDetailApi from './components/pages/ProductDetailApi.jsx'
+import Shop from './components/pages/Shop.jsx';
+import CategoryPage from './components/pages/CategoryPage.jsx';
+import ProductListing from './components/pages/ProductListing.jsx';
+import LocalProductDetail from './components/pages/LocalProductDetail.jsx';
 
 function App() {
   return (
@@ -21,6 +25,13 @@ function App() {
         <Route path="/about" element={<About />} />
         <Route path="/product-api" element={<ProductApi />} />
          <Route path="/product-detail/:pid" element={<ProductDetailApi />} />
+        <Route path="/shop" element={<Shop />} />
+        <Route path="/shop/product/:pid" element={<LocalProductDetail />} />
+        <Route path="/shop/:category" element={<CategoryPage />} />
+        <Route
+          path="/shop/:category/:subcategory"
+          element={<ProductListing />}
+        />
 
         <Route path="*" element={<Error404 />} />
        </Route>

@@ -2,14 +2,6 @@ import { useEffect, useState } from 'react'
 import { FiMenu, FiX } from 'react-icons/fi'
 import { Link, NavLink } from 'react-router-dom'
 
-const navItems = [
-  { label: 'Home', to: '/' },
-  { label: 'About', to: '/about' },
-  { label: 'Shop', to: '/product-api' },
-  { label: 'Contact', to: '/contact' },
-  { label: 'FAQ', to: '/faq' },
-]
-
 const navLinkClass = ({ isActive }) =>
   `rounded-full px-3 py-2 text-sm font-medium transition ${
     isActive
@@ -51,7 +43,9 @@ export default function Header() {
           <Link
             to="/"
             className="flex min-w-0 items-center gap-3"
-            onClick={() => setIsMenuOpen(false)}
+            onClick={() => {
+              setIsMenuOpen(false)
+            }}
           >
             <span className="flex h-11 w-11 shrink-0 items-center justify-center rounded-full border border-[#c6a36a] bg-[#17342d] font-serif text-lg font-semibold text-[#f4d8a8] shadow-sm">
               HS
@@ -66,18 +60,50 @@ export default function Header() {
             </span>
           </Link>
 
-          <div className="hidden items-center gap-1 md:flex">
-            {navItems.map(({ label, to }) => (
-              <NavLink key={to} to={to} className={navLinkClass}>
-                {label}
-              </NavLink>
-            ))}
+          <div className="hidden items-center gap-1 lg:flex">
+            <NavLink
+              to="/"
+              end
+              className={navLinkClass}
+            >
+              Home
+            </NavLink>
+            <NavLink
+              to="/about"
+              className={navLinkClass}
+            >
+              About
+            </NavLink>
+            <NavLink
+              to="/shop"
+              className={navLinkClass}
+            >
+              Shop
+            </NavLink>
+            <NavLink
+              to="/product-api"
+              className={navLinkClass}
+            >
+              API Products
+            </NavLink>
+            <NavLink
+              to="/contact"
+              className={navLinkClass}
+            >
+              Contact
+            </NavLink>
+            <NavLink
+              to="/faq"
+              className={navLinkClass}
+            >
+              FAQ
+            </NavLink>
           </div>
 
           <button
             type="button"
             onClick={openInquiry}
-            className="hidden rounded-full bg-[#c6a36a] px-5 py-2.5 text-sm font-semibold text-[#17342d] shadow-sm transition hover:bg-[#d6b77f] focus:outline-none focus:ring-2 focus:ring-[#c6a36a] focus:ring-offset-2 md:inline-flex"
+            className="hidden rounded-full bg-[#c6a36a] px-5 py-2.5 text-sm font-semibold text-[#17342d] shadow-sm transition hover:bg-[#d6b77f] focus:outline-none focus:ring-2 focus:ring-[#c6a36a] focus:ring-offset-2 lg:inline-flex"
           >
             Enquire now
           </button>
@@ -88,7 +114,7 @@ export default function Header() {
             aria-expanded={isMenuOpen}
             aria-controls="mobile-navigation"
             onClick={() => setIsMenuOpen((open) => !open)}
-            className="inline-flex h-10 w-10 items-center justify-center rounded-full border border-[#e9e3d8] text-[#17342d] transition hover:bg-[#f4efe5] focus:outline-none focus:ring-2 focus:ring-[#c6a36a] md:hidden"
+            className="inline-flex h-10 w-10 items-center justify-center rounded-full border border-[#e9e3d8] text-[#17342d] transition hover:bg-[#f4efe5] focus:outline-none focus:ring-2 focus:ring-[#c6a36a] lg:hidden"
           >
             {isMenuOpen ? <FiX size={20} /> : <FiMenu size={20} />}
           </button>
@@ -96,19 +122,54 @@ export default function Header() {
 
         <div
           id="mobile-navigation"
-          className={`${isMenuOpen ? 'block' : 'hidden'} border-t border-[#eee8de] bg-[#fffdf9] px-4 pb-5 pt-2 md:hidden`}
+          className={`${isMenuOpen ? 'block' : 'hidden'} border-t border-[#eee8de] bg-[#fffdf9] px-4 pb-5 pt-2 lg:hidden`}
         >
           <div className="mx-auto flex max-w-7xl flex-col gap-1">
-            {navItems.map(({ label, to }) => (
-              <NavLink
-                key={to}
-                to={to}
-                className={navLinkClass}
-                onClick={() => setIsMenuOpen(false)}
-              >
-                {label}
-              </NavLink>
-            ))}
+            <NavLink
+              to="/"
+              end
+              className={navLinkClass}
+              onClick={() => {
+                setIsMenuOpen(false)
+              }}
+            >
+              Home
+            </NavLink>
+            <NavLink
+              to="/about"
+              className={navLinkClass}
+              onClick={() => setIsMenuOpen(false)}
+            >
+              About
+            </NavLink>
+            <NavLink
+              to="/shop"
+              className={navLinkClass}
+              onClick={() => setIsMenuOpen(false)}
+            >
+              Shop
+            </NavLink>
+            <NavLink
+              to="/product-api"
+              className={navLinkClass}
+              onClick={() => setIsMenuOpen(false)}
+            >
+              API Products
+            </NavLink>
+            <NavLink
+              to="/contact"
+              className={navLinkClass}
+              onClick={() => setIsMenuOpen(false)}
+            >
+              Contact
+            </NavLink>
+            <NavLink
+              to="/faq"
+              className={navLinkClass}
+              onClick={() => setIsMenuOpen(false)}
+            >
+              FAQ
+            </NavLink>
             <button
               type="button"
               onClick={openInquiry}
