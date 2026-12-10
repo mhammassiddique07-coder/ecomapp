@@ -1,94 +1,98 @@
 
-import { useEffect, useState } from 'react';
-import axios from 'axios';
-import { Link } from 'react-router-dom';
+import { useEffect, useState } from 'react'
+import axios from 'axios'
+import ProductCard from '../products/ProductCard.jsx'
+import { allProducts } from '../../data/products/index.jsx'
+
+const PRODUCTS_URL =
+  'https://www.iamtiksha.com/apis/store/public/api/v1/products?'
 
 export default function ProductApi() {
+  const [apiProducts, setApiProducts] = useState(null)
+  const [isLoading, setIsLoading] = useState(true)
+  const [apiNotice, setApiNotice] = useState('')
 
-    const [res, setProduct] = useState([]);
+  useEffect(() => {
+    let active = true
 
-    const getproduct = () => {
-        axios.get("https://www.iamtiksha.com/apis/store/public/api/v1/products?")
-            .then((response) => {
-                let product = response.data.data;
-                console.log(product);
-                setProduct(product);
-            })
-            .catch((error) => {
-                console.log("API Error:", error);
-            });
-    };
+    const loadProducts = async () => {
+      try {
+        const response = await axios.get(PRODUCTS_URL)
+        const productData = response.data.data
 
-    useEffect(() => {
-        getproduct();
-    }, []);
+        if (!Array.isArray(productData)) {
+          throw new Error('The products API returned an invalid response.')
+        }
 
-    return (
-        <section className="py-10">
+        if (active && productData.length > 0) {
+          setApiProducts(productData)
+        } else if (active) {
+          setApiNotice('The API returned no products. Showing the local collection.')
+        }
+      } catch (requestError) {
+        console.error('Failed to load API products:', requestError)
+        if (active) {
+          setApiNotice(
+            'API products could not be loaded. Showing the local collection.'
+          )
+        }
+      } finally {
+        if (active) setIsLoading(false)
+      }
+    }
 
-            <h1 className="text-center font-bold text-4xl">
-                Our Products
-            </h1>
+    loadProducts()
 
-            <div className="max-w-[1320px] mx-auto mt-5 grid grid-cols-[20%_auto] gap-5">
+    return () => {
+      active = false
+    }
+  }, [])
 
-                <aside>
-                    {/* Categories */}
-                </aside>
+  const usingApiProducts = apiProducts !== null
+  const products = usingApiProducts ? apiProducts : allProducts
 
-                <article className="grid grid-cols-3 gap-5">
-                   {
-                    res.length > 0 ? 
-                    (
-                        res.map((obj) => (
-                            <ProductCard key={obj.id} data={obj} />
-                        ))
-                    ) 
-                    : 
-                    (
-                        <p>Product Not Found</p>
-                    )
-                    }
-                </article>
+  return (
+    <main className="bg-[#fffdf9] py-10">
+      <section className="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
+        <header className="mb-8 rounded-2xl bg-[#f4efe5] px-6 py-8 sm:px-10">
+          <p className="text-xs font-semibold uppercase tracking-[0.2em] text-[#a47b3d]">
+            HS Collection
+          </p>
+          <h1 className="mt-2 font-serif text-3xl font-semibold text-[#17342d] sm:text-4xl">
+            API Products
+          </h1>
+        </header>
 
-            </div>
+        {isLoading && (
+          <p className="mb-5 text-sm text-slate-600" role="status">
+            Loading API products. Showing the local collection meanwhile.
+          </p>
+        )}
+        {apiNotice && (
+          <p
+            className="mb-5 rounded-lg bg-[#f4efe5] px-4 py-3 text-sm text-[#17342d]"
+            role="status"
+          >
+            {apiNotice}
+          </p>
+        )}
 
-        </section>
-     
-    );
-}
-
-
-function ProductCard({ data }) {
-
-    return (
-        <Link to={`/product-detail/${data.id}`}>
-       
-        <div className="shadow-lg border p-3">
-
-            <img
-                src={data.images?.[0]?.path}
-                alt={data.name}
-                className="w-full h-64 object-cover"
-            />
-
-            <div className="mt-3">
-
-                <h3 className="font-semibold text-gray-900">
-                    {data.name}
-                </h3>
-
-                <p className="text-sm text-gray-500">
-                    {data.description}
-                </p>
-
-                <p className="font-bold mt-2">
-                    Rs. {data.sale_price || data.regular_price}
-                </p>
-
-            </div>
-
-        </div>
-         </Link>
-    );
+        {products.length > 0 ? (
+          <article className="grid grid-cols-2 gap-3 sm:gap-5 lg:grid-cols-4">
+            {products.map((product) => (
+              <ProductCard
+                key={product.id}
+                product={product}
+                source={usingApiProducts ? 'api' : 'local'}
+              />
+            ))}
+          </article>
+        ) : (
+          <p className="rounded-xl border border-[#e9e3d8] bg-white p-6 text-center text-slate-600">
+            No products are available right now.
+          </p>
+        )}
+      </section>
+    </main>
+  )
 }

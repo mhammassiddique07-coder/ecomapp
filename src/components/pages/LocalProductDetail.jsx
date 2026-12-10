@@ -1,4 +1,6 @@
+import { useState } from "react";
 import { Link, useParams } from "react-router-dom";
+import { FiShoppingBag } from "react-icons/fi";
 import Breadcrumbs from "../categories/Breadcrumbs.jsx";
 import CatalogNotFound from "../categories/CatalogNotFound.jsx";
 import {
@@ -6,10 +8,13 @@ import {
   formatSubcategoryTitle,
 } from "../../data/products/shopCategories.js";
 import { allProducts } from "../../data/products/index.jsx";
+import { useCart } from "../../context/useCart.jsx";
 
 export default function LocalProductDetail() {
   const { pid } = useParams();
   const product = allProducts.find((item) => String(item.id) === pid);
+  const [quantity, setQuantity] = useState(1);
+  const { addToCart } = useCart();
 
   if (!product) {
     return <CatalogNotFound title="Product not found" />;
@@ -99,6 +104,35 @@ export default function LocalProductDetail() {
                 {product.inStock ? "In Stock" : "Out of Stock"}
               </p>
             )}
+
+            <div className="mt-7 flex flex-wrap items-center gap-3">
+              <label className="sr-only" htmlFor="product-quantity">
+                Quantity
+              </label>
+              <input
+                id="product-quantity"
+                type="number"
+                min="1"
+                step="1"
+                value={quantity}
+                onChange={(event) => {
+                  const nextQuantity = Number(event.target.value);
+                  if (Number.isInteger(nextQuantity) && nextQuantity > 0) {
+                    setQuantity(nextQuantity);
+                  }
+                }}
+                className="w-20 rounded-full border border-[#ded7cb] bg-white px-3 py-3 text-center text-sm text-[#17342d] outline-none focus:border-[#a47b3d] focus:ring-2 focus:ring-[#c6a36a]/20"
+              />
+              <button
+                type="button"
+                disabled={product.inStock === false}
+                onClick={() => addToCart(product, quantity)}
+                className="inline-flex items-center justify-center gap-2 rounded-full bg-[#c6a36a] px-6 py-3 text-sm font-semibold text-[#17342d] transition hover:bg-[#d6b77f] focus:outline-none focus:ring-2 focus:ring-[#c6a36a] focus:ring-offset-2 disabled:cursor-not-allowed disabled:bg-slate-300"
+              >
+                <FiShoppingBag aria-hidden="true" />
+                Add to Cart
+              </button>
+            </div>
 
             <Link
               to={subcategoryPath}

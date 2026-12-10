@@ -1,6 +1,7 @@
 import { useEffect, useState } from 'react'
-import { FiMenu, FiX } from 'react-icons/fi'
+import { FiMenu, FiShoppingBag, FiX } from 'react-icons/fi'
 import { Link, NavLink } from 'react-router-dom'
+import { useCart } from '../../context/useCart.jsx'
 
 const navLinkClass = ({ isActive }) =>
   `rounded-full px-3 py-2 text-sm font-medium transition ${
@@ -12,6 +13,7 @@ const navLinkClass = ({ isActive }) =>
 export default function Header() {
   const [isMenuOpen, setIsMenuOpen] = useState(false)
   const [isInquiryOpen, setIsInquiryOpen] = useState(false)
+  const { itemCount, setIsCartOpen } = useCart()
 
   useEffect(() => {
     if (!isInquiryOpen) return undefined
@@ -100,24 +102,43 @@ export default function Header() {
             </NavLink>
           </div>
 
-          <button
-            type="button"
-            onClick={openInquiry}
-            className="hidden rounded-full bg-[#c6a36a] px-5 py-2.5 text-sm font-semibold text-[#17342d] shadow-sm transition hover:bg-[#d6b77f] focus:outline-none focus:ring-2 focus:ring-[#c6a36a] focus:ring-offset-2 lg:inline-flex"
-          >
-            Enquire now
-          </button>
+          <div className="flex shrink-0 items-center gap-2 sm:gap-3">
+            <button
+              type="button"
+              onClick={openInquiry}
+              className="hidden rounded-full bg-[#c6a36a] px-5 py-2.5 text-sm font-semibold text-[#17342d] shadow-sm transition hover:bg-[#d6b77f] focus:outline-none focus:ring-2 focus:ring-[#c6a36a] focus:ring-offset-2 lg:inline-flex"
+            >
+              Enquire now
+            </button>
 
-          <button
-            type="button"
-            aria-label={isMenuOpen ? 'Close navigation menu' : 'Open navigation menu'}
-            aria-expanded={isMenuOpen}
-            aria-controls="mobile-navigation"
-            onClick={() => setIsMenuOpen((open) => !open)}
-            className="inline-flex h-10 w-10 items-center justify-center rounded-full border border-[#e9e3d8] text-[#17342d] transition hover:bg-[#f4efe5] focus:outline-none focus:ring-2 focus:ring-[#c6a36a] lg:hidden"
-          >
-            {isMenuOpen ? <FiX size={20} /> : <FiMenu size={20} />}
-          </button>
+            <button
+              type="button"
+              aria-label={`Open shopping cart, ${itemCount} ${
+                itemCount === 1 ? 'item' : 'items'
+              }`}
+              onClick={() => {
+                setIsMenuOpen(false)
+                setIsCartOpen(true)
+              }}
+              className="relative inline-flex h-10 w-10 items-center justify-center rounded-full border border-[#e9e3d8] text-[#17342d] transition hover:bg-[#f4efe5] focus:outline-none focus:ring-2 focus:ring-[#c6a36a]"
+            >
+              <FiShoppingBag size={19} aria-hidden="true" />
+              <span className="absolute -right-1 -top-1 inline-flex min-h-5 min-w-5 items-center justify-center rounded-full bg-[#c6a36a] px-1 text-[10px] font-bold leading-none text-[#17342d]">
+                {itemCount > 99 ? '99+' : itemCount}
+              </span>
+            </button>
+
+            <button
+              type="button"
+              aria-label={isMenuOpen ? 'Close navigation menu' : 'Open navigation menu'}
+              aria-expanded={isMenuOpen}
+              aria-controls="mobile-navigation"
+              onClick={() => setIsMenuOpen((open) => !open)}
+              className="inline-flex h-10 w-10 items-center justify-center rounded-full border border-[#e9e3d8] text-[#17342d] transition hover:bg-[#f4efe5] focus:outline-none focus:ring-2 focus:ring-[#c6a36a] lg:hidden"
+            >
+              {isMenuOpen ? <FiX size={20} /> : <FiMenu size={20} />}
+            </button>
+          </div>
         </nav>
 
         <div
