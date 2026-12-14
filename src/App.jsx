@@ -13,6 +13,7 @@ import CategoryPage from './components/pages/CategoryPage.jsx';
 import ProductListing from './components/pages/ProductListing.jsx';
 import LocalProductDetail from './components/pages/LocalProductDetail.jsx';
 import CartPage from './components/pages/CartPage.jsx';
+import CheckoutPage from './components/pages/CheckoutPage.jsx';
 
 function App() {
   return (
@@ -27,6 +28,7 @@ function App() {
         <Route path="/product-api" element={<ProductApi />} />
          <Route path="/product-detail/:pid" element={<ProductDetailApi />} />
          <Route path="/cart" element={<CartPage />} />
+         <Route path="/checkout" element={<CheckoutPage />} />
         <Route path="/shop" element={<Shop />} />
         <Route path="/shop/product/:pid" element={<LocalProductDetail />} />
         <Route path="/shop/:category" element={<CategoryPage />} />
