@@ -3,7 +3,7 @@ import { formatSubcategoryTitle } from "../../data/products/shopCategories.js";
 
 export default function SubcategoryGrid({ categorySlug, collections }) {
   return (
-    <div className="grid grid-cols-1 gap-5 sm:grid-cols-2 lg:grid-cols-3">
+    <div className="grid w-full grid-cols-2 gap-2 px-1 sm:grid-cols-3 sm:gap-3 lg:grid-cols-4">
       {collections.map((collection) => {
         const productWithImage = collection.products.find(
           (product) => product.image
@@ -12,6 +12,7 @@ export default function SubcategoryGrid({ categorySlug, collections }) {
         return (
           <CategoryCard
             key={collection.subcategory}
+            variant="tile"
             title={formatSubcategoryTitle(collection.subcategory)}
             description="Explore this collection and find a style that feels like you."
             image={productWithImage?.image}

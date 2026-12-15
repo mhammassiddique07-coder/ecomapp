@@ -21,28 +21,28 @@ const footerLinks = [
 
 export default function Footer() {
   return (
-    <footer className="relative overflow-hidden bg-[#17342d] text-white">
+    <footer className="relative overflow-hidden bg-[#17382F] text-white">
       <div
         aria-hidden="true"
         className="pointer-events-none absolute -right-28 -top-32 h-80 w-80 rounded-full border border-white/10"
       />
       <div
         aria-hidden="true"
-        className="pointer-events-none absolute -right-16 -top-20 h-56 w-56 rounded-full border border-[#c6a36a]/20"
+        className="pointer-events-none absolute -right-16 -top-20 h-56 w-56 rounded-full border border-[#C9A568]/20"
       />
 
       <div className="relative mx-auto max-w-7xl px-4 py-12 sm:px-6 sm:py-14 lg:px-8">
         <div className="grid gap-10 sm:grid-cols-2 lg:grid-cols-[1.5fr_1fr_1fr] lg:gap-16">
           <div className="max-w-sm">
             <Link to="/" className="inline-flex items-center gap-3">
-              <span className="flex h-12 w-12 items-center justify-center rounded-full border border-[#c6a36a] font-serif text-lg font-semibold text-[#f4d8a8]">
+              <span className="flex h-12 w-12 items-center justify-center rounded-full border border-[#C9A568] font-serif text-lg font-semibold text-[#E3C58D]">
                 HS
               </span>
               <span className="font-serif text-2xl font-semibold tracking-wide">
                 HS Collection
               </span>
             </Link>
-            <p className="mt-5 text-sm font-medium tracking-[0.16em] text-[#f4d8a8]">
+            <p className="mt-5 text-sm font-medium tracking-[0.16em] text-[#E3C58D]">
               Discover. Feel. Belong.
             </p>
             <p className="mt-3 max-w-xs text-sm leading-6 text-white/70">
@@ -51,7 +51,7 @@ export default function Footer() {
             </p>
             <Link
               to="/product-api"
-              className="mt-6 inline-flex items-center gap-2 text-sm font-semibold text-white transition hover:text-[#f4d8a8]"
+              className="mt-6 inline-flex items-center gap-2 text-sm font-semibold text-white transition hover:text-[#E3C58D]"
             >
               Explore the collection <FiArrowUpRight aria-hidden="true" />
             </Link>
@@ -59,7 +59,7 @@ export default function Footer() {
 
           {footerLinks.map(({ title, links }) => (
             <div key={title}>
-              <h2 className="text-xs font-semibold uppercase tracking-[0.2em] text-[#f4d8a8]">
+              <h2 className="text-xs font-semibold uppercase tracking-[0.2em] text-[#E3C58D]">
                 {title}
               </h2>
               <ul className="mt-5 space-y-3">

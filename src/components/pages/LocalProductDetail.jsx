@@ -26,7 +26,7 @@ export default function LocalProductDetail() {
   const subcategoryPath = `${categoryPath}/${product.subcategory}`;
 
   return (
-    <main className="bg-[#fffdf9]">
+    <main className="bg-[#FFF8EF]">
       <div className="mx-auto max-w-7xl px-4 py-8 sm:px-6 lg:px-8">
         <Breadcrumbs
           items={[
@@ -44,20 +44,20 @@ export default function LocalProductDetail() {
             <img
               src={product.image}
               alt={product.name}
-              className="h-80 w-full rounded-xl bg-[#f4efe5] object-contain sm:h-112"
+              className="h-80 w-full rounded-2xl border border-[#e9e3d8] bg-[#FFF8EF] object-contain sm:h-112"
             />
           ) : (
             <div
               role="img"
               aria-label="No product image available"
-              className="flex h-80 items-center justify-center rounded-xl bg-[#f4efe5] text-slate-500 sm:h-112"
+              className="flex h-80 items-center justify-center rounded-xl bg-[#FFF8EF] text-slate-500 sm:h-112"
             >
               No image available
             </div>
           )}
 
           <div className="flex flex-col justify-center">
-            <p className="text-xs font-semibold uppercase tracking-[0.2em] text-[#a47b3d]">
+            <p className="text-xs font-semibold uppercase tracking-[0.2em] text-[#C9A568]">
               {category?.title ?? "HS Collection"}
             </p>
             {product.brand && (
@@ -65,7 +65,7 @@ export default function LocalProductDetail() {
                 {product.brand}
               </p>
             )}
-            <h1 className="mt-2 font-serif text-3xl font-semibold text-[#17342d] sm:text-4xl">
+            <h1 className="mt-2 font-serif text-3xl font-semibold text-[#17382F] sm:text-4xl">
               {product.name}
             </h1>
             <p className="mt-5 leading-7 text-slate-600">
@@ -73,7 +73,7 @@ export default function LocalProductDetail() {
             </p>
 
             <div className="mt-6 flex flex-wrap items-baseline gap-3">
-              <p className="text-2xl font-semibold text-[#17342d]">
+              <p className="text-2xl font-semibold text-[#17382F]">
                 Rs. {Number(product.price).toLocaleString("en-PK")}
               </p>
               {product.originalPrice > product.price && (
@@ -85,20 +85,20 @@ export default function LocalProductDetail() {
 
             {product.sizes?.length > 0 && (
               <p className="mt-5 text-sm text-slate-600">
-                <span className="font-semibold text-[#17342d]">Sizes:</span>{" "}
+                <span className="font-semibold text-[#17382F]">Sizes:</span>{" "}
                 {product.sizes.join(", ")}
               </p>
             )}
             {product.colors?.length > 0 && (
               <p className="mt-2 text-sm text-slate-600">
-                <span className="font-semibold text-[#17342d]">Colors:</span>{" "}
+                <span className="font-semibold text-[#17382F]">Colors:</span>{" "}
                 {product.colors.join(", ")}
               </p>
             )}
             {typeof product.inStock === "boolean" && (
               <p
                 className={`mt-4 text-sm font-semibold ${
-                  product.inStock ? "text-green-700" : "text-red-600"
+                  product.inStock ? "text-[#17382F]" : "text-slate-500"
                 }`}
               >
                 {product.inStock ? "In Stock" : "Out of Stock"}
@@ -121,13 +121,13 @@ export default function LocalProductDetail() {
                     setQuantity(nextQuantity);
                   }
                 }}
-                className="w-20 rounded-full border border-[#ded7cb] bg-white px-3 py-3 text-center text-sm text-[#17342d] outline-none focus:border-[#a47b3d] focus:ring-2 focus:ring-[#c6a36a]/20"
+                className="w-20 rounded-full border border-[#ded7cb] bg-white px-3 py-3 text-center text-sm text-[#17382F] outline-none focus:border-[#C9A568] focus:ring-2 focus:ring-[#C9A568]/20"
               />
               <button
                 type="button"
                 disabled={product.inStock === false}
                 onClick={() => addToCart(product, quantity)}
-                className="inline-flex items-center justify-center gap-2 rounded-full bg-[#c6a36a] px-6 py-3 text-sm font-semibold text-[#17342d] transition hover:bg-[#d6b77f] focus:outline-none focus:ring-2 focus:ring-[#c6a36a] focus:ring-offset-2 disabled:cursor-not-allowed disabled:bg-slate-300"
+                className="inline-flex items-center justify-center gap-2 rounded-full bg-[#C9A568] px-6 py-3 text-sm font-semibold text-[#17382F] transition hover:bg-[#E3C58D] focus:outline-none focus:ring-2 focus:ring-[#C9A568] focus:ring-offset-2 disabled:cursor-not-allowed disabled:bg-slate-300"
               >
                 <FiShoppingBag aria-hidden="true" />
                 Add to Cart
@@ -136,7 +136,7 @@ export default function LocalProductDetail() {
 
             <Link
               to={subcategoryPath}
-              className="mt-8 inline-flex w-fit rounded-full bg-[#17342d] px-6 py-3 text-sm font-semibold text-white transition hover:bg-[#23483e] focus:outline-none focus:ring-2 focus:ring-[#17342d] focus:ring-offset-2"
+              className="mt-8 inline-flex w-fit rounded-full bg-[#17382F] px-6 py-3 text-sm font-semibold text-white transition hover:bg-[#09251D] focus:outline-none focus:ring-2 focus:ring-[#17382F] focus:ring-offset-2"
             >
               Back to {subcategoryTitle}
             </Link>

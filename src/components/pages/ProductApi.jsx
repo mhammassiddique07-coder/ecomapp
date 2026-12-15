@@ -52,13 +52,13 @@ export default function ProductApi() {
   const products = usingApiProducts ? apiProducts : allProducts
 
   return (
-    <main className="bg-[#fffdf9] py-10">
+    <main className="bg-[#FFF8EF] py-10">
       <section className="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
-        <header className="mb-8 rounded-2xl bg-[#f4efe5] px-6 py-8 sm:px-10">
-          <p className="text-xs font-semibold uppercase tracking-[0.2em] text-[#a47b3d]">
+        <header className="mb-8 rounded-2xl bg-[#FFF8EF] px-6 py-8 sm:px-10">
+          <p className="text-xs font-semibold uppercase tracking-[0.2em] text-[#C9A568]">
             HS Collection
           </p>
-          <h1 className="mt-2 font-serif text-3xl font-semibold text-[#17342d] sm:text-4xl">
+          <h1 className="mt-2 font-serif text-3xl font-semibold text-[#17382F] sm:text-4xl">
             API Products
           </h1>
         </header>
@@ -70,7 +70,7 @@ export default function ProductApi() {
         )}
         {apiNotice && (
           <p
-            className="mb-5 rounded-lg bg-[#f4efe5] px-4 py-3 text-sm text-[#17342d]"
+            className="mb-5 rounded-lg bg-[#FFF8EF] px-4 py-3 text-sm text-[#17382F]"
             role="status"
           >
             {apiNotice}

@@ -30,19 +30,19 @@ const collectionHighlights = [
 
 export default function About() {
   return (
-    <main className="bg-[#fffdf9]">
-      <section className="relative overflow-hidden bg-[#17342d] px-4 py-16 text-white sm:px-6 sm:py-20 lg:px-8 lg:py-28">
+    <main className="bg-[#FFF8EF]">
+      <section className="relative overflow-hidden bg-[#17382F] px-4 py-16 text-white sm:px-6 sm:py-20 lg:px-8 lg:py-28">
         <div
           aria-hidden="true"
           className="pointer-events-none absolute -right-24 -top-32 h-80 w-80 rounded-full border border-white/10 sm:h-[30rem] sm:w-[30rem]"
         />
         <div
           aria-hidden="true"
-          className="pointer-events-none absolute -right-8 -top-16 h-56 w-56 rounded-full border border-[#c6a36a]/25 sm:h-80 sm:w-80"
+          className="pointer-events-none absolute -right-8 -top-16 h-56 w-56 rounded-full border border-[#C9A568]/25 sm:h-80 sm:w-80"
         />
         <div className="relative mx-auto grid max-w-7xl gap-10 md:grid-cols-[1.2fr_0.8fr] md:items-end">
           <div className="max-w-3xl">
-            <p className="text-xs font-semibold uppercase tracking-[0.24em] text-[#f4d8a8] sm:text-sm">
+            <p className="text-xs font-semibold uppercase tracking-[0.24em] text-[#E3C58D] sm:text-sm">
               A little about us
             </p>
             <h1 className="mt-5 font-serif text-4xl font-semibold leading-tight tracking-tight sm:text-5xl lg:text-6xl">
@@ -55,7 +55,7 @@ export default function About() {
             <div className="mt-8 flex flex-col gap-3 sm:flex-row">
               <Link
                 to="/"
-                className="inline-flex items-center justify-center gap-2 rounded-full bg-[#c6a36a] px-6 py-3 text-sm font-semibold text-[#17342d] transition hover:bg-[#d6b77f] focus:outline-none focus:ring-2 focus:ring-[#f4d8a8] focus:ring-offset-2 focus:ring-offset-[#17342d]"
+                className="inline-flex items-center justify-center gap-2 rounded-full bg-[#C9A568] px-6 py-3 text-sm font-semibold text-[#17382F] transition hover:bg-[#E3C58D] focus:outline-none focus:ring-2 focus:ring-[#E3C58D] focus:ring-offset-2 focus:ring-offset-[#17382F]"
               >
                 Explore the collection <FiArrowUpRight aria-hidden="true" />
               </Link>
@@ -68,8 +68,8 @@ export default function About() {
             </div>
           </div>
 
-          <div className="border-l border-[#c6a36a]/50 pl-6 md:ml-auto md:max-w-xs">
-            <p className="font-serif text-2xl leading-snug text-[#f4d8a8] sm:text-3xl">
+          <div className="border-l border-[#C9A568]/50 pl-6 md:ml-auto md:max-w-xs">
+            <p className="font-serif text-2xl leading-snug text-[#E3C58D] sm:text-3xl">
               Discover.
               <br />
               Feel.
@@ -87,10 +87,10 @@ export default function About() {
       <section className="px-4 py-14 sm:px-6 sm:py-20 lg:px-8">
         <div className="mx-auto grid max-w-7xl gap-8 lg:grid-cols-[0.8fr_1.2fr] lg:gap-20">
           <div>
-            <p className="text-xs font-semibold uppercase tracking-[0.2em] text-[#a47b3d]">
+            <p className="text-xs font-semibold uppercase tracking-[0.2em] text-[#C9A568]">
               Our point of view
             </p>
-            <h2 className="mt-3 max-w-md font-serif text-3xl font-semibold leading-tight text-[#17342d] sm:text-4xl">
+            <h2 className="mt-3 max-w-md font-serif text-3xl font-semibold leading-tight text-[#17382F] sm:text-4xl">
               Style is personal. Finding it should feel simple.
             </h2>
           </div>
@@ -114,10 +114,10 @@ export default function About() {
       <section className="border-y border-[#eee8de] bg-[#f7f4ed] px-4 py-14 sm:px-6 sm:py-20 lg:px-8">
         <div className="mx-auto max-w-7xl">
           <div className="mb-8 max-w-2xl sm:mb-10">
-            <p className="text-xs font-semibold uppercase tracking-[0.2em] text-[#a47b3d]">
+            <p className="text-xs font-semibold uppercase tracking-[0.2em] text-[#C9A568]">
               What you will find
             </p>
-            <h2 className="mt-3 font-serif text-3xl font-semibold text-[#17342d] sm:text-4xl">
+            <h2 className="mt-3 font-serif text-3xl font-semibold text-[#17382F] sm:text-4xl">
               A collection for more than one kind of day
             </h2>
           </div>
@@ -126,12 +126,12 @@ export default function About() {
             {collectionHighlights.map(({ number, title, description }) => (
               <article
                 key={number}
-                className="rounded-2xl border border-[#e9e3d8] bg-[#fffdf9] p-6 transition hover:-translate-y-1 hover:shadow-lg hover:shadow-[#17342d]/5"
+                className="rounded-2xl border border-[#e9e3d8] bg-[#FFF8EF] p-6 transition hover:-translate-y-1 hover:shadow-lg hover:shadow-[#17382F]/5"
               >
-                <span className="font-serif text-sm font-semibold tracking-widest text-[#a47b3d]">
+                <span className="font-serif text-sm font-semibold tracking-widest text-[#C9A568]">
                   {number}
                 </span>
-                <h3 className="mt-5 font-serif text-xl font-semibold text-[#17342d]">
+                <h3 className="mt-5 font-serif text-xl font-semibold text-[#17382F]">
                   {title}
                 </h3>
                 <p className="mt-3 text-sm leading-6 text-slate-600">
@@ -144,9 +144,9 @@ export default function About() {
       </section>
 
       <section className="px-4 py-14 sm:px-6 sm:py-20 lg:px-8">
-        <div className="mx-auto flex max-w-7xl flex-col gap-6 rounded-2xl bg-[#17342d] px-6 py-8 text-white sm:px-10 sm:py-10 md:flex-row md:items-center md:justify-between">
+        <div className="mx-auto flex max-w-7xl flex-col gap-6 rounded-2xl bg-[#17382F] px-6 py-8 text-white sm:px-10 sm:py-10 md:flex-row md:items-center md:justify-between">
           <div>
-            <p className="text-xs font-semibold uppercase tracking-[0.2em] text-[#f4d8a8]">
+            <p className="text-xs font-semibold uppercase tracking-[0.2em] text-[#E3C58D]">
               Your next favorite find
             </p>
             <h2 className="mt-2 font-serif text-2xl font-semibold sm:text-3xl">
@@ -155,7 +155,7 @@ export default function About() {
           </div>
           <Link
             to="/"
-            className="inline-flex shrink-0 items-center justify-center gap-2 rounded-full bg-[#c6a36a] px-6 py-3 text-sm font-semibold text-[#17342d] transition hover:bg-[#d6b77f] focus:outline-none focus:ring-2 focus:ring-[#f4d8a8] focus:ring-offset-2 focus:ring-offset-[#17342d]"
+            className="inline-flex shrink-0 items-center justify-center gap-2 rounded-full bg-[#C9A568] px-6 py-3 text-sm font-semibold text-[#17382F] transition hover:bg-[#E3C58D] focus:outline-none focus:ring-2 focus:ring-[#E3C58D] focus:ring-offset-2 focus:ring-offset-[#17382F]"
           >
             Browse the collection <FiArrowUpRight aria-hidden="true" />
           </Link>

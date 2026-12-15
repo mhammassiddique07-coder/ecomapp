@@ -1,9 +1,11 @@
-import { Link, useParams, useSearchParams } from "react-router-dom";
+import { useParams, useSearchParams } from "react-router-dom";
 import Breadcrumbs from "../categories/Breadcrumbs.jsx";
 import CatalogNotFound from "../categories/CatalogNotFound.jsx";
 import SubcategoryGrid from "../categories/SubcategoryGrid.jsx";
 import { getCategoryProducts, getCategoryCollections, getShopCategoryBySlug } from "../../data/products/shopCategories.js";
 import { ProductListingView } from "./ProductListing.jsx";
+import ImageSliderBanner from "../common/ImageSliderBanner.jsx";
+import { getCategoryBannerImages } from "../../data/brandingImages.js";
 
 export default function CategoryPage() {
   const { category: categorySlug } = useParams();
@@ -17,73 +19,68 @@ export default function CategoryPage() {
   const collections = getCategoryCollections(category.dataCategory);
   const products = getCategoryProducts(category.dataCategory);
   const showAllProducts = searchParams.get("view") === "all";
+  const bannerImages = getCategoryBannerImages(category.slug);
 
   return (
-    <main className="bg-[#fffdf9]">
-      <section className="mx-auto max-w-7xl px-4 py-8 sm:px-6 lg:px-8">
+    <main className="overflow-x-clip bg-[#FFF8EF]">
+      <div className="mx-auto max-w-7xl px-4 pt-6 sm:px-6 lg:px-8">
         <Breadcrumbs
           items={[
             { label: "Shop", to: "/shop" },
             { label: category.title },
           ]}
         />
+      </div>
 
-        <div className="rounded-2xl bg-[#f4efe5] px-6 py-8 sm:px-10 sm:py-10">
-          <p className="text-xs font-semibold uppercase tracking-[0.2em] text-[#a47b3d]">
-            HS Collection
-          </p>
-          <div className="mt-3 flex flex-col gap-5 sm:flex-row sm:items-end sm:justify-between">
-            <div className="max-w-2xl">
-              <h1 className="font-serif text-3xl font-semibold text-[#17342d] sm:text-4xl">
-                {category.title}
-              </h1>
-              <p className="mt-3 leading-7 text-slate-600">
-                {category.description}
-              </p>
-            </div>
-            <Link
-              to={`/shop/${category.slug}?view=all#all-products`}
-              className="inline-flex shrink-0 items-center justify-center rounded-full bg-[#17342d] px-5 py-3 text-sm font-semibold text-white transition hover:bg-[#23483e] focus:outline-none focus:ring-2 focus:ring-[#17342d] focus:ring-offset-2"
-            >
-              Browse all {products.length} products
-            </Link>
-          </div>
-        </div>
+      <ImageSliderBanner
+        images={bannerImages}
+        imageFit="cover"
+        fillViewport
+        title={category.title}
+        tagline={category.description}
+        buttonText={`Browse all ${products.length} products`}
+        buttonTo={`/shop/${category.slug}?view=all#all-products`}
+        interval={3000}
+      />
 
-        <section className="pt-10" aria-labelledby="subcategories-heading">
+      <section className="pb-12 sm:pb-16" aria-labelledby="subcategories-heading">
+        <div className="mx-auto max-w-7xl px-4 pt-10 sm:px-6 lg:px-8">
           <div className="mb-6">
-            <p className="text-xs font-semibold uppercase tracking-[0.2em] text-[#a47b3d]">
+            <p className="text-xs font-semibold uppercase tracking-[0.2em] text-[#C9A568]">
               Find your collection
             </p>
             <h2
               id="subcategories-heading"
-              className="mt-2 font-serif text-2xl font-semibold text-[#17342d] sm:text-3xl"
+              className="mt-2 font-serif text-2xl font-semibold text-[#17382F] sm:text-3xl"
             >
               Shop by category
             </h2>
           </div>
-          {collections.length > 0 ? (
-            <SubcategoryGrid
-              categorySlug={category.slug}
-              collections={collections}
-            />
-          ) : (
-            <p className="rounded-xl border border-[#e9e3d8] bg-white p-6 text-slate-600">
-              There are no products in this collection yet.
-            </p>
-          )}
-        </section>
-
-        {showAllProducts && products.length > 0 && (
-          <section id="all-products" className="scroll-mt-32 pt-8">
-            <ProductListingView
-              key={`${category.slug}-all`}
-              title={`All ${category.title}`}
-              products={products}
-            />
-          </section>
+        </div>
+        {collections.length > 0 ? (
+          <SubcategoryGrid
+            categorySlug={category.slug}
+            collections={collections}
+          />
+        ) : (
+          <p className="mx-auto max-w-7xl rounded-xl border border-[#e9e3d8] bg-white p-6 text-slate-600">
+            There are no products in this collection yet.
+          </p>
         )}
       </section>
+
+      {showAllProducts && products.length > 0 && (
+        <section
+          id="all-products"
+          className="mx-auto max-w-7xl scroll-mt-32 px-4 pb-12 pt-8 sm:px-6 lg:px-8"
+        >
+          <ProductListingView
+            key={`${category.slug}-all`}
+            title={`All ${category.title}`}
+            products={products}
+          />
+        </section>
+      )}
     </main>
   );
 }

@@ -2,21 +2,12 @@ import { Link } from 'react-router-dom'
 
 export default function Error404() {
   return (
-    <main className="relative isolate flex min-h-[65vh] items-center justify-center overflow-hidden bg-amber-50 px-6 py-20 sm:px-8">
-      <div
-        aria-hidden="true"
-        className="absolute -left-24 top-10 h-64 w-64 rounded-full bg-amber-200/50 blur-3xl"
-      />
-      <div
-        aria-hidden="true"
-        className="absolute -right-20 bottom-0 h-72 w-72 rounded-full bg-orange-200/50 blur-3xl"
-      />
-
-      <div className="relative mx-auto max-w-2xl text-center">
-        <div className="mx-auto mb-8 flex h-28 w-28 items-center justify-center rounded-full bg-white shadow-lg shadow-amber-900/10 ring-1 ring-amber-900/5">
+    <main className="flex min-h-[65vh] items-center justify-center bg-[#FFF8EF] px-6 py-20 sm:px-8">
+      <div className="mx-auto max-w-2xl text-center">
+        <div className="mx-auto mb-8 flex h-28 w-28 items-center justify-center rounded-full border border-[#C9A568]/30 bg-white shadow-lg shadow-[#09251D]/10">
           <svg
             aria-hidden="true"
-            className="h-14 w-14 text-amber-500"
+            className="h-14 w-14 text-[#C9A568]"
             viewBox="0 0 64 64"
             fill="none"
           >
@@ -43,20 +34,20 @@ export default function Error404() {
           </svg>
         </div>
 
-        <p className="text-sm font-bold uppercase tracking-[0.3em] text-amber-700">
+        <p className="text-sm font-semibold uppercase tracking-[0.3em] text-[#C9A568]">
           Error 404
         </p>
-        <h1 className="mt-3 text-4xl font-extrabold tracking-tight text-gray-900 sm:text-5xl">
+        <h1 className="mt-3 font-serif text-4xl font-semibold tracking-tight text-[#09251D] sm:text-5xl">
           This page is out of stock.
         </h1>
-        <p className="mx-auto mt-5 max-w-lg text-base leading-7 text-gray-600 sm:text-lg">
+        <p className="mx-auto mt-5 max-w-lg text-base leading-7 text-slate-600 sm:text-lg">
           We couldn’t find the page you’re looking for. It may have moved, or
           the link might be incorrect.
         </p>
 
         <Link
           to="/"
-          className="mt-9 inline-flex items-center justify-center rounded-lg bg-amber-400 px-6 py-3 text-sm font-semibold text-gray-950 shadow-sm transition hover:bg-amber-500 focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-amber-600"
+          className="mt-9 inline-flex items-center justify-center rounded-full bg-[#C9A568] px-6 py-3 text-sm font-semibold text-[#09251D] shadow-sm transition hover:bg-[#E3C58D] focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[#C9A568]"
         >
           Back to home
           <span aria-hidden="true" className="ml-2">

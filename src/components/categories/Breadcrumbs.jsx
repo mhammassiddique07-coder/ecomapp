@@ -10,18 +10,18 @@ export default function Breadcrumbs({ items }) {
           return (
             <li key={`${item.label}-${index}`} className="flex items-center gap-2">
               {index > 0 && (
-                <span aria-hidden="true" className="text-[#c6a36a]">
+                <span aria-hidden="true" className="text-[#C9A568]">
                   /
                 </span>
               )}
               {isCurrent ? (
-                <span aria-current="page" className="font-medium text-[#17342d]">
+                <span aria-current="page" className="font-medium text-[#17382F]">
                   {item.label}
                 </span>
               ) : (
                 <Link
                   to={item.to}
-                  className="transition hover:text-[#a47b3d]"
+                  className="transition hover:text-[#C9A568]"
                 >
                   {item.label}
                 </Link>

@@ -17,22 +17,22 @@ const supportTopics = [
 ]
 
 const inputClassName =
-  'w-full rounded-lg border border-[#ded7cb] bg-white px-4 py-3 text-slate-900 outline-none transition placeholder:text-slate-400 focus:border-[#a47b3d] focus:ring-2 focus:ring-[#c6a36a]/20'
+  'w-full rounded-lg border border-[#ded7cb] bg-white px-4 py-3 text-slate-900 outline-none transition placeholder:text-slate-400 focus:border-[#C9A568] focus:ring-2 focus:ring-[#C9A568]/20'
 
 export default function Contact() {
   return (
-    <main className="bg-[#fffdf9]">
-      <section className="relative overflow-hidden bg-[#17342d] px-4 py-14 text-center text-white sm:px-6 sm:py-18 lg:px-8 lg:py-20">
+    <main className="bg-[#FFF8EF]">
+      <section className="relative overflow-hidden bg-[#17382F] px-4 py-14 text-center text-white sm:px-6 sm:py-18 lg:px-8 lg:py-20">
         <div
           aria-hidden="true"
           className="pointer-events-none absolute -right-20 -top-28 h-72 w-72 rounded-full border border-white/10 sm:h-96 sm:w-96"
         />
         <div
           aria-hidden="true"
-          className="pointer-events-none absolute -right-8 -top-16 h-52 w-52 rounded-full border border-[#c6a36a]/25 sm:h-72 sm:w-72"
+          className="pointer-events-none absolute -right-8 -top-16 h-52 w-52 rounded-full border border-[#C9A568]/25 sm:h-72 sm:w-72"
         />
         <div className="relative mx-auto max-w-3xl">
-          <p className="text-xs font-semibold uppercase tracking-[0.24em] text-[#f4d8a8] sm:text-sm">
+          <p className="text-xs font-semibold uppercase tracking-[0.24em] text-[#E3C58D] sm:text-sm">
             HS Collection · We are here to help
           </p>
           <h1 className="mt-4 font-serif text-4xl font-semibold tracking-tight sm:text-5xl lg:text-6xl">
@@ -47,9 +47,9 @@ export default function Contact() {
       </section>
 
       <section className="px-4 py-12 sm:px-6 sm:py-16 lg:px-8">
-        <div className="mx-auto grid max-w-6xl overflow-hidden rounded-2xl border border-[#e9e3d8] bg-white shadow-lg shadow-[#17342d]/5 lg:grid-cols-[0.85fr_1.15fr]">
-          <aside className="bg-[#17342d] px-6 py-8 text-white sm:px-9 sm:py-10">
-            <p className="text-xs font-semibold uppercase tracking-[0.2em] text-[#f4d8a8]">
+        <div className="mx-auto grid max-w-6xl overflow-hidden rounded-2xl border border-[#e9e3d8] bg-white shadow-lg shadow-[#17382F]/5 lg:grid-cols-[0.85fr_1.15fr]">
+          <aside className="bg-[#17382F] px-6 py-8 text-white sm:px-9 sm:py-10">
+            <p className="text-xs font-semibold uppercase tracking-[0.2em] text-[#E3C58D]">
               Get in touch
             </p>
             <h2 className="mt-3 font-serif text-3xl font-semibold">
@@ -62,7 +62,7 @@ export default function Contact() {
             <dl className="mt-9 space-y-6">
               {supportTopics.map(({ label, description }, index) => (
                 <div key={label} className="flex gap-4">
-                  <span className="flex h-9 w-9 shrink-0 items-center justify-center rounded-full border border-[#c6a36a]/60 font-serif text-sm text-[#f4d8a8]">
+                  <span className="flex h-9 w-9 shrink-0 items-center justify-center rounded-full border border-[#C9A568]/60 font-serif text-sm text-[#E3C58D]">
                     0{index + 1}
                   </span>
                   <div>
@@ -81,7 +81,7 @@ export default function Contact() {
               </p>
               <Link
                 to="/faq"
-                className="mt-2 inline-flex items-center gap-2 text-sm font-semibold text-[#f4d8a8] transition hover:text-white"
+                className="mt-2 inline-flex items-center gap-2 text-sm font-semibold text-[#E3C58D] transition hover:text-white"
               >
                 Visit our FAQs <FiArrowUpRight aria-hidden="true" />
               </Link>
@@ -89,10 +89,10 @@ export default function Contact() {
           </aside>
 
           <section className="px-6 py-8 sm:px-9 sm:py-10">
-            <p className="text-xs font-semibold uppercase tracking-[0.2em] text-[#a47b3d]">
+            <p className="text-xs font-semibold uppercase tracking-[0.2em] text-[#C9A568]">
               Discover. Feel. Belong.
             </p>
-            <h2 className="mt-2 font-serif text-2xl font-semibold text-[#17342d] sm:text-3xl">
+            <h2 className="mt-2 font-serif text-2xl font-semibold text-[#17382F] sm:text-3xl">
               Send us a message
             </h2>
             <p className="mt-2 text-sm leading-6 text-slate-600">
@@ -174,7 +174,7 @@ export default function Contact() {
               </label>
 
               <button
-                className="inline-flex w-full items-center justify-center gap-2 rounded-full bg-[#17342d] px-6 py-3 font-semibold text-white transition hover:bg-[#23483e] focus:outline-none focus:ring-2 focus:ring-[#17342d] focus:ring-offset-2 sm:w-auto"
+                className="inline-flex w-full items-center justify-center gap-2 rounded-full bg-[#17382F] px-6 py-3 font-semibold text-white transition hover:bg-[#09251D] focus:outline-none focus:ring-2 focus:ring-[#17382F] focus:ring-offset-2 sm:w-auto"
                 type="submit"
               >
                 Send message <FiArrowUpRight aria-hidden="true" />

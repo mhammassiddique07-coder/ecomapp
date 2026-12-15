@@ -29,13 +29,13 @@ function ProductImage({ item }) {
     <img
       src={item.image}
       alt={item.name}
-      className="h-20 w-16 shrink-0 rounded-lg bg-[#f4efe5] object-cover"
+      className="h-20 w-16 shrink-0 rounded-lg bg-[#FFF8EF] object-contain"
     />
   ) : (
     <div
       role="img"
       aria-label={`No image available for ${item.name}`}
-      className="flex h-20 w-16 shrink-0 items-center justify-center rounded-lg bg-[#f4efe5] text-[#a47b3d]"
+      className="flex h-20 w-16 shrink-0 items-center justify-center rounded-lg bg-[#FFF8EF] text-[#C9A568]"
     >
       <FiShoppingBag size={22} aria-hidden="true" />
     </div>
@@ -53,7 +53,7 @@ function CheckoutField({
     <div className={className}>
       <label
         htmlFor={id}
-        className="mb-1.5 block text-sm font-medium text-[#17342d]"
+        className="mb-1.5 block text-sm font-medium text-[#17382F]"
       >
         {label}
       </label>
@@ -68,7 +68,7 @@ function CheckoutField({
 }
 
 function inputClassName(hasError) {
-  return `w-full rounded-lg border bg-white px-3.5 py-3 text-sm text-slate-900 outline-none transition placeholder:text-slate-400 focus:border-[#a47b3d] focus:ring-2 focus:ring-[#c6a36a]/20 ${
+  return `w-full rounded-lg border bg-white px-3.5 py-3 text-sm text-slate-900 outline-none transition placeholder:text-slate-400 focus:border-[#C9A568] focus:ring-2 focus:ring-[#C9A568]/20 ${
     hasError ? 'border-red-500' : 'border-[#ded7cb]'
   }`
 }
@@ -77,22 +77,22 @@ function CheckoutBenefits() {
   return (
     <div className="grid gap-3 sm:grid-cols-2">
       <div className="flex items-start gap-3 rounded-xl bg-[#f8f5ef] p-4">
-        <span className="mt-0.5 text-[#a47b3d]">
+        <span className="mt-0.5 text-[#C9A568]">
           <FiTag size={19} aria-hidden="true" />
         </span>
         <div>
-          <h3 className="text-sm font-semibold text-[#17342d]">Best Price</h3>
+          <h3 className="text-sm font-semibold text-[#17382F]">Best Price</h3>
           <p className="mt-1 text-xs leading-5 text-slate-600">
             Review each item at its listed price before continuing.
           </p>
         </div>
       </div>
       <div className="flex items-start gap-3 rounded-xl bg-[#f8f5ef] p-4">
-        <span className="mt-0.5 text-[#a47b3d]">
+        <span className="mt-0.5 text-[#C9A568]">
           <FiTruck size={20} aria-hidden="true" />
         </span>
         <div>
-          <h3 className="text-sm font-semibold text-[#17342d]">
+          <h3 className="text-sm font-semibold text-[#17382F]">
             Fast Shipping
           </h3>
           <p className="mt-1 text-xs leading-5 text-slate-600">
@@ -216,13 +216,13 @@ export default function CheckoutPage() {
   }
 
   return (
-    <main className="min-h-[55vh] bg-[#fffdf9]">
+    <main className="min-h-[55vh] bg-[#FFF8EF]">
       <div className="mx-auto max-w-7xl px-4 py-8 sm:px-6 sm:py-10 lg:px-8">
-        <header className="mb-8 rounded-2xl bg-[#f4efe5] px-6 py-7 sm:px-10 sm:py-9">
-          <p className="text-xs font-semibold uppercase tracking-[0.2em] text-[#a47b3d]">
+        <header className="mb-8 rounded-2xl bg-[#FFF8EF] px-6 py-7 sm:px-10 sm:py-9">
+          <p className="text-xs font-semibold uppercase tracking-[0.2em] text-[#C9A568]">
             HS Collection · Discover. Feel. Belong.
           </p>
-          <h1 className="mt-2 font-serif text-3xl font-semibold text-[#17342d] sm:text-4xl">
+          <h1 className="mt-2 font-serif text-3xl font-semibold text-[#17382F] sm:text-4xl">
             Checkout
           </h1>
           <p className="mt-2 max-w-2xl text-sm leading-6 text-slate-600">
@@ -233,10 +233,10 @@ export default function CheckoutPage() {
 
         {items.length === 0 ? (
           <section className="rounded-2xl border border-[#e9e3d8] bg-white px-6 py-14 text-center shadow-sm sm:py-20">
-            <span className="mx-auto flex h-24 w-24 items-center justify-center rounded-full bg-[#f4efe5] text-[#17342d]">
+            <span className="mx-auto flex h-24 w-24 items-center justify-center rounded-full bg-[#FFF8EF] text-[#17382F]">
               <FiShoppingBag size={42} strokeWidth={1.4} aria-hidden="true" />
             </span>
-            <h2 className="mt-6 font-serif text-2xl font-semibold text-[#17342d] sm:text-3xl">
+            <h2 className="mt-6 font-serif text-2xl font-semibold text-[#17382F] sm:text-3xl">
               Your cart is empty
             </h2>
             <p className="mx-auto mt-3 max-w-md text-sm leading-6 text-slate-600">
@@ -244,7 +244,7 @@ export default function CheckoutPage() {
             </p>
             <Link
               to="/shop"
-              className="mt-7 inline-flex items-center justify-center gap-2 rounded-full bg-[#17342d] px-6 py-3 text-sm font-semibold text-white transition hover:bg-[#23483e] focus:outline-none focus:ring-2 focus:ring-[#17342d] focus:ring-offset-2"
+              className="mt-7 inline-flex items-center justify-center gap-2 rounded-full bg-[#17382F] px-6 py-3 text-sm font-semibold text-white transition hover:bg-[#09251D] focus:outline-none focus:ring-2 focus:ring-[#17382F] focus:ring-offset-2"
             >
               <FiArrowLeft aria-hidden="true" />
               Continue Shopping
@@ -257,25 +257,25 @@ export default function CheckoutPage() {
                 <div
                   role="status"
                   aria-live="polite"
-                  className="rounded-2xl border border-[#e4d7ba] bg-[#fffdf9] px-5 py-9 text-center shadow-[0_12px_35px_rgba(23,52,45,0.08)] sm:px-8 sm:py-12"
+                  className="rounded-2xl border border-[#e4d7ba] bg-[#FFF8EF] px-5 py-9 text-center shadow-[0_12px_35px_rgba(23,52,45,0.08)] sm:px-8 sm:py-12"
                 >
-                  <span className="mx-auto flex h-16 w-16 items-center justify-center rounded-full bg-[#17342d] text-[#f4d8a8] ring-4 ring-[#c6a36a]/20">
+                  <span className="mx-auto flex h-16 w-16 items-center justify-center rounded-full bg-[#17382F] text-[#E3C58D] ring-4 ring-[#C9A568]/20">
                     <FiShoppingBag size={27} aria-hidden="true" />
                   </span>
-                  <h2 className="mt-6 font-serif text-2xl font-semibold leading-tight text-[#17342d] sm:text-3xl">
+                  <h2 className="mt-6 font-serif text-2xl font-semibold leading-tight text-[#17382F] sm:text-3xl">
                     Your Checkout Details Are Saved!
                   </h2>
-                  <p className="mt-4 text-sm leading-6 text-[#17342d] sm:text-base">
+                  <p className="mt-4 text-sm leading-6 text-[#17382F] sm:text-base">
                     Thank you for choosing HS Collection.
                   </p>
                   <p className="mx-auto mt-3 max-w-lg text-sm leading-7 text-slate-600 sm:text-base">
                     We&apos;ve saved your details and selected items to make
                     your shopping experience smooth and convenient.
                   </p>
-                  <p className="mt-3 text-sm leading-6 text-[#17342d] sm:text-base">
+                  <p className="mt-3 text-sm leading-6 text-[#17382F] sm:text-base">
                     We appreciate your choice and look forward to serving you.
                   </p>
-                  <p className="mt-7 text-xs font-semibold tracking-[0.2em] text-[#a47b3d] sm:text-sm">
+                  <p className="mt-7 text-xs font-semibold tracking-[0.2em] text-[#C9A568] sm:text-sm">
                     Discover. Feel. Belong.
                   </p>
                 </div>
@@ -285,11 +285,11 @@ export default function CheckoutPage() {
                   isSaved ? 'hidden' : ''
                 }`}
               >
-                <span className="flex h-10 w-10 shrink-0 items-center justify-center rounded-full bg-[#f4efe5] text-[#17342d]">
+                <span className="flex h-10 w-10 shrink-0 items-center justify-center rounded-full bg-[#FFF8EF] text-[#17382F]">
                   <FiMapPin size={19} aria-hidden="true" />
                 </span>
                 <div>
-                  <h2 className="font-serif text-2xl font-semibold text-[#17342d]">
+                  <h2 className="font-serif text-2xl font-semibold text-[#17382F]">
                     Customer &amp; Delivery
                   </h2>
                   <p className="mt-1 text-sm text-slate-600">
@@ -425,7 +425,7 @@ export default function CheckoutPage() {
                 </div>
 
                 <fieldset className="rounded-xl border border-[#e9e3d8] p-4">
-                  <legend className="px-1 text-sm font-semibold text-[#17342d]">
+                  <legend className="px-1 text-sm font-semibold text-[#17382F]">
                     Payment Method
                   </legend>
                   <label className="flex cursor-pointer items-center gap-3 rounded-lg bg-[#f8f5ef] p-4">
@@ -436,10 +436,10 @@ export default function CheckoutPage() {
                       checked
                       readOnly
                       aria-label="Cash on Delivery selected"
-                      className="h-4 w-4 accent-[#17342d]"
+                      className="h-4 w-4 accent-[#17382F]"
                     />
                     <span>
-                      <span className="block text-sm font-semibold text-[#17342d]">
+                      <span className="block text-sm font-semibold text-[#17382F]">
                         Cash on Delivery (COD)
                       </span>
                       <span className="mt-0.5 block text-xs text-slate-600">
@@ -447,7 +447,7 @@ export default function CheckoutPage() {
                       </span>
                     </span>
                     <FiCheck
-                      className="ml-auto text-[#a47b3d]"
+                      className="ml-auto text-[#C9A568]"
                       size={18}
                       aria-hidden="true"
                     />
@@ -466,7 +466,7 @@ export default function CheckoutPage() {
                 <button
                   type="submit"
                   disabled={isSubmitting || isSaved}
-                  className="w-full rounded-full bg-[#c6a36a] px-5 py-3.5 text-sm font-semibold text-[#17342d] shadow-sm transition hover:bg-[#d6b77f] focus:outline-none focus:ring-2 focus:ring-[#c6a36a] focus:ring-offset-2 disabled:cursor-not-allowed disabled:opacity-60"
+                  className="w-full rounded-full bg-[#C9A568] px-5 py-3.5 text-sm font-semibold text-[#17382F] shadow-sm transition hover:bg-[#E3C58D] focus:outline-none focus:ring-2 focus:ring-[#C9A568] focus:ring-offset-2 disabled:cursor-not-allowed disabled:opacity-60"
                 >
                   {isSubmitting ? 'Saving checkout details…' : 'Place Order'}
                 </button>
@@ -476,10 +476,10 @@ export default function CheckoutPage() {
             <aside className="space-y-5 lg:sticky lg:top-32">
               <section className="rounded-2xl border border-[#e9e3d8] bg-white p-5 shadow-sm sm:p-6">
                 <div className="flex items-center gap-3">
-                  <span className="flex h-10 w-10 items-center justify-center rounded-full bg-[#f4efe5] text-[#17342d]">
+                  <span className="flex h-10 w-10 items-center justify-center rounded-full bg-[#FFF8EF] text-[#17382F]">
                     <FiPackage size={19} aria-hidden="true" />
                   </span>
-                  <h2 className="font-serif text-2xl font-semibold text-[#17342d]">
+                  <h2 className="font-serif text-2xl font-semibold text-[#17382F]">
                     Order Summary
                   </h2>
                 </div>
@@ -492,7 +492,7 @@ export default function CheckoutPage() {
                     >
                       <ProductImage item={item} />
                       <div className="min-w-0 flex-1">
-                        <h3 className="font-medium leading-5 text-[#17342d]">
+                        <h3 className="font-medium leading-5 text-[#17382F]">
                           {item.name}
                         </h3>
                         <p className="mt-1 text-xs text-slate-600">
@@ -502,7 +502,7 @@ export default function CheckoutPage() {
                           {formatPrice(item.price)} each
                         </p>
                       </div>
-                      <p className="shrink-0 text-sm font-semibold text-[#17342d]">
+                      <p className="shrink-0 text-sm font-semibold text-[#17382F]">
                         {formatPrice(item.price * item.quantity)}
                       </p>
                     </li>
@@ -512,11 +512,11 @@ export default function CheckoutPage() {
                 <div className="mt-5 space-y-3 border-t border-[#e9e3d8] pt-5 text-sm">
                   <div className="flex items-center justify-between gap-4 text-slate-600">
                     <span>Subtotal</span>
-                    <span className="font-semibold text-[#17342d]">
+                    <span className="font-semibold text-[#17382F]">
                       {formatPrice(subtotal)}
                     </span>
                   </div>
-                  <div className="flex items-center justify-between gap-4 border-t border-[#eee8de] pt-3 text-base font-semibold text-[#17342d]">
+                  <div className="flex items-center justify-between gap-4 border-t border-[#eee8de] pt-3 text-base font-semibold text-[#17382F]">
                     <span>Order Total</span>
                     <span>{formatPrice(subtotal)}</span>
                   </div>

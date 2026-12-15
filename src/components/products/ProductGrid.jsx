@@ -4,7 +4,7 @@ import ProductCard from "./ProductCard.jsx";
 export default function ProductGrid({ products = [], productLink }) {
   if (products.length === 0) {
     return (
-      <p className="py-8 text-center text-gray-500">
+      <p className="py-8 text-center text-slate-500">
         No products available in this category yet.
       </p>
     );

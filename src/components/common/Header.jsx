@@ -6,8 +6,8 @@ import { useCart } from '../../context/useCart.jsx'
 const navLinkClass = ({ isActive }) =>
   `rounded-full px-3 py-2 text-sm font-medium transition ${
     isActive
-      ? 'bg-[#f4efe5] text-[#17342d]'
-      : 'text-slate-600 hover:bg-[#f8f5ef] hover:text-[#17342d]'
+      ? 'bg-[#FFF8EF] text-[#17382F]'
+      : 'text-slate-600 hover:bg-[#f8f5ef] hover:text-[#17382F]'
   }`
 
 export default function Header() {
@@ -33,11 +33,11 @@ export default function Header() {
 
   return (
     <>
-      <header className="sticky top-0 z-40 border-b border-[#e9e3d8] bg-[#fffdf9]/95 shadow-sm backdrop-blur">
-        <div className="bg-[#17342d] px-4 py-2 text-center text-xs font-medium tracking-[0.16em] text-[#f4d8a8] sm:text-sm">
+      <div className="bg-[#17382F] px-4 py-2 text-center text-xs font-medium tracking-[0.16em] text-[#E3C58D] sm:text-sm">
           Discover. Feel. Belong.
-        </div>
+      </div>
 
+      <header className="sticky top-0 z-50 border-b border-[#e9e3d8] bg-[#FFF8EF]/95 shadow-sm backdrop-blur">
         <nav
           aria-label="Main navigation"
           className="mx-auto flex max-w-7xl items-center justify-between gap-4 px-4 py-3 sm:px-6 lg:px-8"
@@ -49,11 +49,11 @@ export default function Header() {
               setIsMenuOpen(false)
             }}
           >
-            <span className="flex h-11 w-11 shrink-0 items-center justify-center rounded-full border border-[#c6a36a] bg-[#17342d] font-serif text-lg font-semibold text-[#f4d8a8] shadow-sm">
+            <span className="flex h-11 w-11 shrink-0 items-center justify-center rounded-full border border-[#C9A568] bg-[#17382F] font-serif text-lg font-semibold text-[#E3C58D] shadow-sm">
               HS
             </span>
             <span className="min-w-0">
-              <span className="block truncate font-serif text-lg font-semibold leading-tight tracking-wide text-[#17342d] sm:text-xl">
+              <span className="block truncate font-serif text-lg font-semibold leading-tight tracking-wide text-[#17382F] sm:text-xl">
                 HS Collection
               </span>
               <span className="hidden text-[10px] uppercase tracking-[0.2em] text-slate-500 sm:block">
@@ -106,7 +106,7 @@ export default function Header() {
             <button
               type="button"
               onClick={openInquiry}
-              className="hidden rounded-full bg-[#c6a36a] px-5 py-2.5 text-sm font-semibold text-[#17342d] shadow-sm transition hover:bg-[#d6b77f] focus:outline-none focus:ring-2 focus:ring-[#c6a36a] focus:ring-offset-2 lg:inline-flex"
+              className="hidden rounded-full bg-[#C9A568] px-5 py-2.5 text-sm font-semibold text-[#17382F] shadow-sm transition hover:bg-[#E3C58D] focus:outline-none focus:ring-2 focus:ring-[#C9A568] focus:ring-offset-2 lg:inline-flex"
             >
               Enquire now
             </button>
@@ -120,10 +120,10 @@ export default function Header() {
                 setIsMenuOpen(false)
                 setIsCartOpen(true)
               }}
-              className="relative inline-flex h-10 w-10 items-center justify-center rounded-full border border-[#e9e3d8] text-[#17342d] transition hover:bg-[#f4efe5] focus:outline-none focus:ring-2 focus:ring-[#c6a36a]"
+              className="relative inline-flex h-10 w-10 items-center justify-center rounded-full border border-[#e9e3d8] text-[#17382F] transition hover:bg-[#FFF8EF] focus:outline-none focus:ring-2 focus:ring-[#C9A568]"
             >
               <FiShoppingBag size={19} aria-hidden="true" />
-              <span className="absolute -right-1 -top-1 inline-flex min-h-5 min-w-5 items-center justify-center rounded-full bg-[#c6a36a] px-1 text-[10px] font-bold leading-none text-[#17342d]">
+              <span className="absolute -right-1 -top-1 inline-flex min-h-5 min-w-5 items-center justify-center rounded-full bg-[#C9A568] px-1 text-[10px] font-bold leading-none text-[#17382F]">
                 {itemCount > 99 ? '99+' : itemCount}
               </span>
             </button>
@@ -134,7 +134,7 @@ export default function Header() {
               aria-expanded={isMenuOpen}
               aria-controls="mobile-navigation"
               onClick={() => setIsMenuOpen((open) => !open)}
-              className="inline-flex h-10 w-10 items-center justify-center rounded-full border border-[#e9e3d8] text-[#17342d] transition hover:bg-[#f4efe5] focus:outline-none focus:ring-2 focus:ring-[#c6a36a] lg:hidden"
+              className="inline-flex h-10 w-10 items-center justify-center rounded-full border border-[#e9e3d8] text-[#17382F] transition hover:bg-[#FFF8EF] focus:outline-none focus:ring-2 focus:ring-[#C9A568] lg:hidden"
             >
               {isMenuOpen ? <FiX size={20} /> : <FiMenu size={20} />}
             </button>
@@ -143,7 +143,7 @@ export default function Header() {
 
         <div
           id="mobile-navigation"
-          className={`${isMenuOpen ? 'block' : 'hidden'} border-t border-[#eee8de] bg-[#fffdf9] px-4 pb-5 pt-2 lg:hidden`}
+          className={`${isMenuOpen ? 'block' : 'hidden'} border-t border-[#eee8de] bg-[#FFF8EF] px-4 pb-5 pt-2 lg:hidden`}
         >
           <div className="mx-auto flex max-w-7xl flex-col gap-1">
             <NavLink
@@ -194,7 +194,7 @@ export default function Header() {
             <button
               type="button"
               onClick={openInquiry}
-              className="mt-2 rounded-full bg-[#c6a36a] px-5 py-3 text-sm font-semibold text-[#17342d] transition hover:bg-[#d6b77f]"
+              className="mt-2 rounded-full bg-[#C9A568] px-5 py-3 text-sm font-semibold text-[#17382F] transition hover:bg-[#E3C58D]"
             >
               Enquire now
             </button>
@@ -204,7 +204,7 @@ export default function Header() {
 
       {isInquiryOpen && (
         <div
-          className="fixed inset-0 z-50 flex items-center justify-center bg-[#10251f]/65 p-4 backdrop-blur-sm"
+          className="fixed inset-0 z-50 flex items-center justify-center bg-[#09251D]/65 p-4 backdrop-blur-sm"
           onMouseDown={(event) => {
             if (event.target === event.currentTarget) setIsInquiryOpen(false)
           }}
@@ -213,16 +213,16 @@ export default function Header() {
             role="dialog"
             aria-modal="true"
             aria-labelledby="enquiry-title"
-            className="max-h-[calc(100vh-2rem)] w-full max-w-xl overflow-y-auto rounded-2xl border border-[#eee8de] bg-[#fffdf9] p-5 shadow-2xl sm:p-8"
+            className="max-h-[calc(100vh-2rem)] w-full max-w-xl overflow-y-auto rounded-2xl border border-[#eee8de] bg-[#FFF8EF] p-5 shadow-2xl sm:p-8"
           >
             <div className="mb-6 flex items-start justify-between gap-4">
               <div>
-                <p className="text-xs font-semibold uppercase tracking-[0.2em] text-[#a47b3d]">
+                <p className="text-xs font-semibold uppercase tracking-[0.2em] text-[#C9A568]">
                   We would love to hear from you
                 </p>
                 <h2
                   id="enquiry-title"
-                  className="mt-2 font-serif text-3xl font-semibold text-[#17342d]"
+                  className="mt-2 font-serif text-3xl font-semibold text-[#17382F]"
                 >
                   Make an enquiry
                 </h2>
@@ -231,7 +231,7 @@ export default function Header() {
                 type="button"
                 aria-label="Close enquiry form"
                 onClick={() => setIsInquiryOpen(false)}
-                className="inline-flex h-10 w-10 shrink-0 items-center justify-center rounded-full text-slate-500 transition hover:bg-[#f4efe5] hover:text-[#17342d]"
+                className="inline-flex h-10 w-10 shrink-0 items-center justify-center rounded-full text-slate-500 transition hover:bg-[#FFF8EF] hover:text-[#17382F]"
               >
                 <FiX size={21} />
               </button>
@@ -250,7 +250,7 @@ export default function Header() {
                     autoComplete="name"
                     placeholder="Your name"
                     required
-                    className="w-full rounded-lg border border-[#ded7cb] bg-white px-3.5 py-3 text-slate-900 outline-none transition placeholder:text-slate-400 focus:border-[#a47b3d] focus:ring-2 focus:ring-[#c6a36a]/20"
+                    className="w-full rounded-lg border border-[#ded7cb] bg-white px-3.5 py-3 text-slate-900 outline-none transition placeholder:text-slate-400 focus:border-[#C9A568] focus:ring-2 focus:ring-[#C9A568]/20"
                   />
                 </label>
                 <label className="space-y-1.5 text-sm font-medium text-slate-700">
@@ -261,7 +261,7 @@ export default function Header() {
                     autoComplete="email"
                     placeholder="you@example.com"
                     required
-                    className="w-full rounded-lg border border-[#ded7cb] bg-white px-3.5 py-3 text-slate-900 outline-none transition placeholder:text-slate-400 focus:border-[#a47b3d] focus:ring-2 focus:ring-[#c6a36a]/20"
+                    className="w-full rounded-lg border border-[#ded7cb] bg-white px-3.5 py-3 text-slate-900 outline-none transition placeholder:text-slate-400 focus:border-[#C9A568] focus:ring-2 focus:ring-[#C9A568]/20"
                   />
                 </label>
               </div>
@@ -271,7 +271,7 @@ export default function Header() {
                   name="subject"
                   defaultValue=""
                   required
-                  className="w-full rounded-lg border border-[#ded7cb] bg-white px-3.5 py-3 text-slate-900 outline-none transition focus:border-[#a47b3d] focus:ring-2 focus:ring-[#c6a36a]/20"
+                  className="w-full rounded-lg border border-[#ded7cb] bg-white px-3.5 py-3 text-slate-900 outline-none transition focus:border-[#C9A568] focus:ring-2 focus:ring-[#C9A568]/20"
                 >
                   <option value="" disabled>
                     Choose a subject
@@ -289,12 +289,12 @@ export default function Header() {
                   rows={4}
                   placeholder="How can we help?"
                   required
-                  className="w-full resize-y rounded-lg border border-[#ded7cb] bg-white px-3.5 py-3 text-slate-900 outline-none transition placeholder:text-slate-400 focus:border-[#a47b3d] focus:ring-2 focus:ring-[#c6a36a]/20"
+                  className="w-full resize-y rounded-lg border border-[#ded7cb] bg-white px-3.5 py-3 text-slate-900 outline-none transition placeholder:text-slate-400 focus:border-[#C9A568] focus:ring-2 focus:ring-[#C9A568]/20"
                 />
               </label>
               <button
                 type="submit"
-                className="w-full rounded-full bg-[#17342d] px-5 py-3 font-semibold text-white transition hover:bg-[#23483e] focus:outline-none focus:ring-2 focus:ring-[#17342d] focus:ring-offset-2"
+                className="w-full rounded-full bg-[#17382F] px-5 py-3 font-semibold text-white transition hover:bg-[#09251D] focus:outline-none focus:ring-2 focus:ring-[#17382F] focus:ring-offset-2"
               >
                 Send enquiry
               </button>

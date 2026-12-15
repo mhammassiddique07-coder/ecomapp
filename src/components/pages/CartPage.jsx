@@ -17,13 +17,13 @@ function ProductImage({ item }) {
     <img
       src={item.image}
       alt={item.name}
-      className="h-20 w-16 shrink-0 rounded-lg bg-[#f4efe5] object-cover sm:h-24 sm:w-20"
+      className="h-20 w-16 shrink-0 rounded-lg bg-[#FFF8EF] object-contain sm:h-24 sm:w-20"
     />
   ) : (
     <div
       role="img"
       aria-label="No product image available"
-      className="flex h-20 w-16 shrink-0 items-center justify-center rounded-lg bg-[#f4efe5] text-[#a47b3d] sm:h-24 sm:w-20"
+      className="flex h-20 w-16 shrink-0 items-center justify-center rounded-lg bg-[#FFF8EF] text-[#C9A568] sm:h-24 sm:w-20"
     >
       <FiShoppingBag size={24} aria-hidden="true" />
     </div>
@@ -38,13 +38,13 @@ function QuantityControl({ item, updateQuantity }) {
         aria-label={`Decrease ${item.name} quantity`}
         disabled={item.quantity <= 1}
         onClick={() => updateQuantity(item.key, item.quantity - 1)}
-        className="inline-flex h-9 w-9 items-center justify-center rounded-l-full text-[#17342d] transition hover:bg-[#f4efe5] disabled:cursor-not-allowed disabled:opacity-40 disabled:hover:bg-transparent"
+        className="inline-flex h-9 w-9 items-center justify-center rounded-l-full text-[#17382F] transition hover:bg-[#FFF8EF] disabled:cursor-not-allowed disabled:opacity-40 disabled:hover:bg-transparent"
       >
         <FiMinus size={14} aria-hidden="true" />
       </button>
       <span
         aria-label={`${item.name} quantity`}
-        className="min-w-9 text-center text-sm font-medium text-[#17342d]"
+        className="min-w-9 text-center text-sm font-medium text-[#17382F]"
       >
         {item.quantity}
       </span>
@@ -52,7 +52,7 @@ function QuantityControl({ item, updateQuantity }) {
         type="button"
         aria-label={`Increase ${item.name} quantity`}
         onClick={() => updateQuantity(item.key, item.quantity + 1)}
-        className="inline-flex h-9 w-9 items-center justify-center rounded-r-full text-[#17342d] transition hover:bg-[#f4efe5]"
+        className="inline-flex h-9 w-9 items-center justify-center rounded-r-full text-[#17382F] transition hover:bg-[#FFF8EF]"
       >
         <FiPlus size={14} aria-hidden="true" />
       </button>
@@ -89,13 +89,13 @@ export default function CartPage() {
   }
 
   return (
-    <main className="min-h-[55vh] bg-[#fffdf9]">
+    <main className="min-h-[55vh] bg-[#FFF8EF]">
       <div className="mx-auto max-w-7xl px-4 py-8 sm:px-6 sm:py-10 lg:px-8">
-        <header className="mb-8 rounded-2xl bg-[#f4efe5] px-6 py-7 sm:px-10 sm:py-9">
-          <p className="text-xs font-semibold uppercase tracking-[0.2em] text-[#a47b3d]">
+        <header className="mb-8 rounded-2xl bg-[#FFF8EF] px-6 py-7 sm:px-10 sm:py-9">
+          <p className="text-xs font-semibold uppercase tracking-[0.2em] text-[#C9A568]">
             HS Collection
           </p>
-          <h1 className="mt-2 font-serif text-3xl font-semibold text-[#17342d] sm:text-4xl">
+          <h1 className="mt-2 font-serif text-3xl font-semibold text-[#17382F] sm:text-4xl">
             Your Shopping Cart
           </h1>
           <p className="mt-2 text-sm text-slate-600">
@@ -105,10 +105,10 @@ export default function CartPage() {
 
         {items.length === 0 ? (
           <section className="rounded-2xl border border-[#e9e3d8] bg-white px-6 py-14 text-center shadow-sm sm:py-20">
-            <span className="mx-auto flex h-24 w-24 items-center justify-center rounded-full bg-[#f4efe5] text-[#17342d]">
+            <span className="mx-auto flex h-24 w-24 items-center justify-center rounded-full bg-[#FFF8EF] text-[#17382F]">
               <FiShoppingBag size={42} strokeWidth={1.4} aria-hidden="true" />
             </span>
-            <h2 className="mt-6 font-serif text-2xl font-semibold text-[#17342d] sm:text-3xl">
+            <h2 className="mt-6 font-serif text-2xl font-semibold text-[#17382F] sm:text-3xl">
               Your cart is empty
             </h2>
             <p className="mx-auto mt-3 max-w-md text-sm leading-6 text-slate-600">
@@ -117,7 +117,7 @@ export default function CartPage() {
             </p>
             <Link
               to="/shop"
-              className="mt-7 inline-flex items-center justify-center gap-2 rounded-full bg-[#17342d] px-6 py-3 text-sm font-semibold text-white transition hover:bg-[#23483e] focus:outline-none focus:ring-2 focus:ring-[#17342d] focus:ring-offset-2"
+              className="mt-7 inline-flex items-center justify-center gap-2 rounded-full bg-[#17382F] px-6 py-3 text-sm font-semibold text-white transition hover:bg-[#09251D] focus:outline-none focus:ring-2 focus:ring-[#17382F] focus:ring-offset-2"
             >
               <FiArrowLeft aria-hidden="true" />
               Continue Shopping
@@ -131,7 +131,7 @@ export default function CartPage() {
             >
               <div className="hidden overflow-x-auto md:block">
                 <table className="w-full min-w-[700px] border-collapse text-left">
-                  <thead className="bg-[#f8f5ef] text-xs uppercase tracking-[0.12em] text-[#17342d]">
+                  <thead className="bg-[#f8f5ef] text-xs uppercase tracking-[0.12em] text-[#17382F]">
                     <tr>
                       <th scope="col" className="px-5 py-4 font-semibold">
                         Product Name
@@ -157,7 +157,7 @@ export default function CartPage() {
                           <div className="flex min-w-[220px] items-center gap-4">
                             <ProductImage item={item} />
                             <div className="min-w-0">
-                              <p className="font-medium leading-5 text-[#17342d]">
+                              <p className="font-medium leading-5 text-[#17382F]">
                                 {item.name}
                               </p>
                               <button
@@ -180,7 +180,7 @@ export default function CartPage() {
                             updateQuantity={updateQuantity}
                           />
                         </td>
-                        <td className="whitespace-nowrap px-5 py-5 text-right font-semibold text-[#17342d]">
+                        <td className="whitespace-nowrap px-5 py-5 text-right font-semibold text-[#17382F]">
                           {formatPrice(item.price * item.quantity)}
                         </td>
                       </tr>
@@ -195,10 +195,10 @@ export default function CartPage() {
                     <div className="flex items-start gap-4">
                       <ProductImage item={item} />
                       <div className="min-w-0 flex-1">
-                        <p className="pr-1 font-medium leading-5 text-[#17342d]">
+                        <p className="pr-1 font-medium leading-5 text-[#17382F]">
                           {item.name}
                         </p>
-                        <p className="mt-1 text-sm font-semibold text-[#a47b3d]">
+                        <p className="mt-1 text-sm font-semibold text-[#C9A568]">
                           {formatPrice(item.price)}
                         </p>
                         <button
@@ -216,7 +216,7 @@ export default function CartPage() {
                         item={item}
                         updateQuantity={updateQuantity}
                       />
-                      <p className="text-sm font-semibold text-[#17342d]">
+                      <p className="text-sm font-semibold text-[#17382F]">
                         Subtotal: {formatPrice(item.price * item.quantity)}
                       </p>
                     </div>
@@ -224,10 +224,10 @@ export default function CartPage() {
                 ))}
               </div>
 
-              <div className="flex flex-col gap-3 border-t border-[#e9e3d8] bg-[#fffdf9] p-4 sm:flex-row sm:flex-wrap sm:items-center sm:justify-between sm:p-5">
+              <div className="flex flex-col gap-3 border-t border-[#e9e3d8] bg-[#FFF8EF] p-4 sm:flex-row sm:flex-wrap sm:items-center sm:justify-between sm:p-5">
                 <Link
                   to="/shop"
-                  className="inline-flex items-center justify-center gap-2 rounded-full border border-[#17342d] px-5 py-2.5 text-sm font-semibold text-[#17342d] transition hover:bg-[#f4efe5] focus:outline-none focus:ring-2 focus:ring-[#c6a36a]"
+                  className="inline-flex items-center justify-center gap-2 rounded-full border border-[#17382F] px-5 py-2.5 text-sm font-semibold text-[#17382F] transition hover:bg-[#FFF8EF] focus:outline-none focus:ring-2 focus:ring-[#C9A568]"
                 >
                   <FiArrowLeft aria-hidden="true" />
                   Continue Shopping
@@ -236,14 +236,14 @@ export default function CartPage() {
                   <button
                     type="button"
                     onClick={() => setNotice('Your cart is up to date.')}
-                    className="rounded-full bg-[#17342d] px-5 py-2.5 text-sm font-semibold text-white transition hover:bg-[#23483e] focus:outline-none focus:ring-2 focus:ring-[#17342d] focus:ring-offset-2"
+                    className="rounded-full bg-[#17382F] px-5 py-2.5 text-sm font-semibold text-white transition hover:bg-[#09251D] focus:outline-none focus:ring-2 focus:ring-[#17382F] focus:ring-offset-2"
                   >
                     Update Cart
                   </button>
                   <button
                     type="button"
                     onClick={() => setIsClearConfirmOpen(true)}
-                    className="rounded-full border border-[#c6a36a] px-5 py-2.5 text-sm font-semibold text-[#17342d] transition hover:bg-[#f4efe5] focus:outline-none focus:ring-2 focus:ring-[#c6a36a]"
+                    className="rounded-full border border-[#C9A568] px-5 py-2.5 text-sm font-semibold text-[#17382F] transition hover:bg-[#FFF8EF] focus:outline-none focus:ring-2 focus:ring-[#C9A568]"
                   >
                     Clear All
                   </button>
@@ -252,23 +252,23 @@ export default function CartPage() {
             </section>
 
             <aside className="rounded-2xl border border-[#e9e3d8] bg-white p-5 shadow-sm sm:p-6">
-              <h2 className="font-serif text-2xl font-semibold text-[#17342d]">
+              <h2 className="font-serif text-2xl font-semibold text-[#17382F]">
                 Order Summary
               </h2>
               <div className="mt-6 space-y-4 text-sm">
                 <div className="flex items-center justify-between gap-4 text-slate-600">
                   <span>Subtotal ({itemCount} items)</span>
-                  <span className="font-semibold text-[#17342d]">
+                  <span className="font-semibold text-[#17382F]">
                     {formatPrice(subtotal)}
                   </span>
                 </div>
                 <div className="flex items-start justify-between gap-4 border-t border-[#eee8de] pt-4 text-slate-600">
                   <span>Shipping</span>
-                  <span className="text-right font-medium text-[#17342d]">
+                  <span className="text-right font-medium text-[#17382F]">
                     Not configured
                   </span>
                 </div>
-                <div className="flex items-center justify-between gap-4 border-t border-[#eee8de] pt-4 text-base font-semibold text-[#17342d]">
+                <div className="flex items-center justify-between gap-4 border-t border-[#eee8de] pt-4 text-base font-semibold text-[#17382F]">
                   <span>Order total</span>
                   <span>{formatPrice(subtotal)}</span>
                 </div>
@@ -279,7 +279,7 @@ export default function CartPage() {
               </p>
               <Link
                 to="/checkout"
-                className="mt-6 inline-flex w-full items-center justify-center rounded-full bg-[#c6a36a] px-5 py-3 text-sm font-semibold text-[#17342d] transition hover:bg-[#d6b77f] focus:outline-none focus:ring-2 focus:ring-[#c6a36a] focus:ring-offset-2"
+                className="mt-6 inline-flex w-full items-center justify-center rounded-full bg-[#C9A568] px-5 py-3 text-sm font-semibold text-[#17382F] transition hover:bg-[#E3C58D] focus:outline-none focus:ring-2 focus:ring-[#C9A568] focus:ring-offset-2"
               >
                 Go to Checkout
               </Link>
@@ -290,7 +290,7 @@ export default function CartPage() {
 
       {isClearConfirmOpen && (
         <div
-          className="fixed inset-0 z-[70] flex items-center justify-center bg-[#10251f]/60 p-4 backdrop-blur-sm"
+          className="fixed inset-0 z-[70] flex items-center justify-center bg-[#09251D]/60 p-4 backdrop-blur-sm"
           onMouseDown={(event) => {
             if (event.target === event.currentTarget) {
               setIsClearConfirmOpen(false)
@@ -301,16 +301,16 @@ export default function CartPage() {
             role="dialog"
             aria-modal="true"
             aria-labelledby="clear-cart-title"
-            className="w-full max-w-md rounded-2xl border border-[#e9e3d8] bg-[#fffdf9] p-6 shadow-2xl sm:p-7"
+            className="w-full max-w-md rounded-2xl border border-[#e9e3d8] bg-[#FFF8EF] p-6 shadow-2xl sm:p-7"
           >
             <div className="flex items-start justify-between gap-4">
               <div>
-                <p className="text-xs font-semibold uppercase tracking-[0.18em] text-[#a47b3d]">
+                <p className="text-xs font-semibold uppercase tracking-[0.18em] text-[#C9A568]">
                   HS Collection
                 </p>
                 <h2
                   id="clear-cart-title"
-                  className="mt-2 font-serif text-2xl font-semibold text-[#17342d]"
+                  className="mt-2 font-serif text-2xl font-semibold text-[#17382F]"
                 >
                   Clear your cart?
                 </h2>
@@ -319,7 +319,7 @@ export default function CartPage() {
                 type="button"
                 aria-label="Cancel clearing cart"
                 onClick={() => setIsClearConfirmOpen(false)}
-                className="inline-flex h-9 w-9 items-center justify-center rounded-full text-slate-500 transition hover:bg-[#f4efe5] hover:text-[#17342d]"
+                className="inline-flex h-9 w-9 items-center justify-center rounded-full text-slate-500 transition hover:bg-[#FFF8EF] hover:text-[#17382F]"
               >
                 <FiX size={19} aria-hidden="true" />
               </button>
@@ -332,14 +332,14 @@ export default function CartPage() {
               <button
                 type="button"
                 onClick={() => setIsClearConfirmOpen(false)}
-                className="rounded-full border border-[#ded7cb] px-5 py-2.5 text-sm font-semibold text-[#17342d] transition hover:bg-[#f4efe5] focus:outline-none focus:ring-2 focus:ring-[#c6a36a]"
+                className="rounded-full border border-[#ded7cb] px-5 py-2.5 text-sm font-semibold text-[#17382F] transition hover:bg-[#FFF8EF] focus:outline-none focus:ring-2 focus:ring-[#C9A568]"
               >
                 Keep Cart
               </button>
               <button
                 type="button"
                 onClick={confirmClearCart}
-                className="rounded-full bg-[#17342d] px-5 py-2.5 text-sm font-semibold text-white transition hover:bg-[#23483e] focus:outline-none focus:ring-2 focus:ring-[#17342d] focus:ring-offset-2"
+                className="rounded-full bg-[#17382F] px-5 py-2.5 text-sm font-semibold text-white transition hover:bg-[#09251D] focus:outline-none focus:ring-2 focus:ring-[#17382F] focus:ring-offset-2"
               >
                 Clear All Items
               </button>

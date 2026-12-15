@@ -7,55 +7,90 @@ export default function CategoryCard({
   image,
   to,
   count,
+  variant = "standard",
 }) {
+  const isTile = variant === "tile";
+
   return (
     <Link
       to={to}
-      className="group block overflow-hidden rounded-2xl border border-[#e9e3d8] bg-white shadow-sm transition duration-300 hover:-translate-y-1 hover:shadow-xl hover:shadow-[#17342d]/10 focus:outline-none focus:ring-2 focus:ring-[#c6a36a] focus:ring-offset-2"
+      className={`group block overflow-hidden border border-[#e9e3d8] bg-white transition duration-300 hover:-translate-y-1 hover:shadow-xl hover:shadow-[#17382F]/10 focus:outline-none focus:ring-2 focus:ring-[#C9A568] focus:ring-offset-2 ${
+        isTile
+          ? "rounded-lg shadow-sm"
+          : "rounded-3xl shadow-md shadow-[#17382F]/10"
+      } ${isTile ? "flex h-full flex-col" : ""}`}
     >
-      <div className="relative aspect-[4/3] overflow-hidden bg-[#f4efe5]">
+      <div
+        className={`relative overflow-hidden bg-[#FFF8EF] ${
+          isTile ? "aspect-[4/5]" : "aspect-video"
+        }`}
+      >
         {image ? (
           <img
             src={image}
             alt=""
             loading="lazy"
-            className="h-full w-full object-cover transition duration-500 group-hover:scale-105"
+            className="absolute inset-0 h-full w-full object-contain object-center"
           />
         ) : (
-          <div className="flex h-full items-center justify-center bg-[#f4efe5] font-serif text-2xl text-[#17342d]">
+          <div className="flex h-full items-center justify-center bg-[#FFF8EF] font-serif text-2xl text-[#17382F]">
             HS Collection
           </div>
         )}
-        <div
-          aria-hidden="true"
-          className="absolute inset-0 bg-gradient-to-t from-[#10251f]/55 via-transparent to-transparent"
-        />
+        {!isTile && (
+          <div
+            aria-hidden="true"
+            className="absolute inset-0 bg-gradient-to-t from-[#09251D]/55 via-transparent to-transparent"
+          />
+        )}
       </div>
 
-      <div className="p-5 sm:p-6">
-        <div className="flex items-start justify-between gap-4">
-          <div>
-            <h2 className="font-serif text-xl font-semibold text-[#17342d] sm:text-2xl">
+      <div
+        className={
+          isTile
+            ? "flex h-14 shrink-0 items-center justify-center bg-[#FFF8EF] px-2"
+            : "p-5 sm:p-6"
+        }
+      >
+        <div
+          className={
+            isTile ? "" : "flex items-start justify-between gap-4"
+          }
+        >
+          <div className={isTile ? "w-full" : ""}>
+            <h2
+              className={`font-serif font-semibold text-[#17382F] ${
+                isTile
+                  ? "line-clamp-2 text-center text-base sm:text-lg"
+                  : "text-xl sm:text-2xl"
+              }`}
+            >
               {title}
             </h2>
-            {count != null && (
-              <p className="mt-1 text-xs font-medium uppercase tracking-wide text-[#a47b3d]">
+            {!isTile && count != null && (
+              <p className="mt-1 text-xs font-medium uppercase tracking-wide text-[#C9A568]">
                 {count} {count === 1 ? "product" : "products"}
               </p>
             )}
           </div>
-          <span
-            aria-hidden="true"
-            className="mt-1 inline-flex h-9 w-9 shrink-0 items-center justify-center rounded-full bg-[#f4efe5] text-[#17342d] transition group-hover:bg-[#c6a36a]"
-          >
-            <FiArrowUpRight />
-          </span>
+          {!isTile && (
+            <span
+              aria-hidden="true"
+              className="mt-1 inline-flex h-9 w-9 shrink-0 items-center justify-center rounded-full bg-[#FFF8EF] text-[#17382F] transition group-hover:bg-[#C9A568]"
+            >
+              <FiArrowUpRight />
+            </span>
+          )}
         </div>
 
-        <p className="mt-3 text-sm leading-6 text-slate-600">{description}</p>
-        <span className="mt-5 inline-block text-sm font-semibold text-[#a47b3d]">
-          Explore collection
-        </span>
+        {!isTile && (
+          <>
+            <p className="mt-3 text-sm leading-6 text-slate-600">{description}</p>
+            <span className="mt-5 inline-block text-sm font-semibold text-[#C9A568]">
+              Explore collection
+            </span>
+          </>
+        )}
       </div>
     </Link>
   );

@@ -33,7 +33,7 @@ function LayoutContent() {
       {notice && (
         <p
           role="status"
-          className="fixed bottom-5 left-1/2 z-[60] -translate-x-1/2 rounded-full bg-[#17342d] px-5 py-3 text-center text-sm font-medium text-white shadow-lg"
+          className="fixed bottom-5 left-1/2 z-[60] -translate-x-1/2 rounded-full bg-[#17382F] px-5 py-3 text-center text-sm font-medium text-white shadow-lg"
         >
           {notice}
         </p>

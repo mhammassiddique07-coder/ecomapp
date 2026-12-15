@@ -35,7 +35,7 @@ function FilterControls({
   return (
     <div className="space-y-5">
       <fieldset>
-        <legend className="text-sm font-semibold text-[#17342d]">
+        <legend className="text-sm font-semibold text-[#17382F]">
           Price range
         </legend>
         <div className="mt-2 grid grid-cols-2 gap-3">
@@ -48,7 +48,7 @@ function FilterControls({
               value={minPrice}
               onChange={(event) => setMinPrice(event.target.value)}
               placeholder="Any"
-              className="mt-1 w-full rounded-lg border border-[#ded7cb] px-3 py-2 text-sm text-slate-900 outline-none focus:border-[#a47b3d] focus:ring-2 focus:ring-[#c6a36a]/20"
+              className="mt-1 w-full rounded-lg border border-[#ded7cb] px-3 py-2 text-sm text-slate-900 outline-none focus:border-[#C9A568] focus:ring-2 focus:ring-[#C9A568]/20"
             />
           </label>
           <label className="text-xs text-slate-600" htmlFor={`${idPrefix}-max-price`}>
@@ -60,7 +60,7 @@ function FilterControls({
               value={maxPrice}
               onChange={(event) => setMaxPrice(event.target.value)}
               placeholder="Any"
-              className="mt-1 w-full rounded-lg border border-[#ded7cb] px-3 py-2 text-sm text-slate-900 outline-none focus:border-[#a47b3d] focus:ring-2 focus:ring-[#c6a36a]/20"
+              className="mt-1 w-full rounded-lg border border-[#ded7cb] px-3 py-2 text-sm text-slate-900 outline-none focus:border-[#C9A568] focus:ring-2 focus:ring-[#C9A568]/20"
             />
           </label>
         </div>
@@ -68,7 +68,7 @@ function FilterControls({
 
       {sizes.length > 0 && (
         <label
-          className="block text-sm font-semibold text-[#17342d]"
+          className="block text-sm font-semibold text-[#17382F]"
           htmlFor={`${idPrefix}-size`}
         >
           Size
@@ -76,7 +76,7 @@ function FilterControls({
             id={`${idPrefix}-size`}
             value={selectedSize}
             onChange={(event) => setSelectedSize(event.target.value)}
-            className="mt-2 w-full rounded-lg border border-[#ded7cb] bg-white px-3 py-2.5 text-sm font-normal text-slate-700 outline-none focus:border-[#a47b3d] focus:ring-2 focus:ring-[#c6a36a]/20"
+            className="mt-2 w-full rounded-lg border border-[#ded7cb] bg-white px-3 py-2.5 text-sm font-normal text-slate-700 outline-none focus:border-[#C9A568] focus:ring-2 focus:ring-[#C9A568]/20"
           >
             <option value="">All sizes</option>
             {sizes.map((size) => (
@@ -90,7 +90,7 @@ function FilterControls({
 
       {colors.length > 0 && (
         <label
-          className="block text-sm font-semibold text-[#17342d]"
+          className="block text-sm font-semibold text-[#17382F]"
           htmlFor={`${idPrefix}-color`}
         >
           Color
@@ -98,7 +98,7 @@ function FilterControls({
             id={`${idPrefix}-color`}
             value={selectedColor}
             onChange={(event) => setSelectedColor(event.target.value)}
-            className="mt-2 w-full rounded-lg border border-[#ded7cb] bg-white px-3 py-2.5 text-sm font-normal text-slate-700 outline-none focus:border-[#a47b3d] focus:ring-2 focus:ring-[#c6a36a]/20"
+            className="mt-2 w-full rounded-lg border border-[#ded7cb] bg-white px-3 py-2.5 text-sm font-normal text-slate-700 outline-none focus:border-[#C9A568] focus:ring-2 focus:ring-[#C9A568]/20"
           >
             <option value="">All colors</option>
             {colors.map((color) => (
@@ -116,7 +116,7 @@ function FilterControls({
             type="checkbox"
             checked={inStockOnly}
             onChange={(event) => setInStockOnly(event.target.checked)}
-            className="h-4 w-4 rounded border-[#c6a36a] accent-[#17342d]"
+            className="h-4 w-4 rounded border-[#C9A568] accent-[#17382F]"
           />
           In stock only
         </label>
@@ -125,7 +125,7 @@ function FilterControls({
       <button
         type="button"
         onClick={onClear}
-        className="text-sm font-semibold text-[#a47b3d] underline-offset-4 hover:underline"
+        className="text-sm font-semibold text-[#C9A568] underline-offset-4 hover:underline"
       >
         Clear filters
       </button>
@@ -190,7 +190,7 @@ export function ProductListingView({ title, products }) {
     <section>
       <div className="mb-5 flex flex-col gap-3 sm:flex-row sm:items-end sm:justify-between">
         <div>
-          <h2 className="font-serif text-2xl font-semibold text-[#17342d] sm:text-3xl">
+          <h2 className="font-serif text-2xl font-semibold text-[#17382F] sm:text-3xl">
             {title}
           </h2>
           <p className="mt-1 text-sm text-slate-500">
@@ -206,7 +206,7 @@ export function ProductListingView({ title, products }) {
             id="product-sort"
             value={sortOrder}
             onChange={(event) => setSortOrder(event.target.value)}
-            className="rounded-lg border border-[#ded7cb] bg-white px-3 py-2.5 text-sm text-slate-700 outline-none focus:border-[#a47b3d] focus:ring-2 focus:ring-[#c6a36a]/20"
+            className="rounded-lg border border-[#ded7cb] bg-white px-3 py-2.5 text-sm text-slate-700 outline-none focus:border-[#C9A568] focus:ring-2 focus:ring-[#C9A568]/20"
           >
             <option value="featured">Featured</option>
             <option value="price-low-high">Price: Low to High</option>
@@ -216,7 +216,7 @@ export function ProductListingView({ title, products }) {
       </div>
 
       <details className="mb-5 rounded-xl border border-[#e9e3d8] bg-white p-4 lg:hidden">
-        <summary className="cursor-pointer font-semibold text-[#17342d]">
+        <summary className="cursor-pointer font-semibold text-[#17382F]">
           Filter products
         </summary>
         <div className="mt-5 border-t border-[#eee8de] pt-5">
@@ -226,7 +226,7 @@ export function ProductListingView({ title, products }) {
 
       <div className="grid gap-8 lg:grid-cols-[230px_minmax(0,1fr)]">
         <aside className="hidden self-start rounded-xl border border-[#e9e3d8] bg-white p-5 lg:block">
-          <h3 className="mb-5 font-semibold text-[#17342d]">Filter products</h3>
+          <h3 className="mb-5 font-semibold text-[#17382F]">Filter products</h3>
           <FilterControls {...filterProps} idPrefix="desktop-filter" />
         </aside>
 
@@ -240,7 +240,7 @@ export function ProductListingView({ title, products }) {
             />
           ) : (
             <div className="rounded-xl border border-[#e9e3d8] bg-white px-6 py-12 text-center">
-              <h3 className="font-serif text-xl font-semibold text-[#17342d]">
+              <h3 className="font-serif text-xl font-semibold text-[#17382F]">
                 No products match these filters
               </h3>
               <p className="mt-2 text-sm text-slate-600">
@@ -249,7 +249,7 @@ export function ProductListingView({ title, products }) {
               <button
                 type="button"
                 onClick={clearFilters}
-                className="mt-5 rounded-full bg-[#17342d] px-5 py-2.5 text-sm font-semibold text-white transition hover:bg-[#23483e]"
+                className="mt-5 rounded-full bg-[#17382F] px-5 py-2.5 text-sm font-semibold text-white transition hover:bg-[#09251D]"
               >
                 Clear filters
               </button>
@@ -280,7 +280,7 @@ export default function ProductListing() {
   const title = formatSubcategoryTitle(collection.subcategory);
 
   return (
-    <main className="bg-[#fffdf9]">
+    <main className="bg-[#FFF8EF]">
       <div className="mx-auto max-w-7xl px-4 py-8 sm:px-6 lg:px-8">
         <Breadcrumbs
           items={[
@@ -289,11 +289,11 @@ export default function ProductListing() {
             { label: title },
           ]}
         />
-        <header className="mb-8 rounded-2xl bg-[#f4efe5] px-6 py-8 sm:px-10 sm:py-10">
-          <p className="text-xs font-semibold uppercase tracking-[0.2em] text-[#a47b3d]">
+        <header className="mb-8 rounded-2xl bg-[#FFF8EF] px-6 py-8 sm:px-10 sm:py-10">
+          <p className="text-xs font-semibold uppercase tracking-[0.2em] text-[#C9A568]">
             {category.title}
           </p>
-          <h1 className="mt-2 font-serif text-3xl font-semibold text-[#17342d] sm:text-4xl">
+          <h1 className="mt-2 font-serif text-3xl font-semibold text-[#17382F] sm:text-4xl">
             {title}
           </h1>
           <p className="mt-3 max-w-2xl leading-7 text-slate-600">
@@ -301,7 +301,7 @@ export default function ProductListing() {
           </p>
           <Link
             to={`/shop/${category.slug}`}
-            className="mt-5 inline-flex text-sm font-semibold text-[#a47b3d] underline-offset-4 hover:underline"
+            className="mt-5 inline-flex text-sm font-semibold text-[#C9A568] underline-offset-4 hover:underline"
           >
             &larr; Back to {category.title}
           </Link>
