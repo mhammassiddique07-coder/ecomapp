@@ -216,7 +216,15 @@ export default function CheckoutPage() {
   }
 
   return (
-    <main className="min-h-[55vh] bg-[#FFF8EF]">
+    <main className="relative min-h-[55vh] bg-[#FFF8EF]">
+      <Link
+        to="/shop"
+        aria-label="Go back to shopping"
+        title="Back to shopping"
+        className="fixed left-4 top-24 z-40 inline-flex h-11 w-11 items-center justify-center rounded-full border border-[#ded7cb] bg-white text-[#17382F] shadow-md transition hover:border-[#C9A568] hover:bg-[#FFF8EF] focus:outline-none focus:ring-2 focus:ring-[#C9A568] focus:ring-offset-2 sm:left-6 sm:top-28 lg:left-8"
+      >
+        <FiArrowLeft size={20} aria-hidden="true" />
+      </Link>
       <div className="mx-auto max-w-7xl px-4 py-8 sm:px-6 sm:py-10 lg:px-8">
         <header className="mb-8 rounded-2xl bg-[#FFF8EF] px-6 py-7 sm:px-10 sm:py-9">
           <p className="text-xs font-semibold uppercase tracking-[0.2em] text-[#C9A568]">
@@ -252,7 +260,7 @@ export default function CheckoutPage() {
           </section>
         ) : (
           <div className="grid items-start gap-6 lg:grid-cols-[minmax(0,1.15fr)_minmax(340px,0.85fr)] lg:gap-8">
-            <section className="rounded-2xl border border-[#e9e3d8] bg-white p-5 shadow-sm sm:p-7">
+            <section className="order-2 rounded-2xl border border-[#e9e3d8] bg-white p-5 shadow-sm sm:p-7 lg:order-1">
               {isSaved && (
                 <div
                   role="status"
@@ -473,7 +481,7 @@ export default function CheckoutPage() {
               </form>
             </section>
 
-            <aside className="space-y-5 lg:sticky lg:top-32">
+            <aside className="order-1 space-y-5 lg:order-2 lg:sticky lg:top-32">
               <section className="rounded-2xl border border-[#e9e3d8] bg-white p-5 shadow-sm sm:p-6">
                 <div className="flex items-center gap-3">
                   <span className="flex h-10 w-10 items-center justify-center rounded-full bg-[#FFF8EF] text-[#17382F]">
